@@ -77,18 +77,8 @@ code { background: var(--cream-2); border: 1.5px solid var(--ink); border-radius
 }
 .header-inner { max-width: 1320px; margin: 0 auto; padding: 16px 24px 0; position: relative; }
 .header-top { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-.brand { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); text-decoration: none; flex: 0 0 auto; }
+.brand { display: inline-flex; align-items: center; color: var(--ink); text-decoration: none; flex: 0 0 auto; font-family: var(--serif); font-size: 1.2rem; font-weight: 400; line-height: 1; letter-spacing: 0; }
 .brand:hover { color: var(--ink); text-decoration: none; }
-.brand-mark {
-  width: 44px; height: 44px; display: grid; place-items: center;
-  color: var(--ink); background: var(--yellow);
-  border: 1px solid var(--line); border-radius: 2px; box-shadow: none;
-  transform: rotate(-3deg);
-}
-.brand-mark svg { width: 25px; height: 25px; }
-.brand-copy { display: flex; flex-direction: column; line-height: 1.05; }
-.brand-copy strong { font-size: 1rem; letter-spacing: 0; font-weight: 500; }
-.brand-copy span { color: var(--ink-soft); font-size: 0.68rem; letter-spacing: 0;  margin-top: 3px; font-weight: 500; }
 .header-actions { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .global-search { position: relative; width: min(410px, 42vw); }
 .search-box { position: relative; }
@@ -465,8 +455,7 @@ dialog.modal::backdrop { background: rgba(28, 22, 38, 0.55); }
   .header-top { flex-wrap: wrap; gap: 12px; }
   .header-actions { width: 100%; justify-content: flex-end; }
   .header-actions .global-search { width: auto; flex: 1 1 auto; order: -1; }
-  .brand-copy strong { font-size: 0.9rem; }
-  .brand-copy span { font-size: 0.62rem; }
+  .brand { font-size: 1rem; }
   .main-nav.is-open { gap: 4px; padding: 8px 0 16px; }
   .main-nav a { font-size: 0.76rem; padding: 8px 8px; }
   .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -537,9 +526,6 @@ a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 4
 a:hover { color: var(--link-hover); }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
 .site-header { background: var(--bg); border-bottom: 1px solid var(--line); }
-.brand-mark { border: 0; background: none; color: var(--link); }
-.brand-copy strong { font-family: var(--serif); font-size: 1.15rem; font-weight: 400; }
-.brand-copy span { color: var(--muted); font-size: .7rem; }
 .main-nav { gap: 28px; padding: 8px 0 16px; }
 .main-nav a { padding: 4px 0; border: 0; border-bottom: 1px solid transparent; border-radius: 0; background: none; color: var(--muted); font-size: .86rem; font-weight: 400; transition: color 150ms, border-color 150ms; }
 .main-nav a:hover { background: none; color: var(--ink); }
