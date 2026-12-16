@@ -1,0 +1,2 @@
+﻿Unit,InternalName,UnitId,OrganItem,OrganItemInternal,ChancePerDisableEventPct,Note
+Skeleton,BlackGuildSkeleton,17,Bone,Item_Bone,8.333333,Hitmesh.HandleDisableOnHit: 1/12 when a disable-on-hit hitmesh is disabled

@@ -1,0 +1,44 @@
+﻿Card,Key,Weight,AvailableInEndless,WeightSharePct,ChanceIn2ChoicesPct,ChanceIn3ChoicesPct,ChanceIn4ChoicesPct,CardType,RewardType,OneTimeUse,PreselectionChance,SpawnCount,Description
+Ammo Gain Increase,Card_AmmoGain,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,Buff,ApplyBuff,No,0.30000001192092896,1,Increase ammo gain by AMOUNT_X (permanent per run)
+Double Damage,Card_DoubleDamage,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,Buff,ApplyBuff,Yes,0.30000001192092896,1,Your damage output is doubled for the duration of the level.
+Full Health,Card_FullHealth,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,Buff,ApplyBuff,No,0.30000001192092896,1,Replenishes your health to it's maximum value.
+Indestructible,Card_Indestructible,50,Yes,1.6129032258,3.2522474881,4.9193772464,6.6157548951,Buff,TriggerEvent,Yes,0.30000001192092896,1,No durability loss on any items for the duration of the level.
+Infinite Ammo,Card_InfiniteAmmo,50,Yes,1.6129032258,3.2522474881,4.9193772464,6.6157548951,Buff,TriggerEvent,No,0.30000001192092896,1,No ammo will be consumed when reloading during this level
+Lifesteal,Card_Lifesteal,100,No (not in implementedCardKeys),0.0,,,,Buff,ApplyBuff,Yes,0.30000001192092896,1,AMOUNT_X lifesteal for the duration of the level.
+Max Health,Card_MaxHP,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,Buff,ApplyBuff,No,0.30000001192092896,1,Increase Max Health by AMOUNT_X (permanent for run).
+Melee Damage,Card_MeleeDamage,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,Buff,ApplyBuff,No,0.30000001192092896,1,Melee damage will AMOUNT_X for the remainder of the level
+Melee Experience,Card_MeleeXP,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,Buff,TriggerEvent,Yes,0.30000001192092896,1,Defeating enemies with melee provides double the XP shards for the duration of the level.
+Movement Speed,Card_MoveSpeed,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,Buff,ApplyBuff,No,0.30000001192092896,1,AMOUNT_X increased movement speed (permanent for run).
+Repair All,Card_RepairAll,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,Buff,TriggerEvent,No,0.30000001192092896,1,Repairs everything you hare carrying in your inventory.
+Slow Motion,Card_SlowMotion,100,No (not in implementedCardKeys),0.0,,,,Buff,ApplyBuff,No,0.30000001192092896,1,Slows time for the remainder of the level.
+Thorns,Card_Thorns,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,Buff,ApplyBuff,No,0.30000001192092896,1,"Return AMOUNT_X of damage taken, before armor reduction (permanent per run)."
+WEAPONTYPE_X buff,Card_WeaponTypeBuff,100,No (not in implementedCardKeys),0.0,,,,Buff,ApplyBuff,No,0.30000001192092896,1,Any WEAPONTYPE_X weapon does AMOUNT_X extra damage for the duration of the level.
+Increase XP,Card_XpIncrease,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,Buff,ApplyBuff,No,0.34200000762939453,1,Increase amount of XP from shards by AMOUNT_X (permanent per run).
+Shard Pull Range,Card_XpRange,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,Buff,ApplyBuff,No,0.30000001192092896,1,Increase the shard pull range by AMOUNT_X (permanent for run).
+Bonanza,Card_Bonanza,100,No (not in implementedCardKeys),0.0,,,,Event,TriggerEvent,Yes,0.30000001192092896,1,Enemies will drop normal loot this level.
+Chonk,Card_Chonk,100,No (not in implementedCardKeys),0.0,,,,Event,TriggerEvent,Yes,0.30000001192092896,1,"Enemies will be AMOUNT_X slower, AMOUNT_Y larger, but have AMOUNT_Z health next level. XP increased by AMOUNT_W increased."
+Escape,Card_Escape,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,Event,TriggerEvent,Yes,0.30000001192092896,1,Travel back to the Church.
+Explodable Barrels,Card_ExplodableBarrels,100,No (not in implementedCardKeys),0.0,,,,Event,TriggerEvent,Yes,0.30000001192092896,1,Spawns explodable barrels on the next level.
+Honor,Card_Honor,100,No (not in implementedCardKeys),0.0,,,,Event,TriggerEvent,Yes,0.30000001192092896,1,"Melee only next level, AMOUNT_X increased XP."
+Inflation,Card_Inflation,100,No (not in implementedCardKeys),0.0,,,,Event,TriggerEvent,Yes,0.30000001192092896,1,Enemies grow continuously in size and health next level. AMOUNT_X increased XP.
+Raptor,Card_Raptor,100,No (not in implementedCardKeys),0.0,,,,Event,TriggerEvent,Yes,0.30000001192092896,1,"Enemies will be AMOUNT_X faster, AMOUNT_Y smaller, but have AMOUNT_Z health next level. XP increased by AMOUNT_W increased."
+The Ooze,Card_TheOoze,100,No (not in implementedCardKeys),0.0,,,,Event,TriggerEvent,Yes,0.30000001192092896,1,All enemies have an extra random mutation next level. AMOUNT_X increased XP.
+Volatile,Card_Volatile,100,No (not in implementedCardKeys),0.0,,,,Event,TriggerEvent,Yes,0.30000001192092896,1,All enemies are Bombs next level. AMOUNT_X increased XP.
+Random Ammo (500),Card_RandomAmmo,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,ItemSpawn,GiveResource,No,0.5,1,Receive AMOUNT_X of a random ammo type.
+Random Enchantment,Card_RandomEnchantment,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,ItemSpawn,SpawnFromLootTable,No,0.30000001192092896,1,This gives a random Enchantment.
+Random Gear,Card_RandomGear,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,ItemSpawn,SpawnFromLootTable,No,0.30000001192092896,1,This gives a random wearble.
+Random Oil,Card_RandomOil,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,ItemSpawn,SpawnFromLootTable,No,0.30000001192092896,1,This gives AMOUNT_X of random Oils.
+Random Trinket,Card_RandomTrinket,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,ItemSpawn,SpawnFromLootTable,No,0.30000001192092896,1,This gives a random Trinket
+Random Weapon,Card_RandomWeapon,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,ItemSpawn,SpawnFromLootTable,No,0.30000001192092896,1,This gives a random weapon.
+Receive 3x Items,Card_SeveralItems,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,ItemSpawn,SpawnFromLootTable,No,1.0,3,AMOUNT_X ITEM_X will spawn in the level.
+Specific Item (random item),Card_SpecificItem,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,ItemSpawn,SpawnFromLootTable,No,1.0,1,Recieve ITEM_X
+Gear Chest,Card_GearChest,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,EntitySpawn,SpawnFromLootTable,No,0.0,1,Summons AMOUNT_X gear chests in the level.
+Ally (random),Card_SummonAlly,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,EntitySpawn,SpawnRandomAllies,No,1.0,1,Summons a tough ALLY_X to fight for you.
+Common Chest,Card_SummonCommonChest,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,EntitySpawn,SpawnFromLootTable,No,0.0,1,Summons AMOUNT_X common chests in the level.
+Cooking Station,Card_SummonCooking,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,EntitySpawn,SpawnInteractable,No,0.0,1,Summons a cooking station in the level.
+NPC (random vendor),Card_SummonNPC,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,EntitySpawn,SpawnNPC,No,1.0,1,Summons a NPC_X vendor in the level.
+"Allies (random, x5)",Card_SummonRandomAllies,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,EntitySpawn,SpawnRandomAllies,No,0.0,5,Summons AMOUNT_X tough random allies to fight for you this level.
+Random Service Station,Card_SummonRandomService,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,EntitySpawn,SpawnInteractable,No,0.6000000238418579,1,Summons a random Service station in the level.
+Random Storage,Card_SummonRandomStorage,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,EntitySpawn,SpawnInteractable,No,0.30000001192092896,1,Summons a random Storage in the level.
+Weapon Chest,Card_WeaponChest,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,EntitySpawn,SpawnFromLootTable,No,0.30000001192092896,1,Summons AMOUNT_X weapon chests in the level.
+Valuable Gear,Card_ValuableGear,100,Yes,3.2258064516,6.4498501675,9.6720415169,12.892283007,ItemSpawn,SpawnFromLootTable,No,1.0,1,

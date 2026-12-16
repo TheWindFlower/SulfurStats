@@ -1,0 +1,992 @@
+vendorName,vendorInternal,stockType,itemKey,itemName,chancePct,always,basePrice,conditions
+Bill,Bill,Base stock,Ammo_12Ga,Ammo Box (12ga),100.0,True,70,Always present in this stock.
+Bill,Bill,Base stock,Ammo_556,Ammo Box (5.56mm),100.0,True,100,Always present in this stock.
+Bill,Bill,Base stock,Ammo_50BMG,Ammo Box (50 BMG),100.0,True,100,Always present in this stock.
+Bill,Bill,Base stock,Ammo_762,Ammo Box (7.62mm),100.0,True,120,Always present in this stock.
+Bill,Bill,Base stock,Ammo_9mm,Ammo Box (9mm),100.0,True,50,Always present in this stock.
+Bill,Bill,Base stock,Ammo_EnergyCell,Ammo Box (Energy Cells),100.0,True,100,Always present in this stock.
+Bill,Bill,Base stock,Item_CaviarBottle,Bottled Caviar,100.0,True,120,Always present in this stock.
+Bill,Bill,Base stock,Item_WeaponRepairKit,Repair Kit,100.0,True,3000,Always present in this stock.
+Bill,Bill,Base stock,Item_SaltedSandfish,Salted Sandfish,100.0,True,100,Always present in this stock.
+Bill,Bill,Base stock,Weapon_ThrowingKnives,Throwing Knives,100.0,True,50,Always present in this stock.
+Bill,Bill,Base stock,Item_CaviarTubed,Tube Caviar,100.0,True,240,Always present in this stock.
+Bill,Bill,Base stock,Item_CryptKey,Crypt key,57.624722,False,5000,
+Bill,Bill,Base stock,Attachment_Insurance,Insurance,57.624722,False,10000,
+Bill,Bill,Base stock,Item_Nigiri,Nigiri,33.897078,False,210,
+Bill,Bill,Base stock,Item_Sashimi,Sashimi,33.897078,False,220,
+Bill,Bill,Base stock,Enchantment_Dark,Scroll of Dark,33.897078,False,1000,
+Bill,Bill,Base stock,Enchantment_Earth,Scroll of Earth,33.897078,False,1000,
+Bill,Bill,Base stock,Enchantment_Fire,Scroll of Embers,33.897078,False,1000,
+Bill,Bill,Base stock,Enchantment_Frost,Scroll of Frostbite,33.897078,False,1000,
+Bill,Bill,Base stock,Enchantment_Light,Scroll of Light,33.897078,False,1000,
+Bill,Bill,Base stock,Enchantment_Nature,Scroll of Nature,33.897078,False,1000,
+Bill,Bill,Base stock,Enchantment_Poison,Scroll of Plague,33.897078,False,1000,
+Bill,Bill,Base stock,Enchantment_Electricity,Scroll of Surge,33.897078,False,1000,
+Bill,Bill,Base stock,Enchantment_Water,Scroll of Water,33.897078,False,1000,
+Blond magus,BlondMagus,Base stock,Item_Snus,Admiral White Extra Strong,100.0,True,180,Always present in this stock.
+Blond magus,BlondMagus,Base stock,Ammo_12Ga,Ammo Box (12ga),100.0,True,70,Always present in this stock.
+Blond magus,BlondMagus,Base stock,Ammo_556,Ammo Box (5.56mm),100.0,True,100,Always present in this stock.
+Blond magus,BlondMagus,Base stock,Ammo_50BMG,Ammo Box (50 BMG),100.0,True,100,Always present in this stock.
+Blond magus,BlondMagus,Base stock,Ammo_762,Ammo Box (7.62mm),100.0,True,120,Always present in this stock.
+Blond magus,BlondMagus,Base stock,Ammo_9mm,Ammo Box (9mm),100.0,True,50,Always present in this stock.
+Blond magus,BlondMagus,Base stock,Ammo_EnergyCell,Ammo Box (Energy Cells),100.0,True,100,Always present in this stock.
+Blond magus,BlondMagus,Base stock,Item_PoisonGum,Anti-Poison Gum,100.0,True,150,Always present in this stock.
+Blond magus,BlondMagus,Base stock,Item_MycotaSquamata,Mycota Squamata,100.0,True,120,Always present in this stock.
+Blond magus,BlondMagus,Base stock,Item_PowerBar,Power Bar,100.0,True,30,Always present in this stock.
+Blond magus,BlondMagus,Base stock,Item_WeaponRepairKit,Repair Kit,100.0,True,3000,Always present in this stock.
+Blond magus,BlondMagus,Base stock,Item_RodsoppPaste,Rödsopp Paste,100.0,True,50,Always present in this stock.
+Blond magus,BlondMagus,Base stock,Attachment_Insurance,Insurance,79.918387,False,10000,
+Blond magus,BlondMagus,Base stock,Enchantment_Dark,Scroll of Dark,53.349262,False,1000,
+Blond magus,BlondMagus,Base stock,Enchantment_Earth,Scroll of Earth,53.349262,False,1000,
+Blond magus,BlondMagus,Base stock,Enchantment_Fire,Scroll of Embers,53.349262,False,1000,
+Blond magus,BlondMagus,Base stock,Enchantment_Frost,Scroll of Frostbite,53.349262,False,1000,
+Blond magus,BlondMagus,Base stock,Enchantment_Light,Scroll of Light,53.349262,False,1000,
+Blond magus,BlondMagus,Base stock,Enchantment_Nature,Scroll of Nature,53.349262,False,1000,
+Blond magus,BlondMagus,Base stock,Enchantment_Poison,Scroll of Plague,53.349262,False,1000,
+Blond magus,BlondMagus,Base stock,Enchantment_Electricity,Scroll of Surge,53.349262,False,1000,
+Blond magus,BlondMagus,Base stock,Enchantment_Water,Scroll of Water,53.349262,False,1000,
+Fex Shuen,FexShuen,Base stock,Ammo_12Ga,Ammo Box (12ga),100.0,True,70,Always present in this stock.
+Fex Shuen,FexShuen,Base stock,Ammo_556,Ammo Box (5.56mm),100.0,True,100,Always present in this stock.
+Fex Shuen,FexShuen,Base stock,Ammo_50BMG,Ammo Box (50 BMG),100.0,True,100,Always present in this stock.
+Fex Shuen,FexShuen,Base stock,Ammo_762,Ammo Box (7.62mm),100.0,True,120,Always present in this stock.
+Fex Shuen,FexShuen,Base stock,Ammo_9mm,Ammo Box (9mm),100.0,True,50,Always present in this stock.
+Fex Shuen,FexShuen,Base stock,Ammo_EnergyCell,Ammo Box (Energy Cells),100.0,True,100,Always present in this stock.
+Fex Shuen,FexShuen,Base stock,Item_CottonSwab,Cotton Swabs,100.0,True,25,Always present in this stock.
+Fex Shuen,FexShuen,Base stock,Item_WeaponRepairKit,Repair Kit,100.0,True,3000,Always present in this stock.
+Fex Shuen,FexShuen,Base stock,Item_RodsoppPaste,Rödsopp Paste,100.0,True,50,Always present in this stock.
+Fex Shuen,FexShuen,Base stock,Enchantment_Dark,Scroll of Dark,44.507104,False,1000,
+Fex Shuen,FexShuen,Base stock,Enchantment_Earth,Scroll of Earth,44.507104,False,1000,
+Fex Shuen,FexShuen,Base stock,Enchantment_Fire,Scroll of Embers,44.507104,False,1000,
+Fex Shuen,FexShuen,Base stock,Enchantment_Frost,Scroll of Frostbite,44.507104,False,1000,
+Fex Shuen,FexShuen,Base stock,Enchantment_Light,Scroll of Light,44.507104,False,1000,
+Fex Shuen,FexShuen,Base stock,Enchantment_Nature,Scroll of Nature,44.507104,False,1000,
+Fex Shuen,FexShuen,Base stock,Enchantment_Poison,Scroll of Plague,44.507104,False,1000,
+Fex Shuen,FexShuen,Base stock,Enchantment_Electricity,Scroll of Surge,44.507104,False,1000,
+Fex Shuen,FexShuen,Base stock,Enchantment_Water,Scroll of Water,44.507104,False,1000,
+Grossberg,Grocer,Base stock,Ammo_12Ga,Ammo Box (12ga),100.0,True,70,Always present in this stock.
+Grossberg,Grocer,Base stock,Ammo_556,Ammo Box (5.56mm),100.0,True,100,Always present in this stock.
+Grossberg,Grocer,Base stock,Ammo_50BMG,Ammo Box (50 BMG),100.0,True,100,Always present in this stock.
+Grossberg,Grocer,Base stock,Ammo_762,Ammo Box (7.62mm),100.0,True,120,Always present in this stock.
+Grossberg,Grocer,Base stock,Ammo_9mm,Ammo Box (9mm),100.0,True,50,Always present in this stock.
+Grossberg,Grocer,Base stock,Ammo_EnergyCell,Ammo Box (Energy Cells),100.0,True,100,Always present in this stock.
+Grossberg,Grocer,Base stock,Item_MeatSkewers,Meat Skewers,100.0,True,80,Always present in this stock.
+Grossberg,Grocer,Base stock,Item_BlackPepper,Black Pepper,76.421057,False,30,
+Grossberg,Grocer,Base stock,Item_Butter,Butter,76.421057,False,60,
+Grossberg,Grocer,Base stock,Item_CheeseTops,Cheese Tops,76.421057,False,60,
+Grossberg,Grocer,Base stock,Item_Cheeseburger,Cheeseburger,76.421057,False,250,
+Grossberg,Grocer,Base stock,Item_Egg,Egg,76.421057,False,30,
+Grossberg,Grocer,Base stock,Item_BeefJerky,Beef Jerky,50.952125,False,60,
+Grossberg,Grocer,Base stock,Item_BloodPudding,Blood Pudding,50.952125,False,90,
+Grossberg,Grocer,Base stock,Item_BottledWater,Bottled Water,50.952125,False,40,
+Grossberg,Grocer,Base stock,Item_Bread,Bread,50.952125,False,90,
+Grossberg,Grocer,Base stock,Item_Cacao,Cacao,50.952125,False,60,
+Grossberg,Grocer,Base stock,Item_Cereal,Cereal,50.952125,False,110,
+Grossberg,Grocer,Base stock,Item_LiverDumpling,Dumpling,50.952125,False,50,
+Grossberg,Grocer,Base stock,Item_Flour,Flour,50.952125,False,60,
+Grossberg,Grocer,Base stock,Item_FrenchHotdog,French Hotdog,50.952125,False,110,
+Grossberg,Grocer,Base stock,Item_HotSauce,Hot Sauce,50.952125,False,180,
+Grossberg,Grocer,Base stock,Item_HotSnax,Hot Snacks,50.952125,False,60,
+Grossberg,Grocer,Base stock,Item_Leverpastej,Leverpastej,50.952125,False,60,
+Grossberg,Grocer,Base stock,Item_MatchaTeaPowder,Matcha,50.952125,False,40,
+Grossberg,Grocer,Base stock,Item_MetalScrap,Metal Scrap,50.952125,False,100,
+Grossberg,Grocer,Base stock,Item_MysteryMeat,Mystery Meat,50.952125,False,60,
+Grossberg,Grocer,Base stock,Item_ChickenNashvilleHot,Nashville Hot Chicken,50.952125,False,220,
+Grossberg,Grocer,Base stock,Item_Wine,Red Wine,50.952125,False,200,
+Grossberg,Grocer,Base stock,Item_Salt,Salt,50.952125,False,10,
+Grossberg,Grocer,Base stock,Item_Soda,Slurf,50.952125,False,30,
+Grossberg,Grocer,Base stock,Item_Solution,Solution,50.952125,False,40,
+Grossberg,Grocer,Base stock,Item_Spagetti,Spaghetti,50.952125,False,30,
+Grossberg,Grocer,Base stock,Item_SpiceMix,Spice Mix,50.952125,False,30,
+Grossberg,Grocer,Base stock,Item_Sausage,Spicy Sausage,50.952125,False,60,
+Grossberg,Grocer,Base stock,Item_Sugar,Sugar,50.952125,False,60,
+Grossberg,Grocer,Base stock,Item_SulfCola,SulfCola,50.952125,False,300,
+Grossberg,Grocer,Base stock,Item_GumHubba,Sweet Gum,50.952125,False,80,
+Grossberg,Grocer,Base stock,Item_CaviarTubed,Tube Caviar,50.952125,False,240,
+Grossberg,Grocer,Secret stock,Item_Heart,Heart,100.0,True,200,Always present in this stock. | Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_HumanEye,Human eye,100.0,True,120,Always present in this stock. | Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_HumanFlesh,Human flesh,100.0,True,60,Always present in this stock. | Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_HumanSkin,Human skin,100.0,True,60,Always present in this stock. | Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_Bone,Bone,50.432083,False,35,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_CrawEye,Craw eye,50.432083,False,50,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_CrawSkin,Craw skin,50.432083,False,30,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_DogSkin,Dog Skin,50.432083,False,40,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_DogEye,Dog eye,50.432083,False,30,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_GoblinEye,Goblin eye,50.432083,False,30,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_GoblinFlesh,Goblin flesh,50.432083,False,50,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_GoblinSkin,Goblin skin,50.432083,False,30,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_ShrewEye,Hellshrew eye,50.432083,False,40,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_ShrewFlesh,Hellshrew flesh,50.432083,False,70,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_ShrewSkin,Hellshrew skin,50.432083,False,20,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Attachment_Insurance,Insurance,50.432083,False,10000,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_Intestines,Intestines,50.432083,False,40,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_Pancreas,Pancreas,50.432083,False,110,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Weapon_ProximityMine,Proximity Mine,50.432083,False,400,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_RobotBrain,Robot brain,50.432083,False,500,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_RobotControlUnit,Robot control unit,50.432083,False,250,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_RobotEye,Robot eye,50.432083,False,170,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_RobotFlesh,Robot flesh,50.432083,False,125,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_RobotHeart,Robot heart,50.432083,False,350,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_RobotHydraul,Robot hydraul,50.432083,False,240,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_RobotJoint,Robot joint pneumatic,50.432083,False,230,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_RobotPlate,Robot plate,50.432083,False,140,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_RobotSeptacoil,Robot septacoil,50.432083,False,100,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_LizardBladder,Shav'Wa bladder,50.432083,False,300,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_LizardEye,Shav'Wa eye,50.432083,False,35,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_LizardFlesh,Shav'Wa flesh,50.432083,False,50,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_LizardSkin,Shav'Wa skin,50.432083,False,100,Secret shop unlocked
+Grossberg,Grocer,Secret stock,Item_Tongue,Tongue,50.432083,False,100,Secret shop unlocked
+Haukland Salesman,HauklandSalesman,Base stock,Ammo_12Ga,Ammo Box (12ga),100.0,True,70,Always present in this stock.
+Haukland Salesman,HauklandSalesman,Base stock,Ammo_556,Ammo Box (5.56mm),100.0,True,100,Always present in this stock.
+Haukland Salesman,HauklandSalesman,Base stock,Ammo_50BMG,Ammo Box (50 BMG),100.0,True,100,Always present in this stock.
+Haukland Salesman,HauklandSalesman,Base stock,Ammo_762,Ammo Box (7.62mm),100.0,True,120,Always present in this stock.
+Haukland Salesman,HauklandSalesman,Base stock,Ammo_9mm,Ammo Box (9mm),100.0,True,50,Always present in this stock.
+Haukland Salesman,HauklandSalesman,Base stock,Ammo_EnergyCell,Ammo Box (Energy Cells),100.0,True,100,Always present in this stock.
+Haukland Salesman,HauklandSalesman,Base stock,Weapon_Corpsemaker,Corpsemaker,100.0,True,4000,Always present in this stock.
+Haukland Salesman,HauklandSalesman,Base stock,Weapon_Ferryman,Ferryman,100.0,True,9000,Always present in this stock.
+Haukland Salesman,HauklandSalesman,Base stock,Weapon_Gravekeeper,Gravekeeper,100.0,True,1000,Always present in this stock.
+Haukland Salesman,HauklandSalesman,Base stock,Attachment_HauklandFlashHider,Haukland Flash Hider,100.0,True,480,Always present in this stock.
+Haukland Salesman,HauklandSalesman,Base stock,Attachment_Suppressor556,Haukland Silencer,100.0,True,890,Always present in this stock.
+Haukland Salesman,HauklandSalesman,Base stock,Weapon_ProximityMine,Proximity Mine,100.0,True,400,Always present in this stock.
+Haukland Salesman,HauklandSalesman,Base stock,Item_WeaponRepairKit,Repair Kit,100.0,True,3000,Always present in this stock.
+Haukland Salesman,HauklandSalesman,Base stock,Attachment_Insurance,Insurance,50.0,False,10000,
+Jaques De Fector,PrepperDefector,Base stock,Ammo_12Ga,Ammo Box (12ga),100.0,True,70,Always present in this stock.
+Jaques De Fector,PrepperDefector,Base stock,Ammo_556,Ammo Box (5.56mm),100.0,True,100,Always present in this stock.
+Jaques De Fector,PrepperDefector,Base stock,Ammo_50BMG,Ammo Box (50 BMG),100.0,True,100,Always present in this stock.
+Jaques De Fector,PrepperDefector,Base stock,Ammo_762,Ammo Box (7.62mm),100.0,True,120,Always present in this stock.
+Jaques De Fector,PrepperDefector,Base stock,Ammo_9mm,Ammo Box (9mm),100.0,True,50,Always present in this stock.
+Jaques De Fector,PrepperDefector,Base stock,Ammo_EnergyCell,Ammo Box (Energy Cells),100.0,True,100,Always present in this stock.
+Jaques De Fector,PrepperDefector,Base stock,Item_Berries,Berries,100.0,True,40,Always present in this stock.
+Jaques De Fector,PrepperDefector,Base stock,Item_Jam,Berry Jam,100.0,True,90,Always present in this stock.
+Jaques De Fector,PrepperDefector,Base stock,Attachment_HuntingScope,Hunting Scope,100.0,True,550,Always present in this stock.
+Jaques De Fector,PrepperDefector,Base stock,Item_HuntingVest,Hunting Vest,100.0,True,800,Always present in this stock.
+Jaques De Fector,PrepperDefector,Base stock,Item_Marshmallow,Marshmallows,100.0,True,200,Always present in this stock.
+Jaques De Fector,PrepperDefector,Base stock,Item_WeaponRepairKit,Repair Kit,100.0,True,3000,Always present in this stock.
+Jaques De Fector,PrepperDefector,Base stock,Item_SulfCola,SulfCola,100.0,True,300,Always present in this stock.
+Jaques De Fector,PrepperDefector,Base stock,Item_Hazelnut,Hazelnut,67.527537,False,60,
+Jaques De Fector,PrepperDefector,Base stock,Item_PineNut,Pine nuts,67.527537,False,20,
+Jaques De Fector,PrepperDefector,Base stock,Item_Rodsopp,Rödsopp,67.527537,False,15,
+Jaques De Fector,PrepperDefector,Base stock,Item_Walnut,Walnut,67.527537,False,40,
+Jaques De Fector,PrepperDefector,Base stock,Item_NutMix,Nut Mix,41.495739,False,200,
+Jaques De Fector,PrepperDefector,Base stock,Item_NutSpread,Nut Spread,41.495739,False,220,
+Jaques De Fector,PrepperDefector,Base stock,Item_CryptKey,Crypt key,23.052774,False,5000,
+Jaques De Fector,PrepperDefector,Base stock,Weapon_ImpalaGravita,Impala Gravita,23.052774,False,3200,
+Jaques De Fector,PrepperDefector,Base stock,Attachment_Insurance,Insurance,23.052774,False,10000,
+Jaques De Fector,PrepperDefector,Base stock,Weapon_ProximityMine,Proximity Mine,9.827965,False,400,
+Qiosk,Qiosk,Base stock,Item_PoisonGum,Anti-Poison Gum,100.0,True,150,Always present in this stock.
+Qiosk,Qiosk,Base stock,Item_CuissesDeGrenouille,Cuisses De Grenouille,100.0,True,240,Always present in this stock.
+Qiosk,Qiosk,Base stock,Item_LiverDumpling,Dumpling,100.0,True,50,Always present in this stock.
+Qiosk,Qiosk,Base stock,Item_Worm,Earthworm,100.0,True,10,Always present in this stock.
+Qiosk,Qiosk,Base stock,Item_Escargot,Escargot,100.0,True,300,Always present in this stock.
+Qiosk,Qiosk,Base stock,Item_FrogLeg,Frog Leg,100.0,True,60,Always present in this stock.
+Qiosk,Qiosk,Base stock,Item_MatchaTeaCup,Green Tea,100.0,True,80,Always present in this stock.
+Qiosk,Qiosk,Base stock,Item_HotSnax,Hot Snacks,100.0,True,60,Always present in this stock.
+Qiosk,Qiosk,Base stock,Item_MycotaSquamata,Mycota Squamata,100.0,True,120,Always present in this stock.
+Qiosk,Qiosk,Base stock,Item_Paper,Paper,100.0,True,4,Always present in this stock.
+Qiosk,Qiosk,Base stock,Item_Snail,Snail,100.0,True,20,Always present in this stock.
+Qiosk,Qiosk,Base stock,Item_CrawEye,Craw eye,43.536972,False,50,
+Qiosk,Qiosk,Base stock,Item_CrawFlesh,Craw flesh,43.536972,False,40,
+Qiosk,Qiosk,Base stock,Item_CrawSkin,Craw skin,43.536972,False,30,
+Qiosk,Qiosk,Base stock,Item_CryptKey,Crypt key,43.536972,False,5000,
+Qiosk,Qiosk,Base stock,Item_HumanEye,Human eye,43.536972,False,120,
+Qiosk,Qiosk,Base stock,Item_HumanFlesh,Human flesh,43.536972,False,60,
+Qiosk,Qiosk,Base stock,Item_HumanSkin,Human skin,43.536972,False,60,
+Qiosk,Qiosk,Base stock,Weapon_PoisonGrenade,Jar of Poison,43.536972,False,100,
+Qiosk,Qiosk,Base stock,Item_Kidney,Kidney,43.536972,False,100,
+Qiosk,Qiosk,Base stock,Item_KidneyStone,Kidney Stone,43.536972,False,60,
+Qiosk,Qiosk,Base stock,Item_Mochi,Mochi,43.536972,False,65,
+Qiosk,Qiosk,Base stock,Item_Nigiri,Nigiri,43.536972,False,210,
+Qiosk,Qiosk,Base stock,Item_Onigiri,Onigiri,43.536972,False,210,
+Qiosk,Qiosk,Base stock,Item_Ramen,Ramen,43.536972,False,150,
+Qiosk,Qiosk,Base stock,Item_Sashimi,Sashimi,43.536972,False,220,
+Qiosk,Qiosk,Base stock,Enchantment_Voodoo,Scroll of Voodoo,43.536972,False,1200,
+Qiosk,Qiosk,Base stock,Enchantment_Water,Scroll of Water,43.536972,False,1000,
+Qiosk,Qiosk,Base stock,Item_Seaweed,Seaweed,43.536972,False,30,
+Qiosk,Qiosk,Secret stock,Ammo_12Ga,Ammo Box (12ga),100.0,True,70,Always present in this stock. | Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Ammo_556,Ammo Box (5.56mm),100.0,True,100,Always present in this stock. | Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Ammo_50BMG,Ammo Box (50 BMG),100.0,True,100,Always present in this stock. | Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Ammo_762,Ammo Box (7.62mm),100.0,True,120,Always present in this stock. | Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Ammo_9mm,Ammo Box (9mm),100.0,True,50,Always present in this stock. | Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Ammo_EnergyCell,Ammo Box (Energy Cells),100.0,True,100,Always present in this stock. | Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Item_WeaponRepairKit,Repair Kit,100.0,True,3000,Always present in this stock. | Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_TerrierURB,Terrier URB,16.124049,False,3000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Balthazar,.357 Balthazar,8.371934,False,3200,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Mario,1884 Mario,8.371934,False,1200,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_A12CMuzzleBrake,A12C Muzzle Brake,8.371934,False,480,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_Suppressor762,Aftermarket Haukland Silencer,8.371934,False,740,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Arbiter2,Arbiter 2,8.371934,False,600,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_AssaultScope,Assault Scope,8.371934,False,500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Augusta,Augusta,8.371934,False,3000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_BarrelExtension2i,"Barrel Extension 2""",8.371934,False,480,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_BarrelExtension4i,"Barrel Extension 4""",8.371934,False,480,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_BarrelExtension6i,"Barrel Extension 6""",8.371934,False,480,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Beck,Beck 8,8.371934,False,1800,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Blackwater,Blackwater,8.371934,False,3200,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Bo,Bo,8.371934,False,4000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Breacher8,Breacher 8,8.371934,False,1900,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_BreznikBMD,Breznik BMD,8.371934,False,480,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_BreznikBMDTactical,Breznik BMD (Tactical),8.371934,False,480,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Bronco,Bronco 89,8.371934,False,1500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_CYB47,CYB47,8.371934,False,4500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Catacoil,Catacoil Rapid X,8.371934,False,8000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Cavalier,Cavalier,8.371934,False,4000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Consumable_ChamberChisel50BMG,Chamber Chisel (.50 BMG),8.371934,False,3400,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Consumable_ChamberChisel12ga,Chamber Chisel (12ga),8.371934,False,7500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Consumable_ChamberChisel556,Chamber Chisel (5.56mm),8.371934,False,2200,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Consumable_ChamberChisel762,Chamber Chisel (7.62mm),8.371934,False,3000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Consumable_ChamberChisel9mm,Chamber Chisel (9mm),8.371934,False,700,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Chat-Pardeur98,Chat-Pardeur 98,8.371934,False,3500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_ChimeraRapid,Chimera Rapid,8.371934,False,4000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_CompactSight,Compact Sight,8.371934,False,500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Corpsemaker,Corpsemaker,8.371934,False,4000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Item_CryptKey,Crypt key,8.371934,False,5000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_D4RT,D4RT,8.371934,False,3200,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_DeathStar,Death Star,8.371934,False,3200,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_DeathsToll,Death's Toll,8.371934,False,7000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Dolphin99,Dolphin 99,8.371934,False,3200,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Drifter9,Drifter 9,8.371934,False,500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Duhar,Duhar,8.371934,False,8000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Farsight,Farsight,8.371934,False,5500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Ferryman,Ferryman,8.371934,False,9000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_FlickerZip,Flicker Zip,8.371934,False,2000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Flock,Flock,8.371934,False,3500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Gravekeeper,Gravekeeper,8.371934,False,1000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_GunCrank,Gun Crank,8.371934,False,680,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_HauklandFlashHider,Haukland Flash Hider,8.371934,False,480,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_Suppressor556,Haukland Silencer,8.371934,False,890,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_HellnBack,HellnBack,8.371934,False,3000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_HolographicSight,Holographic Sight,8.371934,False,230,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_HuntingScope,Hunting Scope,8.371934,False,550,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_ImpalaGravita,Impala Gravita,8.371934,False,3200,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_ImprovisedBarrelExtension,Improvised Barrel Extension,8.371934,False,300,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_Insurance,Insurance,8.371934,False,10000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Katana,Katana,8.371934,False,4200,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_KleinBauer,Klein Bauer,8.371934,False,4000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Knop,Knop .22,8.371934,False,1500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Longboy,Longboy,8.371934,False,9000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_M11Ramshack,M11A2 Fisk,8.371934,False,7700,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_PierreFusil,M182 Pierre-Fusil,8.371934,False,5000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Termite,M3 Termite,8.371934,False,1400,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_SuppressorCan,"M87 ""Albatross"" Silencer",8.371934,False,550,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Majordome,Majordome,8.371934,False,8000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Mossman,Mossman,8.371934,False,1500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Mowlock,Mowlock,8.371934,False,2200,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_NeuraxisF22,Neuraxis F22,8.371934,False,5000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_LilyOfTheNight,Nightlily,8.371934,False,9000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Nunchaku,Nunchaku,8.371934,False,3500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_PalehorseTopclipper,Palehorse Topclipper,8.371934,False,3000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_PloikaC,Ploika Compact,8.371934,False,910,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_PrimingBolt,Priming Bolt,8.371934,False,680,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_ReconScope,Recon Scope,8.371934,False,280,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_ReflexSight,Reflex Sight,8.371934,False,320,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Rektor,Rektor 100rd,8.371934,False,8000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Rokua,Rokua .308,8.371934,False,7000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_Suppressor9mm,SR-P3 Silencer,8.371934,False,580,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Sai,Sai,8.371934,False,3800,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Salamander,Salamander,8.371934,False,5000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_ShroudedBarrelExtension,Shrouded Barrel Extension,8.371934,False,480,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_SniperScope,Sniper Scope,8.371934,False,700,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Snut38,Snut .38,8.371934,False,500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Socom9,Socom 9,8.371934,False,1900,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_SocomACR,Socom ACR,8.371934,False,3500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Songbird,Songbird,8.371934,False,6500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_StarAndWitness,Star & Witness,8.371934,False,2500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_TailorMarksman,TailorMarksman,8.371934,False,3500,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Typhoon,Type 80 Typhoon,8.371934,False,5000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Unknown,Unknown,8.371934,False,2400,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Valet,Valet,8.371934,False,4800,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Vrede,Vrede,8.371934,False,3000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Attachment_WarmageCompensator,Warmage Compensator,8.371934,False,480,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Warpig,Warpig,8.371934,False,7000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_Wingman,Wingman,8.371934,False,6000,Secret shop unlocked
+Qiosk,Qiosk,Secret stock,Weapon_WyattPulsar,Wyatt PULSAR,8.371934,False,2000,Secret shop unlocked
+Ralphie,CongregationRepairman,Base stock,Ammo_12Ga,Ammo Box (12ga),100.0,True,70,Always present in this stock.
+Ralphie,CongregationRepairman,Base stock,Ammo_556,Ammo Box (5.56mm),100.0,True,100,Always present in this stock.
+Ralphie,CongregationRepairman,Base stock,Ammo_50BMG,Ammo Box (50 BMG),100.0,True,100,Always present in this stock.
+Ralphie,CongregationRepairman,Base stock,Ammo_762,Ammo Box (7.62mm),100.0,True,120,Always present in this stock.
+Ralphie,CongregationRepairman,Base stock,Ammo_9mm,Ammo Box (9mm),100.0,True,50,Always present in this stock.
+Ralphie,CongregationRepairman,Base stock,Ammo_EnergyCell,Ammo Box (Energy Cells),100.0,True,100,Always present in this stock.
+Ralphie,CongregationRepairman,Base stock,Item_MetalScrap,Metal Scrap,100.0,True,100,Always present in this stock.
+Ralphie,CongregationRepairman,Base stock,Weapon_PineappleGrenade,Pineapple Grenade,100.0,True,200,Always present in this stock.
+Ralphie,CongregationRepairman,Base stock,Item_WeaponRepairKit,Repair Kit,100.0,True,3000,Always present in this stock.
+Ralphie,CongregationRepairman,Base stock,Item_Solution,Solution,100.0,True,40,Always present in this stock.
+Ralphie,CongregationRepairman,Base stock,Attachment_A12CMuzzleBrake,A12C Muzzle Brake,15.567762,False,480,
+Ralphie,CongregationRepairman,Base stock,Attachment_Suppressor762,Aftermarket Haukland Silencer,15.567762,False,740,
+Ralphie,CongregationRepairman,Base stock,Attachment_AssaultScope,Assault Scope,15.567762,False,500,
+Ralphie,CongregationRepairman,Base stock,Attachment_BarrelExtension2i,"Barrel Extension 2""",15.567762,False,480,
+Ralphie,CongregationRepairman,Base stock,Attachment_BarrelExtension4i,"Barrel Extension 4""",15.567762,False,480,
+Ralphie,CongregationRepairman,Base stock,Attachment_BarrelExtension6i,"Barrel Extension 6""",15.567762,False,480,
+Ralphie,CongregationRepairman,Base stock,Attachment_BreznikBMD,Breznik BMD,15.567762,False,480,
+Ralphie,CongregationRepairman,Base stock,Attachment_BreznikBMDTactical,Breznik BMD (Tactical),15.567762,False,480,
+Ralphie,CongregationRepairman,Base stock,Consumable_ChamberChisel9mm,Chamber Chisel (9mm),15.567762,False,700,
+Ralphie,CongregationRepairman,Base stock,Attachment_CompactSight,Compact Sight,15.567762,False,500,
+Ralphie,CongregationRepairman,Base stock,Attachment_HauklandFlashHider,Haukland Flash Hider,15.567762,False,480,
+Ralphie,CongregationRepairman,Base stock,Attachment_Suppressor556,Haukland Silencer,15.567762,False,890,
+Ralphie,CongregationRepairman,Base stock,Attachment_HolographicSight,Holographic Sight,15.567762,False,230,
+Ralphie,CongregationRepairman,Base stock,Attachment_HuntingScope,Hunting Scope,15.567762,False,550,
+Ralphie,CongregationRepairman,Base stock,Attachment_ImprovisedBarrelExtension,Improvised Barrel Extension,15.567762,False,300,
+Ralphie,CongregationRepairman,Base stock,Attachment_Insurance,Insurance,15.567762,False,10000,
+Ralphie,CongregationRepairman,Base stock,Attachment_SuppressorCan,"M87 ""Albatross"" Silencer",15.567762,False,550,
+Ralphie,CongregationRepairman,Base stock,Weapon_ProximityMine,Proximity Mine,15.567762,False,400,
+Ralphie,CongregationRepairman,Base stock,Attachment_ReconScope,Recon Scope,15.567762,False,280,
+Ralphie,CongregationRepairman,Base stock,Attachment_ReflexSight,Reflex Sight,15.567762,False,320,
+Ralphie,CongregationRepairman,Base stock,Attachment_Suppressor9mm,SR-P3 Silencer,15.567762,False,580,
+Ralphie,CongregationRepairman,Base stock,Attachment_ShroudedBarrelExtension,Shrouded Barrel Extension,15.567762,False,480,
+Ralphie,CongregationRepairman,Base stock,Attachment_SniperScope,Sniper Scope,15.567762,False,700,
+Ralphie,CongregationRepairman,Base stock,Attachment_WarmageCompensator,Warmage Compensator,15.567762,False,480,
+Ralphie,CongregationRepairman,Base stock,Consumable_ChamberChisel556,Chamber Chisel (5.56mm),11.871634,False,2200,
+Ralphie,CongregationRepairman,Base stock,Consumable_ChamberChisel50BMG,Chamber Chisel (.50 BMG),8.047182,False,3400,
+Ralphie,CongregationRepairman,Base stock,Consumable_ChamberChisel12ga,Chamber Chisel (12ga),8.047182,False,7500,
+Ralphie,CongregationRepairman,Base stock,Consumable_ChamberChisel762,Chamber Chisel (7.62mm),8.047182,False,3000,
+Ralphie,CongregationRepairman,Base stock,Attachment_GunCrank,Gun Crank,8.047182,False,680,
+Ralphie,CongregationRepairman,Base stock,Attachment_PrimingBolt,Priming Bolt,8.047182,False,680,
+Ralphie,CongregationRepairman,Base stock,Attachment_LaserSightOrange,Laser Sight,3.283784,False,500,
+Ralphie,CongregationRepairman,Base stock,Attachment_LaserSightTeal,Laser Sight,3.283784,False,500,
+Ralphie,CongregationRepairman,Base stock,Attachment_LaserSightGreen,Laser Sight,3.283784,False,280,
+Ralphie,CongregationRepairman,Base stock,Attachment_LaserSightLightBlue,Laser Sight,3.283784,False,500,
+Ralphie,CongregationRepairman,Base stock,Attachment_LaserSightRosePink,Laser Sight,3.283784,False,500,
+Ralphie,CongregationRepairman,Base stock,Attachment_LaserSightPoop,Laser Sight,3.283784,False,500,
+Ralphie,CongregationRepairman,Base stock,Attachment_LaserSightRed,Laser Sight,3.283784,False,280,
+Ralphie,CongregationRepairman,Base stock,Attachment_LaserSightMagenta,Laser Sight,3.283784,False,500,
+Ralphie,CongregationRepairman,Base stock,Attachment_LaserSightBone,Laser Sight,3.283784,False,500,
+Ralphie,CongregationRepairman,Base stock,Attachment_LaserSightLime,Laser Sight,3.283784,False,500,
+Ralphie,CongregationRepairman,Base stock,Attachment_LaserSightYellow,Laser Sight,3.283784,False,500,
+Ralphie,CongregationRepairman,Base stock,Attachment_LaserSightDenimBlue,Laser Sight,3.283784,False,500,
+Ralphie,CongregationRepairman,Base stock,Attachment_LaserSightPurple,Laser Sight,3.283784,False,500,
+Ralphie,CongregationRepairman,Base stock,Attachment_LaserSightTangerine,Laser Sight,3.283784,False,500,
+Rat Queen,RatQueen,Base stock,Ammo_12Ga,Ammo Box (12ga),100.0,True,70,Always present in this stock.
+Rat Queen,RatQueen,Base stock,Ammo_556,Ammo Box (5.56mm),100.0,True,100,Always present in this stock.
+Rat Queen,RatQueen,Base stock,Ammo_762,Ammo Box (7.62mm),100.0,True,120,Always present in this stock.
+Rat Queen,RatQueen,Base stock,Ammo_9mm,Ammo Box (9mm),100.0,True,50,Always present in this stock.
+Rat Queen,RatQueen,Base stock,Ammo_EnergyCell,Ammo Box (Energy Cells),100.0,True,100,Always present in this stock.
+Rat Queen,RatQueen,Base stock,Item_Cheese,Cheese,100.0,True,100,Always present in this stock.
+Rat Queen,RatQueen,Base stock,Item_CottonSwab,Cotton Swabs,100.0,True,25,Always present in this stock.
+Rat Queen,RatQueen,Base stock,Item_KidneyPie,Kidney Pie,100.0,True,90,Always present in this stock.
+Rat Queen,RatQueen,Base stock,Item_NutSpread,Nut Spread,100.0,True,220,Always present in this stock.
+Rat Queen,RatQueen,Base stock,Item_Paper,Paper,100.0,True,4,Always present in this stock.
+Rat Queen,RatQueen,Base stock,Item_RubberBoot,Rubber Boot,62.240091,False,550,
+Rat Queen,RatQueen,Base stock,Item_SandwichCheese,Cheese Sandwich,51.34348,False,85,
+Rat Queen,RatQueen,Base stock,Item_FluffyHat,Fluffy Hat,37.736425,False,300,
+Rat Queen,RatQueen,Base stock,Item_MacNCheese,Mac'n'Cheese,37.736425,False,90,
+Rat Queen,RatQueen,Base stock,Weapon_Mossman,Mossman,37.736425,False,1500,
+Rat Queen,RatQueen,Base stock,Item_PillowArmor,Pillow Armor,37.736425,False,1500,
+Rat Queen,RatQueen,Base stock,Item_WeaponRepairKit,Repair Kit,37.736425,False,3000,
+Rat Queen,RatQueen,Base stock,Item_Rubber,Rubber,37.736425,False,10,
+Rat Queen,RatQueen,Base stock,Enchantment_Poison,Scroll of Plague,37.736425,False,1000,
+Rat Queen,RatQueen,Base stock,Enchantment_Voodoo,Scroll of Voodoo,37.736425,False,1200,
+Rat Queen,RatQueen,Base stock,Enchantment_Water,Scroll of Water,37.736425,False,1000,
+Rat Queen,RatQueen,Base stock,Item_CheeseTops,Cheese Tops,20.846357,False,60,
+Rat Queen,RatQueen,Base stock,Item_Cheeseburger,Cheeseburger,20.846357,False,250,
+Rat Queen,RatQueen,Base stock,Attachment_Insurance,Insurance,20.846357,False,10000,
+Rat Queen,RatQueen,Base stock,Item_Kidney,Kidney,20.846357,False,100,
+Rat Queen,RatQueen,Base stock,Item_KidneyStone,Kidney Stone,20.846357,False,60,
+Rat Queen,RatQueen,Base stock,Enchantment_Noxiosa,Scroll of Noxiosa,20.846357,False,3000,
+Scholar,CongregationScholar,Base stock,Ammo_12Ga,Ammo Box (12ga),100.0,True,70,Always present in this stock.
+Scholar,CongregationScholar,Base stock,Ammo_556,Ammo Box (5.56mm),100.0,True,100,Always present in this stock.
+Scholar,CongregationScholar,Base stock,Ammo_50BMG,Ammo Box (50 BMG),100.0,True,100,Always present in this stock.
+Scholar,CongregationScholar,Base stock,Ammo_762,Ammo Box (7.62mm),100.0,True,120,Always present in this stock.
+Scholar,CongregationScholar,Base stock,Ammo_9mm,Ammo Box (9mm),100.0,True,50,Always present in this stock.
+Scholar,CongregationScholar,Base stock,Ammo_EnergyCell,Ammo Box (Energy Cells),100.0,True,100,Always present in this stock.
+Scholar,CongregationScholar,Base stock,Enchantment_UnlabeledOil,Unlabeled Oil,100.0,True,300,Always present in this stock.
+Scholar,CongregationScholar,Base stock,Enchantment_BigTaxOil,Big Tax Oil,8.915787,False,220,
+Scholar,CongregationScholar,Base stock,Enchantment_HyperLeadOil,Hyper Lead Oil,8.915787,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_AnabolicOil,!Anabolic Oil,4.55328,False,250,
+Scholar,CongregationScholar,Base stock,Enchantment_ChronoOil,!Chrono Oil,4.55328,False,250,
+Scholar,CongregationScholar,Base stock,Enchantment_DelayedHyperTubeOil,!Delayed Hyper Tube Oil,4.55328,False,400,
+Scholar,CongregationScholar,Base stock,Enchantment_FastBetOil,!Fast Bet Oil,4.55328,False,450,
+Scholar,CongregationScholar,Base stock,Enchantment_FlakeOil,!Flake Oil,4.55328,False,250,
+Scholar,CongregationScholar,Base stock,Enchantment_FleetingOil,!Fleeting Oil,4.55328,False,450,
+Scholar,CongregationScholar,Base stock,Enchantment_FreakOil,!Freak Oil,4.55328,False,250,
+Scholar,CongregationScholar,Base stock,Enchantment_GranderSchemeOil,!Grander Scheme Oil,4.55328,False,350,
+Scholar,CongregationScholar,Base stock,Enchantment_GustOil,!Gust Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_InstantOil,!Instant Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_MicroWingOil,!Micro Wing Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_MuzzleOil,!Muzzle Oil,4.55328,False,250,
+Scholar,CongregationScholar,Base stock,Enchantment_OptimumOil,!Optimum Oil,4.55328,False,250,
+Scholar,CongregationScholar,Base stock,Enchantment_PhaseDartOil,!Phase Dart Oil,4.55328,False,230,
+Scholar,CongregationScholar,Base stock,Enchantment_PsychoOil,!Psycho Oil,4.55328,False,250,
+Scholar,CongregationScholar,Base stock,Enchantment_SoldierOil,!Soldier Oil,4.55328,False,250,
+Scholar,CongregationScholar,Base stock,Enchantment_SpaceRipOil,!Space Rip Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_SpiderOil,!Spider Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_TemporalOil,!Temporal Oil,4.55328,False,400,
+Scholar,CongregationScholar,Base stock,Enchantment_TimeArrowOil,!Time Arrow Oil,4.55328,False,200,
+Scholar,CongregationScholar,Base stock,Enchantment_TimeBoltOil,!Time Bolt Oil,4.55328,False,370,
+Scholar,CongregationScholar,Base stock,Enchantment_TimingOil,!Timing Oil,4.55328,False,220,
+Scholar,CongregationScholar,Base stock,Enchantment_TurbulenceOil,!Turbulence Oil,4.55328,False,600,
+Scholar,CongregationScholar,Base stock,Enchantment_WarpOil,!Warp Oil,4.55328,False,225,
+Scholar,CongregationScholar,Base stock,Enchantment_ZoomingOil,!Zooming Oil,4.55328,False,450,
+Scholar,CongregationScholar,Base stock,Enchantment_ActionOil,Action Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_AddDamageOil,Add Damage Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_AimlessOil,Aimless Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_AirSoftOil,Airsoft Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_AltruisticOil,Altruistic Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_ArkanoidOil,Arkanoid Oil,4.55328,False,1200,
+Scholar,CongregationScholar,Base stock,Enchantment_ArteryOil,Artery Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_ArtilleryOil,Artillery Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_AsceticOil,Ascetic Oil,4.55328,False,350,
+Scholar,CongregationScholar,Base stock,Enchantment_AttackSpeedOil,Attack Speed Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_AxeOil,Axe Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_BBOil,BB Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_BadPlanetOil,Bad Planet Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_BanditOil,Bandit Oil,4.55328,False,600,
+Scholar,CongregationScholar,Base stock,Enchantment_BigOil,Big Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_BirthOil,Birth Oil,4.55328,False,100,
+Scholar,CongregationScholar,Base stock,Enchantment_BlackFridayOil,Black Friday Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_BlindfoldOil,Blindfold Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_BlurtOil,Blurt Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_BombardOil,Bombard Oil,4.55328,False,600,
+Scholar,CongregationScholar,Base stock,Enchantment_BoomstickOil,Boomstick Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_BoulderOil,Boulder Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_BowlOil,Bowl Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_BracedOil,Braced Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_BruteOil,Brute Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_BulkOil,Bulk Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_BystanderOil,Bystander Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_CarefreeOil,Carefree Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_CarefulOil,Careful Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_CarelessSplitterOil,Careless Splitter Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_CartoonOil,Cartoon Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_CasualOil,Casual Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_CheapOil,Cheap Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_ChonkOil,Chonk Oil,4.55328,False,200,
+Scholar,CongregationScholar,Base stock,Enchantment_ChubOil,Chub Oil,4.55328,False,100,
+Scholar,CongregationScholar,Base stock,Enchantment_ClashOil,Clash Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_ClumpOil,Clump Oil,4.55328,False,175,
+Scholar,CongregationScholar,Base stock,Enchantment_CollateralOil,Collateral Oil,4.55328,False,350,
+Scholar,CongregationScholar,Base stock,Enchantment_ComplicatedOil,Complicated Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_CompoOil,Compo Oil,4.55328,False,1100,
+Scholar,CongregationScholar,Base stock,Enchantment_ConfidenceOil,Confidence Oil,4.55328,False,750,
+Scholar,CongregationScholar,Base stock,Enchantment_CongestionOil,Congestion Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_ConsiderateOil,Considerate Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_ContainedForceOil,Contained Force Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_CriticalOil,Critical Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_CycleOil,Cycle Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_DamageOil,Damage Oil,4.55328,False,1300,
+Scholar,CongregationScholar,Base stock,Enchantment_DeadCenterOil,Dead Center Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_DenseOil,Dense Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_DetuneOil,Detune Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_DischargeOil,Discharge Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_DisposableOil,Disposable Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_DivisionOil,Division Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_DoOverOil,Do-over Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_DoubleFireOil,Double Fire Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_DoubleLockOil,Double Lock Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_DoubleNothingOil,Double Nothing Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_DumDumOil,Dum Dum Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_DynamicOil,Dynamic Oil,4.55328,False,450,
+Scholar,CongregationScholar,Base stock,Enchantment_EasyOil,Easy Oil,4.55328,False,900,
+Scholar,CongregationScholar,Base stock,Enchantment_EasyPlopOil,Easy Plop Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_ElephantOil,Elephant Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_SoftBulletOil,Enchantment_SoftBulletOil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_ExcessiveForceOil,Excessive Force Oil,4.55328,False,400,
+Scholar,CongregationScholar,Base stock,Enchantment_ExcessivePowderOil,Excessive Powder Oil,4.55328,False,150,
+Scholar,CongregationScholar,Base stock,Enchantment_ExoticBarrelOil,Exotic Barrel Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_ExpanderOil,Expander Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_FarsightedOil,Farsighted Oil,4.55328,False,200,
+Scholar,CongregationScholar,Base stock,Enchantment_FeatureGun,FeatureGun,4.55328,False,1200,
+Scholar,CongregationScholar,Base stock,Enchantment_FidgetLordOil,Fidget Lord Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_FidgetOil,Fidget Oil,4.55328,False,450,
+Scholar,CongregationScholar,Base stock,Enchantment_FirstBloodOil,First Blood Oil,4.55328,False,1200,
+Scholar,CongregationScholar,Base stock,Enchantment_FlatEnergyOil,Flat Energy Oil,4.55328,False,400,
+Scholar,CongregationScholar,Base stock,Enchantment_FleaOil,Flea Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_FlopOil,Flop Oil,4.55328,False,400,
+Scholar,CongregationScholar,Base stock,Enchantment_FlowFunnelOil,Flow Funnel Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_FoodStampOil,Food Stamp Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_FragileSystemOil,Fragile System Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_FranciscanOil,Franciscan Oil,4.55328,False,450,
+Scholar,CongregationScholar,Base stock,Enchantment_FrugalOil,Frugal Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_GamblerOil,Gambler Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_GargantuanOil,Gargantuan Oil,4.55328,False,400,
+Scholar,CongregationScholar,Base stock,Enchantment_GeminiOil,Gemini Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_GentleOil,Gentle Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_GlassCannonOil,Glass Cannon Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_GreatOil,Great Oil,4.55328,False,450,
+Scholar,CongregationScholar,Base stock,Enchantment_GroundedOil,Grounded Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_GunslingerOil,Gunslinger Oil,4.55328,False,900,
+Scholar,CongregationScholar,Base stock,Enchantment_HappyAccidentOil,Happy Accident Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_HeavyLeadOil,Heavy Lead Oil,4.55328,False,100,
+Scholar,CongregationScholar,Base stock,Enchantment_HeavyOil,Heavy Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_HeavyPocketsOil,Heavy Pockets  Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_HeftyOil,Hefty Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_HeliumOil,Helium Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_HighGradeOil,High Grade Oil,4.55328,False,1200,
+Scholar,CongregationScholar,Base stock,Enchantment_HipBlasterOil,Hip Blaster Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_HipMarksmanOil,Hip Marksman Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_HoopOil,Hoop Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_HunterOil,Hunter Oil,4.55328,False,1100,
+Scholar,CongregationScholar,Base stock,Enchantment_HustlerOil,Hustler Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_ImperfectOil,Imperfect Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_InconsiderateOil,Inconsiderate Oil,4.55328,False,250,
+Scholar,CongregationScholar,Base stock,Enchantment_InheritedOil,Inherited Oil,4.55328,False,1500,
+Scholar,CongregationScholar,Base stock,Enchantment_JudgementOil,Judgement Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_JudoOil,Judo Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_JungianOil,Jungian Oil,4.55328,False,600,
+Scholar,CongregationScholar,Base stock,Enchantment_KeepOil,Keep Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_KickerOil,Kicker Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_KnockbackOil,Knockback Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_KravMagaOil,Krav Maga Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_LastDropOil,Last Drop Oil,4.55328,False,250,
+Scholar,CongregationScholar,Base stock,Enchantment_LateBoomOil,Late Boom Oil,4.55328,False,150,
+Scholar,CongregationScholar,Base stock,Enchantment_LauncherOil,Launcher Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_LazyOil,Lazy Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_LessRecoilOil,Less Recoil Oil,4.55328,False,1200,
+Scholar,CongregationScholar,Base stock,Enchantment_LightweightOil,Lightweight Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_LongshotOil,Longshot Oil,4.55328,False,1200,
+Scholar,CongregationScholar,Base stock,Enchantment_LostInFocusOil,Lost In Focus Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_LowRollerOil,Low Roller Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_MachineOil,Machine Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_MainDisciplineOil,Main Discipline Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_MainFocusOil,Main Focus Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_ManifestationOil,Manifestation Oil,4.55328,False,1100,
+Scholar,CongregationScholar,Base stock,Enchantment_MantisShrimpOil,Mantis Shrimp Oil,4.55328,False,600,
+Scholar,CongregationScholar,Base stock,Enchantment_MatrixOil,Matrix Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_MedicinBallOil,Medicin Ball Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_ModernTechnologyOil,Modern Technology Oil,4.55328,False,600,
+Scholar,CongregationScholar,Base stock,Enchantment_MosquitoOil,Mosquito Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_MuleOil,Mule Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_MultichamberOil,Multichamber Oil,4.55328,False,1200,
+Scholar,CongregationScholar,Base stock,Enchantment_MultishotOil,Multishot Oil,4.55328,False,600,
+Scholar,CongregationScholar,Base stock,Enchantment_NeedleeyeOil,Needleeye Oil,4.55328,False,200,
+Scholar,CongregationScholar,Base stock,Enchantment_NerfOil,Nerf Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_NoLookOil,No Look Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_NoNeedOil,No Need Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_OutOfTheBoxOil,Out of the Box Oil,4.55328,False,400,
+Scholar,CongregationScholar,Base stock,Enchantment_OverOil,Over Oil,4.55328,False,400,
+Scholar,CongregationScholar,Base stock,Enchantment_OverclockOil,Overclock Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_OverdoseOil,Overdose Oil,4.55328,False,100,
+Scholar,CongregationScholar,Base stock,Enchantment_ParallelMagOil,Parallel Mag Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_PeashooterOil,Peashooter Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_PenetrationOil,Penetration Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_PerfectBounceOil,Perfect Bounce Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_PerforateOil,Perforate Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_PlinkerOil,Plinker Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_PlopBackOil,Plop Back Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_PoolOil,Pool Oil,4.55328,False,1200,
+Scholar,CongregationScholar,Base stock,Enchantment_PotatoOil,Potato Oil,4.55328,False,400,
+Scholar,CongregationScholar,Base stock,Enchantment_PotShotOil,Potshot Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_PuncherOil,Puncher Oil,4.55328,False,1200,
+Scholar,CongregationScholar,Base stock,Enchantment_PunctureOil,Puncture Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_PurseGunOil,Purse Gun Oil,4.55328,False,1200,
+Scholar,CongregationScholar,Base stock,Enchantment_RamOil,Ram Oil,4.55328,False,350,
+Scholar,CongregationScholar,Base stock,Enchantment_RapidInternalsOil,Rapid Internals Oil,4.55328,False,400,
+Scholar,CongregationScholar,Base stock,Enchantment_ReadyOil,Ready Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_ReboundOil,Rebound Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_RecycleOil,Recycle Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_RelaxOil,Relax Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_ReleaseOil,Release Oil,4.55328,False,1100,
+Scholar,CongregationScholar,Base stock,Enchantment_ReloadOil,Reload Oil,4.55328,False,1100,
+Scholar,CongregationScholar,Base stock,Enchantment_RicochetOil,RicochetOil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_RigidSystemOil,Rigid System Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_RigorOil,Rigor Oil,4.55328,False,125,
+Scholar,CongregationScholar,Base stock,Enchantment_RiotOil,Riot Oil,4.55328,False,520,
+Scholar,CongregationScholar,Base stock,Enchantment_RobustMechanicsOil,Robust Mechanics Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_RookieOil,Rookie Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_RubberOil,Rubber Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_RushJobOil,Rush Job Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_SafetyOil,Safety Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_SaviourOil,Saviour Oil,4.55328,False,900,
+Scholar,CongregationScholar,Base stock,Enchantment_ScatterOil,Scatter Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_ScrambleOil,Scramble Oil,4.55328,False,600,
+Scholar,CongregationScholar,Base stock,Enchantment_SeatedFitOil,Seated Fit Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_SeatedOil,Seated Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_SectOil,Sect Oil,4.55328,False,600,
+Scholar,CongregationScholar,Base stock,Enchantment_SenderOil,Sender Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_SensibleOil,Sensible Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_ShavedClipOil,Shaved Clip Oil,4.55328,False,550,
+Scholar,CongregationScholar,Base stock,Enchantment_ShellManOil,Shellman Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_SherlockOil,Sherlock Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_ShoveOil,Shove Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_ShowerOil,Shower Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_ShredderOil,Shredder Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_SizeUpOil,Size Up Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_SkipOil,Skip Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_SlickOil,Slick Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_SlippyCoatingOil,Slippy Coating Oil,4.55328,False,1200,
+Scholar,CongregationScholar,Base stock,Enchantment_SlotmachineOil,Slotmachine Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_SlowPunchOil,Slow Punch Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_SmartBulletOil,Smart Bullet Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_SmashOil,Smash Oil,4.55328,False,600,
+Scholar,CongregationScholar,Base stock,Enchantment_SolidOil,Solid Oil,4.55328,False,350,
+Scholar,CongregationScholar,Base stock,Enchantment_SpartanOil,Spartan Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_SpeedTradeOil,Speed Trade Oil,4.55328,False,400,
+Scholar,CongregationScholar,Base stock,Enchantment_SpitterOil,Spitter Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_SpreadOil,Spread Oil,4.55328,False,900,
+Scholar,CongregationScholar,Base stock,Enchantment_StabilityOil,Stability Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_StableHipOil,Stable Hip Oil,4.55328,False,1100,
+Scholar,CongregationScholar,Base stock,Enchantment_StationaryOil,Stationary Oil,4.55328,False,1200,
+Scholar,CongregationScholar,Base stock,Enchantment_StiffyFitOil,Stiffy Fit Oil,4.55328,False,900,
+Scholar,CongregationScholar,Base stock,Enchantment_StoicOil,Stoic Oil,4.55328,False,1100,
+Scholar,CongregationScholar,Base stock,Enchantment_SturdyOil,Sturdy Oil,4.55328,False,450,
+Scholar,CongregationScholar,Base stock,Enchantment_SupressiveOil,Supressive Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_SurgicalLaserOil,Surgical Laser Oil,4.55328,False,400,
+Scholar,CongregationScholar,Base stock,Enchantment_SynchronicityOil,Synchronicity Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_TacticalOil,Tactical Oil,4.55328,False,650,
+Scholar,CongregationScholar,Base stock,Enchantment_TandemOil,Tandem Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_TaskOil,Task Oil,4.55328,False,900,
+Scholar,CongregationScholar,Base stock,Enchantment_TechSupportOil,Tech Support Oil,4.55328,False,1100,
+Scholar,CongregationScholar,Base stock,Enchantment_TensionOil,Tension Oil,4.55328,False,1100,
+Scholar,CongregationScholar,Base stock,Enchantment_TerminatorOil,Terminator Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_TetrisOil,Tetris Oil,4.55328,False,1200,
+Scholar,CongregationScholar,Base stock,Enchantment_ThoroughOil,Thorough Oil,4.55328,False,900,
+Scholar,CongregationScholar,Base stock,Enchantment_TightOil,Tight Oil,4.55328,False,400,
+Scholar,CongregationScholar,Base stock,Enchantment_TooMuchOil,Too Much Oil,4.55328,False,900,
+Scholar,CongregationScholar,Base stock,Enchantment_TrustyOldOil,Trusty Old Oil,4.55328,False,750,
+Scholar,CongregationScholar,Base stock,Enchantment_TwiceOil,Twice Oil,4.55328,False,1000,
+Scholar,CongregationScholar,Base stock,Enchantment_TwoTimeOil,Two Time Oil,4.55328,False,1300,
+Scholar,CongregationScholar,Base stock,Enchantment_UntechnicalOil,Untechnical Oil,4.55328,False,300,
+Scholar,CongregationScholar,Base stock,Enchantment_UntightenedScrewOil,Untightened Screw Oil,4.55328,False,600,
+Scholar,CongregationScholar,Base stock,Enchantment_VasectomyOil,Vasectomy Oil,4.55328,False,700,
+Scholar,CongregationScholar,Base stock,Enchantment_VeganOil,Vegan Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_VegetableOil,Vegetable Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_WalkEasyOil,Walk Easy Oil,4.55328,False,250,
+Scholar,CongregationScholar,Base stock,Enchantment_WasterOil,Waster Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_WhosCountingOil,Whos Counting Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_WobbleOil,Wobble Oil,4.55328,False,800,
+Scholar,CongregationScholar,Base stock,Enchantment_XanaxOil,Xanax Oil,4.55328,False,500,
+Scholar,CongregationScholar,Base stock,Enchantment_ZeroFucksOil,Zero Fucks Oil,4.55328,False,800,
+Skrip,Skrip,Base stock,Ammo_12Ga,Ammo Box (12ga),100.0,True,70,Always present in this stock.
+Skrip,Skrip,Base stock,Ammo_556,Ammo Box (5.56mm),100.0,True,100,Always present in this stock.
+Skrip,Skrip,Base stock,Ammo_50BMG,Ammo Box (50 BMG),100.0,True,100,Always present in this stock.
+Skrip,Skrip,Base stock,Ammo_762,Ammo Box (7.62mm),100.0,True,120,Always present in this stock.
+Skrip,Skrip,Base stock,Ammo_9mm,Ammo Box (9mm),100.0,True,50,Always present in this stock.
+Skrip,Skrip,Base stock,Ammo_EnergyCell,Ammo Box (Energy Cells),100.0,True,100,Always present in this stock.
+Skrip,Skrip,Base stock,Attachment_ImprovisedBarrelExtension,Improvised Barrel Extension,100.0,True,300,Always present in this stock.
+Skrip,Skrip,Base stock,Weapon_Mossman,Mossman,100.0,True,1500,Always present in this stock.
+Skrip,Skrip,Base stock,Item_Paper,Paper,100.0,True,4,Always present in this stock.
+Skrip,Skrip,Base stock,Item_Porridge,Porridge,100.0,True,30,Always present in this stock.
+Skrip,Skrip,Base stock,Weapon_ProximityMine,Proximity Mine,100.0,True,400,Always present in this stock.
+Skrip,Skrip,Base stock,Item_Soda,Slurf,100.0,True,30,Always present in this stock.
+Skrip,Skrip,Base stock,Weapon_Snut38,Snut .38,100.0,True,500,Always present in this stock.
+Skrip,Skrip,Base stock,Item_BadassVest,Badass Vest,11.585541,False,800,
+Skrip,Skrip,Base stock,Item_BlueSlipper,Blue Slipper,11.585541,False,100,
+Skrip,Skrip,Base stock,Item_EncryptedHoodie,Encrypted Hoodie,11.585541,False,300,
+Skrip,Skrip,Base stock,Item_Tunic,Green Tunic,11.585541,False,600,
+Skrip,Skrip,Base stock,Item_HighHeel,High heel,11.585541,False,700,
+Skrip,Skrip,Base stock,Item_IceSkate,Ice Skate,11.585541,False,350,
+Skrip,Skrip,Base stock,Item_PlainWhiteTee,Plain White Tee,11.585541,False,100,
+Skrip,Skrip,Base stock,Item_Pyjama,Pyjama,11.585541,False,500,
+Skrip,Skrip,Base stock,Item_Rollerblade,Roller Blade,11.585541,False,1450,
+Skrip,Skrip,Base stock,Item_SafetyVest,Safety Vest,11.585541,False,300,
+Skrip,Skrip,Base stock,Item_HoodieSklett,Yellow Hoodie,11.585541,False,900,
+Skrip,Skrip,Base stock,Item_Cap,Cap,10.477827,False,100,
+Skrip,Skrip,Base stock,Item_RoundGlasses,Round Glasses,10.477827,False,150,
+Skrip,Skrip,Base stock,Item_SulfurCap,SULFUR Cap,10.477827,False,2000,
+Skrip,Skrip,Base stock,Item_Sunglasses,Sunglasses,10.477827,False,700,
+Skrip,Skrip,Base stock,Item_SylvesterHat,Sylvester Hat,10.477827,False,400,
+Skrip,Skrip,Base stock,Item_FrogmanFoot,Diving Fin,7.087902,False,400,
+Skrip,Skrip,Base stock,Item_PegLeg,Peg Leg,7.087902,False,350,
+Skrip,Skrip,Base stock,Item_PoliceUniform,Police Uniform,7.087902,False,1000,
+Skrip,Skrip,Base stock,Item_RubberBoot,Rubber Boot,7.087902,False,550,
+Skrip,Skrip,Base stock,Item_Sneaker,Sneaker,7.087902,False,500,
+Skrip,Skrip,Base stock,Item_Sock,Sock,7.087902,False,150,
+Skrip,Skrip,Base stock,Item_Ygg,Ygg,7.087902,False,500,
+Skrip,Skrip,Base stock,Item_Bathrobe,Bathrobe,5.935389,False,800,
+Skrip,Skrip,Base stock,Item_Beanie,Beanie,5.935389,False,200,
+Skrip,Skrip,Base stock,Item_BeerHelmet,Beer Helmet,5.935389,False,550,
+Skrip,Skrip,Base stock,Item_CowboyVest,Cowboy Vest,5.935389,False,600,
+Skrip,Skrip,Base stock,Item_DenimJacket,Denim Jacket,5.935389,False,500,
+Skrip,Skrip,Base stock,Item_DunceCap,Dunce Cap,5.935389,False,1000,
+Skrip,Skrip,Base stock,Item_FirefighterJacket,Firefighter Jacket,5.935389,False,1000,
+Skrip,Skrip,Base stock,Item_FluffyHat,Fluffy Hat,5.935389,False,300,
+Skrip,Skrip,Base stock,Item_HedgehogSuit,Hedgehog Suit,5.935389,False,700,
+Skrip,Skrip,Base stock,Item_HighQualityElfShoe,High Quality Elf Shoe,5.935389,False,1400,
+Skrip,Skrip,Base stock,Item_HuntingVest,Hunting Vest,5.935389,False,800,
+Skrip,Skrip,Base stock,Item_LeatherJacket,Leather Jacket,5.935389,False,650,
+Skrip,Skrip,Base stock,Item_OfficeShirt,Office Wear,5.935389,False,500,
+Skrip,Skrip,Base stock,Item_Parka,Parka,5.935389,False,900,
+Skrip,Skrip,Base stock,Item_PithHelmet,Pith Helmet,5.935389,False,600,
+Skrip,Skrip,Base stock,Item_PoliceHat,Police Hat,5.935389,False,600,
+Skrip,Skrip,Base stock,Item_CamoJacket,Camo Jacket,4.771468,False,600,
+Skrip,Skrip,Base stock,Item_HazmatSuit,Hazmat Suit,4.771468,False,1300,
+Skrip,Skrip,Base stock,Item_Raincoat,Raincoat,4.771468,False,800,
+Skrip,Skrip,Base stock,Item_Blindfold,Blindfold,3.596053,False,200,
+Skrip,Skrip,Base stock,Item_Clog,Clog,3.596053,False,300,
+Skrip,Skrip,Base stock,Item_DivingMask,Diving Mask,3.596053,False,300,
+Skrip,Skrip,Base stock,Item_EarProtectors,Ear Protectors,3.596053,False,400,
+Skrip,Skrip,Base stock,Item_EyePatch,Eye Patch,3.596053,False,500,
+Skrip,Skrip,Base stock,Item_GasMask,Gas Mask,3.596053,False,1050,
+Skrip,Skrip,Base stock,Item_Geta,Geta,3.596053,False,1075,
+Skrip,Skrip,Base stock,Item_GhillieSuit,Ghillie Suit,3.596053,False,1100,
+Skrip,Skrip,Base stock,Item_KneePads,Knee Pads,3.596053,False,380,
+Skrip,Skrip,Base stock,Item_LifeVest,Life Vest,3.596053,False,900,
+Skrip,Skrip,Base stock,Item_OldTimeySuit,Old-Timey Suit,3.596053,False,1000,
+Skrip,Skrip,Base stock,Item_PlatformShoe,Platform Shoe,3.596053,False,350,
+Skrip,Skrip,Base stock,Item_PopeHat,Pope Hat,3.596053,False,2000,
+Skrip,Skrip,Base stock,Item_Shoe,Shoe,3.596053,False,500,
+Skrip,Skrip,Base stock,Item_SquareGlasses,Square Glasses,3.596053,False,150,
+Skrip,Skrip,Base stock,Item_Tracksuit,Tracksuit,3.596053,False,600,
+Skrip,Skrip,Base stock,Item_TurtleShell,Turtle Shell,3.596053,False,1700,
+Skrip,Skrip,Base stock,Item_AirBat,Air Bat,2.409061,False,1200,
+Skrip,Skrip,Base stock,Item_Balaklava,Balaclava,2.409061,False,600,
+Skrip,Skrip,Base stock,Item_BlastBoot,Blast Boot,2.409061,False,550,
+Skrip,Skrip,Base stock,Item_BandanaBlue,Blue Bandana,2.409061,False,400,
+Skrip,Skrip,Base stock,Item_Breastplate,Breastplate,2.409061,False,2600,
+Skrip,Skrip,Base stock,Item_CombatBoots,Combat Boot,2.409061,False,1500,
+Skrip,Skrip,Base stock,Item_CowboyBoot,Cowboy Boot,2.409061,False,900,
+Skrip,Skrip,Base stock,Item_DinnerJacket,Dinner Jacket,2.409061,False,1600,
+Skrip,Skrip,Base stock,Item_DressShoe,Dress Shoe,2.409061,False,500,
+Skrip,Skrip,Base stock,Item_GenieShoe,Genie Shoe,2.409061,False,1500,
+Skrip,Skrip,Base stock,Item_HardHat,Hardhat,2.409061,False,400,
+Skrip,Skrip,Base stock,Item_HockeyHelmet,Hockey Helmet,2.409061,False,600,
+Skrip,Skrip,Base stock,Item_HockeyArmor,Hockey Shoulder Pads,2.409061,False,1500,
+Skrip,Skrip,Base stock,Attachment_Insurance,Insurance,2.409061,False,10000,
+Skrip,Skrip,Base stock,Item_MotorcycleHelmet,Motorcycle Helmet,2.409061,False,850,
+Skrip,Skrip,Base stock,Item_PillowArmor,Pillow Armor,2.409061,False,1500,
+Skrip,Skrip,Base stock,Item_PlateCarrier,Plate Carrier,2.409061,False,2400,
+Skrip,Skrip,Base stock,Item_BandanaRed,Red Bandana,2.409061,False,400,
+Skrip,Skrip,Base stock,Item_RunningShoes,Running Shoe,2.409061,False,1100,
+Skrip,Skrip,Base stock,Item_SulfurHoodie,SULFUR Hoodie,2.409061,False,1000,
+Skrip,Skrip,Base stock,Item_SpringCoilBoots,Springcoil Boot,2.409061,False,950,
+Skrip,Skrip,Base stock,Item_StraightJacket,Strait Jacket,2.409061,False,500,
+Skrip,Skrip,Base stock,Item_WoodenArmor,Wooden Armor,2.409061,False,600,
+Skrip,Skrip,Base stock,Item_BallisticVest,Ballistic Vest,1.811196,False,2200,
+Skrip,Skrip,Base stock,Item_SamuraiArmor,Samurai Armor,1.811196,False,2800,
+Skrip,Skrip,Base stock,Item_BallisticHelmet,Ballistic Helmet,1.210405,False,2000,
+Skrip,Skrip,Base stock,Item_CowboyHat,Cowboy Hat,1.210405,False,600,
+Skrip,Skrip,Base stock,Item_Crown,Crown,1.210405,False,15000,
+Skrip,Skrip,Base stock,Item_CryptKey,Crypt key,1.210405,False,5000,
+Skrip,Skrip,Base stock,Item_FirefighterHelmet,Firefighter Helmet,1.210405,False,850,
+Skrip,Skrip,Base stock,Item_KnightsHelmet,Knight's Helmet,1.210405,False,550,
+Skrip,Skrip,Base stock,Item_MilitaryHelmet,Military Helmet,1.210405,False,2000,
+Skrip,Skrip,Base stock,Weapon_NeuraxisF22,Neuraxis F22,1.210405,False,5000,
+Skrip,Skrip,Base stock,Item_SkiGoggles,Ski Goggles,1.210405,False,400,
+Skrip,Skrip,Base stock,Item_SteelHelmet,Steel Helmet,1.210405,False,2000,
+Skrip,Skrip,Base stock,Item_TankerHelmet,Tanker Helmet,1.210405,False,600,
+Skrip,Skrip,Base stock,Item_TitaniumHelmet,Titanium Helmet,1.210405,False,2000,
+Skrip,Skrip,Base stock,Item_GoldenSlipper,Golden Slipper,0.097267,False,5000,
+Stiff Leg,CongregationScavenger,Base stock,Ammo_12Ga,Ammo Box (12ga),100.0,True,70,Always present in this stock.
+Stiff Leg,CongregationScavenger,Base stock,Ammo_556,Ammo Box (5.56mm),100.0,True,100,Always present in this stock.
+Stiff Leg,CongregationScavenger,Base stock,Ammo_50BMG,Ammo Box (50 BMG),100.0,True,100,Always present in this stock.
+Stiff Leg,CongregationScavenger,Base stock,Ammo_762,Ammo Box (7.62mm),100.0,True,120,Always present in this stock.
+Stiff Leg,CongregationScavenger,Base stock,Ammo_9mm,Ammo Box (9mm),100.0,True,50,Always present in this stock.
+Stiff Leg,CongregationScavenger,Base stock,Ammo_EnergyCell,Ammo Box (Energy Cells),100.0,True,100,Always present in this stock.
+Stiff Leg,CongregationScavenger,Base stock,Attachment_Insurance,Insurance,100.0,True,10000,Always present in this stock.
+Stiff Leg,CongregationScavenger,Base stock,Item_WeaponRepairKit,Repair Kit,100.0,True,3000,Always present in this stock.
+Stiff Leg,CongregationScavenger,Base stock,Weapon_StickGrenade,Stick Grenade,100.0,True,200,Always present in this stock.
+Stiff Leg,CongregationScavenger,Base stock,Weapon_ThrowingKnives,Throwing Knives,100.0,True,50,Always present in this stock.
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Dynamite,Dynamite,59.683127,False,200,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_PineappleGrenade,Pineapple Grenade,59.683127,False,200,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_ProximityMine,Proximity Mine,59.683127,False,400,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_CryoGrenade,Cryogenic Grenade,44.69569,False,150,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_MolotovCocktail,Molotov Cocktail,44.69569,False,100,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_PoisonGrenade,Jar of Poison,35.562527,False,100,
+Stiff Leg,CongregationScavenger,Base stock,Item_FluffyHat,Fluffy Hat,6.887,False,300,
+Stiff Leg,CongregationScavenger,Base stock,Attachment_HolographicSight,Holographic Sight,6.887,False,230,
+Stiff Leg,CongregationScavenger,Base stock,Attachment_ImprovisedBarrelExtension,Improvised Barrel Extension,6.887,False,300,
+Stiff Leg,CongregationScavenger,Base stock,Item_Porridge,Porridge,6.887,False,30,
+Stiff Leg,CongregationScavenger,Base stock,Item_Soda,Slurf,6.887,False,30,
+Stiff Leg,CongregationScavenger,Base stock,Item_SpringCoilBoots,Springcoil Boot,6.887,False,950,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Bronco,Bronco 89,4.592549,False,1500,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Mossman,Mossman,4.456086,False,1500,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Drifter9,Drifter 9,4.182657,False,500,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_FlickerZip,Flicker Zip,4.182657,False,2000,
+Stiff Leg,CongregationScavenger,Base stock,Item_PillowArmor,Pillow Armor,4.182657,False,1500,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_PloikaC,Ploika Compact,4.182657,False,910,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Snut38,Snut .38,4.182657,False,500,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_SulfurGrenade,Sulfur Grenade,4.182657,False,50,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Arbiter2,Arbiter 2,3.496148,False,600,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Breacher8,Breacher 8,3.496148,False,1900,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Mario,1884 Mario,2.805428,False,1200,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Beck,Beck 8,2.805428,False,1800,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Gravekeeper,Gravekeeper,2.805428,False,1000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Knop,Knop .22,2.805428,False,1500,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_PalehorseTopclipper,Palehorse Topclipper,2.805428,False,3000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Termite,M3 Termite,2.110475,False,1400,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Socom9,Socom 9,1.970975,False,1900,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Vrede,Vrede,1.691462,False,3000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Flock,Flock,1.411267,False,3500,
+Stiff Leg,CongregationScavenger,Base stock,Manual_GoblinCooking,Goblin Cooking,1.411267,False,10000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Corpsemaker,Corpsemaker,1.270913,False,4000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_DeathStar,Death Star,1.270913,False,3200,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_M11Ramshack,M11A2 Fisk,1.270913,False,7700,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Rokua,Rokua .308,1.270913,False,7000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Salamander,Salamander,1.270913,False,5000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_WyattPulsar,Wyatt PULSAR,1.270913,False,2000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Balthazar,.357 Balthazar,1.130388,False,3200,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Blackwater,Blackwater,1.130388,False,3200,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_CYB47,CYB47,1.130388,False,4500,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Cavalier,Cavalier,1.130388,False,4000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_ChimeraRapid,Chimera Rapid,1.130388,False,4000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_DeathsToll,Death's Toll,1.130388,False,7000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Farsight,Farsight,1.130388,False,5500,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_HellnBack,HellnBack,1.130388,False,3000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_ImpalaGravita,Impala Gravita,1.130388,False,3200,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_KleinBauer,Klein Bauer,1.130388,False,4000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Longboy,Longboy,1.130388,False,9000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_PierreFusil,M182 Pierre-Fusil,1.130388,False,5000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Majordome,Majordome,1.130388,False,8000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Mowlock,Mowlock,1.130388,False,2200,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_StarAndWitness,Star & Witness,1.130388,False,2500,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_TailorMarksman,TailorMarksman,1.130388,False,3500,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Typhoon,Type 80 Typhoon,1.130388,False,5000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Valet,Valet,1.130388,False,4800,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Wingman,Wingman,1.130388,False,6000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Augusta,Augusta,0.989691,False,3000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Catacoil,Catacoil Rapid X,0.989691,False,8000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Chat-Pardeur98,Chat-Pardeur 98,0.707783,False,3500,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_D4RT,D4RT,0.707783,False,3200,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Ferryman,Ferryman,0.707783,False,9000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_SocomACR,Socom ACR,0.707783,False,3500,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Songbird,Songbird,0.707783,False,6500,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_TerrierURB,Terrier URB,0.707783,False,3000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Warpig,Warpig,0.707783,False,7000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Unknown,Unknown,0.566571,False,2400,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Dolphin99,Dolphin 99,0.425187,False,3200,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Duhar,Duhar,0.425187,False,8000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_LilyOfTheNight,Nightlily,0.425187,False,9000,
+Stiff Leg,CongregationScavenger,Base stock,Weapon_Rektor,Rektor 100rd,0.425187,False,8000,
+Stiff Leg,CongregationScavenger,Base stock,Item_HoodieSklett,Yellow Hoodie,0.425187,False,900,
+Stiff Leg,CongregationScavenger,Base + all expansions,Ammo_12Ga,Ammo Box (12ga),100.0,True,70,Always present in this stock. | Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Ammo_556,Ammo Box (5.56mm),100.0,True,100,Always present in this stock. | Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Ammo_50BMG,Ammo Box (50 BMG),100.0,True,100,Always present in this stock. | Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Ammo_762,Ammo Box (7.62mm),100.0,True,120,Always present in this stock. | Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Ammo_9mm,Ammo Box (9mm),100.0,True,50,Always present in this stock. | Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Ammo_EnergyCell,Ammo Box (Energy Cells),100.0,True,100,Always present in this stock. | Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Attachment_Insurance,Insurance,100.0,True,10000,Always present in this stock. | Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_WeaponRepairKit,Repair Kit,100.0,True,3000,Always present in this stock. | Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_StickGrenade,Stick Grenade,100.0,True,200,Always present in this stock. | Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_ThrowingKnives,Throwing Knives,100.0,True,50,Always present in this stock. | Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Dynamite,Dynamite,40.28401,False,200,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_PineappleGrenade,Pineapple Grenade,40.28401,False,200,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_ProximityMine,Proximity Mine,40.28401,False,400,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_CryoGrenade,Cryogenic Grenade,28.784554,False,150,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_MolotovCocktail,Molotov Cocktail,28.784554,False,100,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_PoisonGrenade,Jar of Poison,22.356286,False,100,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Porridge,Porridge,7.995649,False,30,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_FishSalted,Salted Fish,7.995649,False,90,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Sashimi,Sashimi,7.995649,False,220,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Aspic,Aspic,4.069206,False,90,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_BananaSulfs,Banana Sulfs,4.069206,False,20,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_BeefJerky,Beef Jerky,4.069206,False,60,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Jam,Berry Jam,4.069206,False,90,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_BiscuitsAndGravy,Biscuiits and Gravy,4.069206,False,130,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_BlackPepper,Black Pepper,4.069206,False,30,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_BloodPudding,Blood Pudding,4.069206,False,90,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_BobaTea,Boba Tea,4.069206,False,60,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Cactus,Cactus,4.069206,False,40,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_CactusDrink,Cactus Softdrink,4.069206,False,60,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Cereal,Cereal,4.069206,False,110,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Cheeseburger,Cheeseburger,4.069206,False,250,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_CordonBleu,Cordon Bleu,4.069206,False,350,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_CottonCandy,Cotton Candy,4.069206,False,130,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_CottonSwab,Cotton Swabs,4.069206,False,25,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_CuissesDeGrenouille,Cuisses De Grenouille,4.069206,False,240,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_DishSoap,Dish Soap,4.069206,False,100,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_DoppIGrytan,Dopp I Grytan,4.069206,False,130,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Escargot,Escargot,4.069206,False,300,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_FatbergChunk,Fatberg Chunk,4.069206,False,50,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_SandFish,Flat Sandfish,4.069206,False,40,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_FluffyHat,Fluffy Hat,4.069206,False,300,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_GravadLax,Gravad Lax,4.069206,False,90,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_GreenGlob,Green Glob,4.069206,False,100,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_CactusGrilled,Grilled Cactus,4.069206,False,80,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Haggis,Haggis,4.069206,False,30,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_HardBread,Hard Bread,4.069206,False,60,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_HardshellTaco,Hardshell Taco,4.069206,False,60,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Hazelnut,Hazelnut,4.069206,False,60,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Attachment_HolographicSight,Holographic Sight,4.069206,False,230,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_HotSnax,Hot Snacks,4.069206,False,60,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Attachment_ImprovisedBarrelExtension,Improvised Barrel Extension,4.069206,False,300,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_JanssonsTemptation,Jansson's Temptation,4.069206,False,200,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Jello,Jello,4.069206,False,90,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Julmust,Julmust,4.069206,False,90,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_CactusSweets,Lackerol Cactus,4.069206,False,30,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Leverpastej,Leverpastej,4.069206,False,60,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_MilkGreen,Low Fat Milk,4.069206,False,40,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Lutfisk,Lutfisk,4.069206,False,90,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Maki,Maki,4.069206,False,150,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Marshmallow,Marshmallows,4.069206,False,200,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_MashedPotatoes,Mashed Potatoes,4.069206,False,100,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_MatchaTeaPowder,Matcha,4.069206,False,40,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_MicrofiberDishCloth,Microfiber Dish Cloth,4.069206,False,50,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_MulledWine,Mulled Wine,4.069206,False,150,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_ChickenNashvilleHot,Nashville Hot Chicken,4.069206,False,220,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Nigiri,Nigiri,4.069206,False,210,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Omelette,Omelette,4.069206,False,50,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Onigiri,Onigiri,4.069206,False,210,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Peanut,Peanut,4.069206,False,20,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_PeanutButter,Peanut Butter,4.069206,False,250,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_PineNut,Pine nuts,4.069206,False,20,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_RiceCake,Puffed Rice Cakes,4.069206,False,20,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Polsa,Pölsa,4.069206,False,30,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Polse,Pølse,4.069206,False,50,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Ramen,Ramen,4.069206,False,150,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Rubber,Rubber,4.069206,False,10,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Salt,Salt,4.069206,False,10,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_SaltedSandfish,Salted Sandfish,4.069206,False,100,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Silltalrik,Silltallrik,4.069206,False,90,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_MilkBlue,Skimmed Milk,4.069206,False,40,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Soda,Slurf,4.069206,False,30,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Svinto,Soapy Wool,4.069206,False,90,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_SpringCoilBoots,Springcoil Boot,4.069206,False,950,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_ToastSkagen,Toast Skagen,4.069206,False,150,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_TongueOnStick,Tongue On Stick,4.069206,False,120,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_RamenTori,Tori Ramen,4.069206,False,150,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_Walnut,Walnut,4.069206,False,40,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_MilkRed,Whole Milk,4.069206,False,40,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Bronco,Bronco 89,2.701907,False,1500,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Mossman,Mossman,2.62096,False,1500,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Drifter9,Drifter 9,2.458894,False,500,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_FlickerZip,Flicker Zip,2.458894,False,2000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_PillowArmor,Pillow Armor,2.458894,False,1500,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_PloikaC,Ploika Compact,2.458894,False,910,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Snut38,Snut .38,2.458894,False,500,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_SulfurGrenade,Sulfur Grenade,2.458894,False,50,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Arbiter2,Arbiter 2,2.052715,False,600,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Breacher8,Breacher 8,2.052715,False,1900,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Mario,1884 Mario,1.645087,False,1200,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Beck,Beck 8,1.645087,False,1800,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Gravekeeper,Gravekeeper,1.645087,False,1000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Knop,Knop .22,1.645087,False,1500,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_PalehorseTopclipper,Palehorse Topclipper,1.645087,False,3000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Termite,M3 Termite,1.236006,False,1400,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Socom9,Socom 9,1.154015,False,1900,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Vrede,Vrede,0.989858,False,3000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Manual_BlackGuildCooking,Black Guild Cooking,0.825467,False,15000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Manual_CookingCastle,Castle cooking,0.825467,False,20000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Manual_DesertCooking,Desert Cookbook,0.825467,False,15000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Manual_CookingDungeon,Dungeon cooking,0.825467,False,15000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Flock,Flock,0.825467,False,3500,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Manual_ForestCooking,Forest Cookbook,0.825467,False,15000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Manual_CookingFortress,Fortress Cookbook,0.825467,False,15000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Manual_GoblinCooking,Goblin Cooking,0.825467,False,10000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Manual_CookingSewers,Sewers cooking,0.825467,False,15000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Corpsemaker,Corpsemaker,0.743184,False,4000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_DeathStar,Death Star,0.743184,False,3200,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_M11Ramshack,M11A2 Fisk,0.743184,False,7700,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Rokua,Rokua .308,0.743184,False,7000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Salamander,Salamander,0.743184,False,5000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_WyattPulsar,Wyatt PULSAR,0.743184,False,2000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Balthazar,.357 Balthazar,0.660843,False,3200,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Blackwater,Blackwater,0.660843,False,3200,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_CYB47,CYB47,0.660843,False,4500,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Cavalier,Cavalier,0.660843,False,4000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_ChimeraRapid,Chimera Rapid,0.660843,False,4000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_DeathsToll,Death's Toll,0.660843,False,7000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Farsight,Farsight,0.660843,False,5500,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_HellnBack,HellnBack,0.660843,False,3000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_ImpalaGravita,Impala Gravita,0.660843,False,3200,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_KleinBauer,Klein Bauer,0.660843,False,4000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Longboy,Longboy,0.660843,False,9000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_PierreFusil,M182 Pierre-Fusil,0.660843,False,5000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Majordome,Majordome,0.660843,False,8000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Mowlock,Mowlock,0.660843,False,2200,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_StarAndWitness,Star & Witness,0.660843,False,2500,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_TailorMarksman,TailorMarksman,0.660843,False,3500,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Typhoon,Type 80 Typhoon,0.660843,False,5000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Valet,Valet,0.660843,False,4800,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Wingman,Wingman,0.660843,False,6000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Augusta,Augusta,0.578443,False,3000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Catacoil,Catacoil Rapid X,0.578443,False,8000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Chat-Pardeur98,Chat-Pardeur 98,0.413467,False,3500,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_D4RT,D4RT,0.413467,False,3200,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Ferryman,Ferryman,0.413467,False,9000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_SocomACR,Socom ACR,0.413467,False,3500,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Songbird,Songbird,0.413467,False,6500,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_TerrierURB,Terrier URB,0.413467,False,3000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Warpig,Warpig,0.413467,False,7000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Unknown,Unknown,0.330891,False,2400,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Dolphin99,Dolphin 99,0.248256,False,3200,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Duhar,Duhar,0.248256,False,8000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_LilyOfTheNight,Nightlily,0.248256,False,9000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Weapon_Rektor,Rektor 100rd,0.248256,False,8000,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert
+Stiff Leg,CongregationScavenger,Base + all expansions,Item_HoodieSklett,Yellow Hoodie,0.248256,False,900,Reach Shanty | Reach Sewers | Reach Dungeon | Reach Castle | Reach Forest | Reach Fortress | Reach Desert

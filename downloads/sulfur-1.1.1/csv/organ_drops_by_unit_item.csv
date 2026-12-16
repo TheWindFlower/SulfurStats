@@ -1,0 +1,935 @@
+﻿Unit,InternalName,UnitId,OrganItem,OrganItemInternal,ChanceIfEveryHitboxHitOncePct
+Abomination,CrawAbomination,34,Bladder,Item_Bladder,0.925926
+Abomination,CrawAbomination,34,Bone,Item_Bone,12.713305
+Abomination,CrawAbomination,34,Brain,Item_Brain,2.083333
+Abomination,CrawAbomination,34,Craw eye,Item_CrawEye,15.972222
+Abomination,CrawAbomination,34,Craw flesh,Item_CrawFlesh,14.531778
+Abomination,CrawAbomination,34,Craw skin,Item_CrawSkin,14.531778
+Abomination,CrawAbomination,34,Heart,Item_Heart,1.388889
+Abomination,CrawAbomination,34,Intestines,Item_Intestines,0.925926
+Abomination,CrawAbomination,34,Kidney,Item_Kidney,0.925926
+Abomination,CrawAbomination,34,Liver,Item_Liver,0.925926
+Abomination,CrawAbomination,34,Lung,Item_Lung,1.388889
+Abomination,CrawAbomination,34,Pancreas,Item_Pancreas,0.925926
+Abomination,CrawAbomination,34,Spleen,Item_Spleen,0.925926
+Abomination,CrawAbomination,34,Thyroid,Item_Thyroid,1.388889
+Abomination,CrawAbomination,34,Tongue,Item_Tongue,2.083333
+Archer,GoblinArcher,50,Bladder,Item_Bladder,0.925926
+Archer,CorruptedGoblinArcher,28,Bladder,Item_Bladder,0.925926
+Archer,GoblinArcher,50,Bone,Item_Bone,12.713305
+Archer,CorruptedGoblinArcher,28,Bone,Item_Bone,12.713305
+Archer,GoblinArcher,50,Brain,Item_Brain,2.083333
+Archer,CorruptedGoblinArcher,28,Brain,Item_Brain,2.083333
+Archer,GoblinArcher,50,Goblin eye,Item_GoblinEye,15.972222
+Archer,CorruptedGoblinArcher,28,Goblin eye,Item_GoblinEye,15.972222
+Archer,GoblinArcher,50,Goblin flesh,Item_GoblinFlesh,14.531778
+Archer,CorruptedGoblinArcher,28,Goblin flesh,Item_GoblinFlesh,14.531778
+Archer,GoblinArcher,50,Goblin skin,Item_GoblinSkin,14.531778
+Archer,CorruptedGoblinArcher,28,Goblin skin,Item_GoblinSkin,14.531778
+Archer,GoblinArcher,50,Heart,Item_Heart,1.388889
+Archer,CorruptedGoblinArcher,28,Heart,Item_Heart,1.388889
+Archer,GoblinArcher,50,Intestines,Item_Intestines,0.925926
+Archer,CorruptedGoblinArcher,28,Intestines,Item_Intestines,0.925926
+Archer,GoblinArcher,50,Kidney,Item_Kidney,0.925926
+Archer,CorruptedGoblinArcher,28,Kidney,Item_Kidney,0.925926
+Archer,GoblinArcher,50,Liver,Item_Liver,0.925926
+Archer,CorruptedGoblinArcher,28,Liver,Item_Liver,0.925926
+Archer,GoblinArcher,50,Lung,Item_Lung,1.388889
+Archer,CorruptedGoblinArcher,28,Lung,Item_Lung,1.388889
+Archer,GoblinArcher,50,Pancreas,Item_Pancreas,0.925926
+Archer,CorruptedGoblinArcher,28,Pancreas,Item_Pancreas,0.925926
+Archer,GoblinArcher,50,Spleen,Item_Spleen,0.925926
+Archer,CorruptedGoblinArcher,28,Spleen,Item_Spleen,0.925926
+Archer,GoblinArcher,50,Thyroid,Item_Thyroid,1.388889
+Archer,CorruptedGoblinArcher,28,Thyroid,Item_Thyroid,1.388889
+Archer,GoblinArcher,50,Tongue,Item_Tongue,2.083333
+Archer,CorruptedGoblinArcher,28,Tongue,Item_Tongue,2.083333
+Arthur,Arthur,1,Bone,Item_Bone,11.897542
+Arthur,VideoArthur,115,Bone,Item_Bone,11.897542
+Arthur,Arthur,1,Goblin eye,Item_GoblinEye,15.972222
+Arthur,VideoArthur,115,Goblin eye,Item_GoblinEye,15.972222
+Arthur,Arthur,1,Goblin flesh,Item_GoblinFlesh,11.897542
+Arthur,VideoArthur,115,Goblin flesh,Item_GoblinFlesh,11.897542
+Arthur,Arthur,1,Goblin skin,Item_GoblinSkin,11.897542
+Arthur,VideoArthur,115,Goblin skin,Item_GoblinSkin,11.897542
+Arthur,Arthur,1,Heart,Item_Heart,1.388889
+Arthur,VideoArthur,115,Heart,Item_Heart,1.388889
+Arthur,Arthur,1,Lung,Item_Lung,1.388889
+Arthur,VideoArthur,115,Lung,Item_Lung,1.388889
+Arthur,Arthur,1,Thyroid,Item_Thyroid,1.388889
+Arthur,VideoArthur,115,Thyroid,Item_Thyroid,1.388889
+Assassin,BlackGuildAssassin,4,Bladder,Item_Bladder,0.757576
+Assassin,BlackGuildAssassin,4,Bone,Item_Bone,7.497322
+Assassin,BlackGuildAssassin,4,Brain,Item_Brain,2.083333
+Assassin,BlackGuildAssassin,4,Cultist heart,Item_CultistHeart,1.388889
+Assassin,BlackGuildAssassin,4,Human eye,Item_HumanEye,15.972222
+Assassin,BlackGuildAssassin,4,Human flesh,Item_HumanFlesh,9.424462
+Assassin,BlackGuildAssassin,4,Human skin,Item_HumanSkin,9.424462
+Assassin,BlackGuildAssassin,4,Intestines,Item_Intestines,0.757576
+Assassin,BlackGuildAssassin,4,Kidney,Item_Kidney,0.757576
+Assassin,BlackGuildAssassin,4,Liver,Item_Liver,0.757576
+Assassin,BlackGuildAssassin,4,Lung,Item_Lung,1.388889
+Assassin,BlackGuildAssassin,4,Pancreas,Item_Pancreas,0.757576
+Assassin,BlackGuildAssassin,4,Robot control unit,Item_RobotControlUnit,2.825126
+Assassin,BlackGuildAssassin,4,Robot flesh,Item_RobotFlesh,5.320023
+Assassin,BlackGuildAssassin,4,Robot hydraul,Item_RobotHydraul,5.320023
+Assassin,BlackGuildAssassin,4,Robot joint pneumatic,Item_RobotJoint,3.305556
+Assassin,BlackGuildAssassin,4,Robot plate,Item_RobotPlate,6.037296
+Assassin,BlackGuildAssassin,4,Robot septacoil,Item_RobotSeptacoil,3.305556
+Assassin,BlackGuildAssassin,4,Spleen,Item_Spleen,0.757576
+Assassin,BlackGuildAssassin,4,Thyroid,Item_Thyroid,1.388889
+Assassin,BlackGuildAssassin,4,Tongue,Item_Tongue,2.083333
+Barrel Boy,GoblinBarrelBoy,51,Bladder,Item_Bladder,0.925926
+Barrel Boy,GoblinBarrelBoy,51,Bone,Item_Bone,12.713305
+Barrel Boy,GoblinBarrelBoy,51,Brain,Item_Brain,2.083333
+Barrel Boy,GoblinBarrelBoy,51,Goblin eye,Item_GoblinEye,15.972222
+Barrel Boy,GoblinBarrelBoy,51,Goblin flesh,Item_GoblinFlesh,14.531778
+Barrel Boy,GoblinBarrelBoy,51,Goblin skin,Item_GoblinSkin,14.531778
+Barrel Boy,GoblinBarrelBoy,51,Heart,Item_Heart,1.388889
+Barrel Boy,GoblinBarrelBoy,51,Intestines,Item_Intestines,0.925926
+Barrel Boy,GoblinBarrelBoy,51,Kidney,Item_Kidney,0.925926
+Barrel Boy,GoblinBarrelBoy,51,Liver,Item_Liver,0.925926
+Barrel Boy,GoblinBarrelBoy,51,Lung,Item_Lung,1.388889
+Barrel Boy,GoblinBarrelBoy,51,Pancreas,Item_Pancreas,0.925926
+Barrel Boy,GoblinBarrelBoy,51,Spleen,Item_Spleen,0.925926
+Barrel Boy,GoblinBarrelBoy,51,Thyroid,Item_Thyroid,1.388889
+Barrel Boy,GoblinBarrelBoy,51,Tongue,Item_Tongue,2.083333
+Bill,Bill,3,Bone,Item_Bone,11.897542
+Bill,Bill,3,Goblin eye,Item_GoblinEye,15.972222
+Bill,Bill,3,Goblin flesh,Item_GoblinFlesh,11.897542
+Bill,Bill,3,Goblin skin,Item_GoblinSkin,11.897542
+Bill,Bill,3,Heart,Item_Heart,1.388889
+Bill,Bill,3,Lung,Item_Lung,1.388889
+Bill,Bill,3,Thyroid,Item_Thyroid,1.388889
+Bishop,BlackGuildBishop,5,Bladder,Item_Bladder,0.757576
+Bishop,BlackGuildBishop,5,Bone,Item_Bone,10.066841
+Bishop,BlackGuildBishop,5,Brain,Item_Brain,2.083333
+Bishop,BlackGuildBishop,5,Cultist heart,Item_CultistHeart,1.388889
+Bishop,BlackGuildBishop,5,Human eye,Item_HumanEye,15.972222
+Bishop,BlackGuildBishop,5,Human flesh,Item_HumanFlesh,11.940449
+Bishop,BlackGuildBishop,5,Human skin,Item_HumanSkin,11.940449
+Bishop,BlackGuildBishop,5,Intestines,Item_Intestines,0.757576
+Bishop,BlackGuildBishop,5,Kidney,Item_Kidney,0.757576
+Bishop,BlackGuildBishop,5,Liver,Item_Liver,0.757576
+Bishop,BlackGuildBishop,5,Lung,Item_Lung,1.388889
+Bishop,BlackGuildBishop,5,Pancreas,Item_Pancreas,0.757576
+Bishop,BlackGuildBishop,5,Robot control unit,Item_RobotControlUnit,2.135943
+Bishop,BlackGuildBishop,5,Robot flesh,Item_RobotFlesh,1.388889
+Bishop,BlackGuildBishop,5,Robot hydraul,Item_RobotHydraul,1.388889
+Bishop,BlackGuildBishop,5,Robot joint pneumatic,Item_RobotJoint,1.388889
+Bishop,BlackGuildBishop,5,Robot plate,Item_RobotPlate,2.135943
+Bishop,BlackGuildBishop,5,Robot septacoil,Item_RobotSeptacoil,1.388889
+Bishop,BlackGuildBishop,5,Spleen,Item_Spleen,0.757576
+Bishop,BlackGuildBishop,5,Thyroid,Item_Thyroid,1.388889
+Bishop,BlackGuildBishop,5,Tongue,Item_Tongue,2.083333
+Blond magus,BlondMagus,19,Bone,Item_Bone,11.897542
+Blond magus,BlondMagus,19,Goblin eye,Item_GoblinEye,15.972222
+Blond magus,BlondMagus,19,Goblin flesh,Item_GoblinFlesh,11.897542
+Blond magus,BlondMagus,19,Goblin skin,Item_GoblinSkin,11.897542
+Blond magus,BlondMagus,19,Heart,Item_Heart,1.388889
+Blond magus,BlondMagus,19,Lung,Item_Lung,1.388889
+Blond magus,BlondMagus,19,Thyroid,Item_Thyroid,1.388889
+Bruiser,BlackGuildBruiser,6,Bladder,Item_Bladder,0.925926
+Bruiser,BlackGuildBruiser,6,Bone,Item_Bone,12.713305
+Bruiser,BlackGuildBruiser,6,Brain,Item_Brain,2.083333
+Bruiser,BlackGuildBruiser,6,Cultist heart,Item_CultistHeart,1.388889
+Bruiser,BlackGuildBruiser,6,Human eye,Item_HumanEye,15.972222
+Bruiser,BlackGuildBruiser,6,Human flesh,Item_HumanFlesh,14.531778
+Bruiser,BlackGuildBruiser,6,Human skin,Item_HumanSkin,14.531778
+Bruiser,BlackGuildBruiser,6,Intestines,Item_Intestines,0.925926
+Bruiser,BlackGuildBruiser,6,Kidney,Item_Kidney,0.925926
+Bruiser,BlackGuildBruiser,6,Liver,Item_Liver,0.925926
+Bruiser,BlackGuildBruiser,6,Lung,Item_Lung,1.388889
+Bruiser,BlackGuildBruiser,6,Pancreas,Item_Pancreas,0.925926
+Bruiser,BlackGuildBruiser,6,Spleen,Item_Spleen,0.925926
+Bruiser,BlackGuildBruiser,6,Thyroid,Item_Thyroid,1.388889
+Bruiser,BlackGuildBruiser,6,Tongue,Item_Tongue,2.083333
+Civilian,GoblinCivilian,52,Bladder,Item_Bladder,0.925926
+Civilian,GoblinCivilian,52,Bone,Item_Bone,12.713305
+Civilian,GoblinCivilian,52,Brain,Item_Brain,2.083333
+Civilian,GoblinCivilian,52,Goblin eye,Item_GoblinEye,15.972222
+Civilian,GoblinCivilian,52,Goblin flesh,Item_GoblinFlesh,14.531778
+Civilian,GoblinCivilian,52,Goblin skin,Item_GoblinSkin,14.531778
+Civilian,GoblinCivilian,52,Heart,Item_Heart,1.388889
+Civilian,GoblinCivilian,52,Intestines,Item_Intestines,0.925926
+Civilian,GoblinCivilian,52,Kidney,Item_Kidney,0.925926
+Civilian,GoblinCivilian,52,Liver,Item_Liver,0.925926
+Civilian,GoblinCivilian,52,Lung,Item_Lung,1.388889
+Civilian,GoblinCivilian,52,Pancreas,Item_Pancreas,0.925926
+Civilian,GoblinCivilian,52,Spleen,Item_Spleen,0.925926
+Civilian,GoblinCivilian,52,Thyroid,Item_Thyroid,1.388889
+Civilian,GoblinCivilian,52,Tongue,Item_Tongue,2.083333
+Condemned Bruiser,CondemnedBruiser,23,Bladder,Item_Bladder,0.925926
+Condemned Bruiser,CondemnedBruiser,23,Bone,Item_Bone,12.713305
+Condemned Bruiser,CondemnedBruiser,23,Brain,Item_Brain,2.083333
+Condemned Bruiser,CondemnedBruiser,23,Goblin eye,Item_GoblinEye,15.972222
+Condemned Bruiser,CondemnedBruiser,23,Goblin flesh,Item_GoblinFlesh,14.531778
+Condemned Bruiser,CondemnedBruiser,23,Goblin skin,Item_GoblinSkin,14.531778
+Condemned Bruiser,CondemnedBruiser,23,Heart,Item_Heart,1.388889
+Condemned Bruiser,CondemnedBruiser,23,Intestines,Item_Intestines,0.925926
+Condemned Bruiser,CondemnedBruiser,23,Kidney,Item_Kidney,0.925926
+Condemned Bruiser,CondemnedBruiser,23,Liver,Item_Liver,0.925926
+Condemned Bruiser,CondemnedBruiser,23,Lung,Item_Lung,1.388889
+Condemned Bruiser,CondemnedBruiser,23,Pancreas,Item_Pancreas,0.925926
+Condemned Bruiser,CondemnedBruiser,23,Spleen,Item_Spleen,0.925926
+Condemned Bruiser,CondemnedBruiser,23,Thyroid,Item_Thyroid,1.388889
+Condemned Bruiser,CondemnedBruiser,23,Tongue,Item_Tongue,2.083333
+Corrupted Guildsman,CorruptedGuildsman,29,Bladder,Item_Bladder,0.925926
+Corrupted Guildsman,CorruptedGuildsman,29,Bone,Item_Bone,12.713305
+Corrupted Guildsman,CorruptedGuildsman,29,Cultist heart,Item_CultistHeart,1.388889
+Corrupted Guildsman,CorruptedGuildsman,29,Human flesh,Item_HumanFlesh,12.713305
+Corrupted Guildsman,CorruptedGuildsman,29,Human skin,Item_HumanSkin,12.713305
+Corrupted Guildsman,CorruptedGuildsman,29,Intestines,Item_Intestines,0.925926
+Corrupted Guildsman,CorruptedGuildsman,29,Kidney,Item_Kidney,0.925926
+Corrupted Guildsman,CorruptedGuildsman,29,Liver,Item_Liver,0.925926
+Corrupted Guildsman,CorruptedGuildsman,29,Lung,Item_Lung,1.388889
+Corrupted Guildsman,CorruptedGuildsman,29,Pancreas,Item_Pancreas,0.925926
+Corrupted Guildsman,CorruptedGuildsman,29,Spleen,Item_Spleen,0.925926
+Corrupted Guildsman,CorruptedGuildsman,29,Thyroid,Item_Thyroid,1.388889
+Corrupted Lurk,CorruptedLurk,31,Bone,Item_Bone,12.713305
+Corrupted Lurk,CorruptedLurk,31,Brain,Item_Brain,2.083333
+Corrupted Lurk,CorruptedLurk,31,Heart,Item_Heart,1.388889
+Corrupted Lurk,CorruptedLurk,31,Intestines,Item_Intestines,0.925926
+Corrupted Lurk,CorruptedLurk,31,Kidney,Item_Kidney,0.925926
+Corrupted Lurk,CorruptedLurk,31,Liver,Item_Liver,0.925926
+Corrupted Lurk,CorruptedLurk,31,Lung,Item_Lung,1.388889
+Corrupted Lurk,CorruptedLurk,31,Pancreas,Item_Pancreas,0.925926
+Corrupted Lurk,CorruptedLurk,31,Shav'Wa bladder,Item_LizardBladder,0.925926
+Corrupted Lurk,CorruptedLurk,31,Shav'Wa eye,Item_LizardEye,15.972222
+Corrupted Lurk,CorruptedLurk,31,Shav'Wa flesh,Item_LizardFlesh,14.531778
+Corrupted Lurk,CorruptedLurk,31,Shav'Wa skin,Item_LizardSkin,14.531778
+Corrupted Lurk,CorruptedLurk,31,Spleen,Item_Spleen,0.925926
+Corrupted Lurk,CorruptedLurk,31,Thyroid,Item_Thyroid,1.388889
+Corrupted Lurk,CorruptedLurk,31,Tongue,Item_Tongue,2.083333
+Corrupted Spearman,CorruptedSpearman,32,Bladder,Item_Bladder,0.925926
+Corrupted Spearman,CorruptedSpearman,32,Bone,Item_Bone,12.713305
+Corrupted Spearman,CorruptedSpearman,32,Brain,Item_Brain,2.083333
+Corrupted Spearman,CorruptedSpearman,32,Goblin eye,Item_GoblinEye,15.972222
+Corrupted Spearman,CorruptedSpearman,32,Goblin flesh,Item_GoblinFlesh,14.531778
+Corrupted Spearman,CorruptedSpearman,32,Goblin skin,Item_GoblinSkin,14.531778
+Corrupted Spearman,CorruptedSpearman,32,Heart,Item_Heart,1.388889
+Corrupted Spearman,CorruptedSpearman,32,Intestines,Item_Intestines,0.925926
+Corrupted Spearman,CorruptedSpearman,32,Kidney,Item_Kidney,0.925926
+Corrupted Spearman,CorruptedSpearman,32,Liver,Item_Liver,0.925926
+Corrupted Spearman,CorruptedSpearman,32,Lung,Item_Lung,1.388889
+Corrupted Spearman,CorruptedSpearman,32,Pancreas,Item_Pancreas,0.925926
+Corrupted Spearman,CorruptedSpearman,32,Spleen,Item_Spleen,0.925926
+Corrupted Spearman,CorruptedSpearman,32,Thyroid,Item_Thyroid,1.388889
+Corrupted Spearman,CorruptedSpearman,32,Tongue,Item_Tongue,2.083333
+Cryo Snakes,CryoSnakes,152,Bladder,Item_Bladder,0.925926
+Cryo Snakes,CryoSnakes,152,Bone,Item_Bone,12.713305
+Cryo Snakes,CryoSnakes,152,Brain,Item_Brain,2.083333
+Cryo Snakes,CryoSnakes,152,Goblin eye,Item_GoblinEye,15.972222
+Cryo Snakes,CryoSnakes,152,Goblin flesh,Item_GoblinFlesh,14.531778
+Cryo Snakes,CryoSnakes,152,Goblin skin,Item_GoblinSkin,14.531778
+Cryo Snakes,CryoSnakes,152,Heart,Item_Heart,1.388889
+Cryo Snakes,CryoSnakes,152,Intestines,Item_Intestines,0.925926
+Cryo Snakes,CryoSnakes,152,Kidney,Item_Kidney,0.925926
+Cryo Snakes,CryoSnakes,152,Liver,Item_Liver,0.925926
+Cryo Snakes,CryoSnakes,152,Lung,Item_Lung,1.388889
+Cryo Snakes,CryoSnakes,152,Pancreas,Item_Pancreas,0.925926
+Cryo Snakes,CryoSnakes,152,Spleen,Item_Spleen,0.925926
+Cryo Snakes,CryoSnakes,152,Thyroid,Item_Thyroid,1.388889
+Cryo Snakes,CryoSnakes,152,Tongue,Item_Tongue,2.083333
+Desert Clause,HellshrewDesertClause,66,Bladder,Item_Bladder,0.925926
+Desert Clause,HellshrewDesertClause,66,Bone,Item_Bone,12.713305
+Desert Clause,HellshrewDesertClause,66,Brain,Item_Brain,2.083333
+Desert Clause,HellshrewDesertClause,66,Heart,Item_Heart,1.388889
+Desert Clause,HellshrewDesertClause,66,Human eye,Item_HumanEye,15.972222
+Desert Clause,HellshrewDesertClause,66,Human flesh,Item_HumanFlesh,14.531778
+Desert Clause,HellshrewDesertClause,66,Human skin,Item_HumanSkin,14.531778
+Desert Clause,HellshrewDesertClause,66,Intestines,Item_Intestines,0.925926
+Desert Clause,HellshrewDesertClause,66,Kidney,Item_Kidney,0.925926
+Desert Clause,HellshrewDesertClause,66,Liver,Item_Liver,0.925926
+Desert Clause,HellshrewDesertClause,66,Lung,Item_Lung,1.388889
+Desert Clause,HellshrewDesertClause,66,Pancreas,Item_Pancreas,0.925926
+Desert Clause,HellshrewDesertClause,66,Spleen,Item_Spleen,0.925926
+Desert Clause,HellshrewDesertClause,66,Thyroid,Item_Thyroid,1.388889
+Desert Clause,HellshrewDesertClause,66,Tongue,Item_Tongue,2.083333
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Bladder,Item_Bladder,0.925926
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Bone,Item_Bone,12.713305
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Brain,Item_Brain,2.083333
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Heart,Item_Heart,1.388889
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Human eye,Item_HumanEye,15.972222
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Human flesh,Item_HumanFlesh,14.531778
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Human skin,Item_HumanSkin,14.531778
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Intestines,Item_Intestines,0.925926
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Kidney,Item_Kidney,0.925926
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Liver,Item_Liver,0.925926
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Lung,Item_Lung,1.388889
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Pancreas,Item_Pancreas,0.925926
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Spleen,Item_Spleen,0.925926
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Thyroid,Item_Thyroid,1.388889
+Desert Clause (Endless),HellshrewDesertClauseEndless,140,Tongue,Item_Tongue,2.083333
+Dig Dig,HellshrewDigga,68,Bladder,Item_Bladder,0.925926
+Dig Dig,HellshrewDigga,68,Bone,Item_Bone,12.713305
+Dig Dig,HellshrewDigga,68,Brain,Item_Brain,2.083333
+Dig Dig,HellshrewDigga,68,Heart,Item_Heart,1.388889
+Dig Dig,HellshrewDigga,68,Hellshrew eye,Item_ShrewEye,15.972222
+Dig Dig,HellshrewDigga,68,Hellshrew flesh,Item_ShrewFlesh,14.531778
+Dig Dig,HellshrewDigga,68,Hellshrew skin,Item_ShrewSkin,14.531778
+Dig Dig,HellshrewDigga,68,Intestines,Item_Intestines,0.925926
+Dig Dig,HellshrewDigga,68,Kidney,Item_Kidney,0.925926
+Dig Dig,HellshrewDigga,68,Liver,Item_Liver,0.925926
+Dig Dig,HellshrewDigga,68,Lung,Item_Lung,1.388889
+Dig Dig,HellshrewDigga,68,Pancreas,Item_Pancreas,0.925926
+Dig Dig,HellshrewDigga,68,Spleen,Item_Spleen,0.925926
+Dig Dig,HellshrewDigga,68,Thyroid,Item_Thyroid,1.388889
+Dig Dig,HellshrewDigga,68,Tongue,Item_Tongue,2.083333
+Dog,BlackGuildDog,8,Bladder,Item_Bladder,0.925926
+Dog,BlackGuildDog,8,Bone,Item_Bone,12.713305
+Dog,BlackGuildDog,8,Brain,Item_Brain,2.083333
+Dog,BlackGuildDog,8,Dog Skin,Item_DogSkin,14.531778
+Dog,BlackGuildDog,8,Dog eye,Item_DogEye,15.972222
+Dog,BlackGuildDog,8,Dog flesh,Item_DogFlesh,14.531778
+Dog,BlackGuildDog,8,Heart,Item_Heart,1.388889
+Dog,BlackGuildDog,8,Intestines,Item_Intestines,0.925926
+Dog,BlackGuildDog,8,Kidney,Item_Kidney,0.925926
+Dog,BlackGuildDog,8,Liver,Item_Liver,0.925926
+Dog,BlackGuildDog,8,Lung,Item_Lung,1.388889
+Dog,BlackGuildDog,8,Pancreas,Item_Pancreas,0.925926
+Dog,BlackGuildDog,8,Spleen,Item_Spleen,0.925926
+Dog,BlackGuildDog,8,Thyroid,Item_Thyroid,1.388889
+Dog,BlackGuildDog,8,Tongue,Item_Tongue,2.083333
+Dummy,TestDummy,111,Bladder,Item_Bladder,0.925926
+Dummy,TestDummy,111,Bone,Item_Bone,12.713305
+Dummy,TestDummy,111,Brain,Item_Brain,2.083333
+Dummy,TestDummy,111,Goblin eye,Item_GoblinEye,15.972222
+Dummy,TestDummy,111,Goblin flesh,Item_GoblinFlesh,14.531778
+Dummy,TestDummy,111,Goblin skin,Item_GoblinSkin,14.531778
+Dummy,TestDummy,111,Heart,Item_Heart,1.388889
+Dummy,TestDummy,111,Intestines,Item_Intestines,0.925926
+Dummy,TestDummy,111,Kidney,Item_Kidney,0.925926
+Dummy,TestDummy,111,Liver,Item_Liver,0.925926
+Dummy,TestDummy,111,Lung,Item_Lung,1.388889
+Dummy,TestDummy,111,Pancreas,Item_Pancreas,0.925926
+Dummy,TestDummy,111,Spleen,Item_Spleen,0.925926
+Dummy,TestDummy,111,Thyroid,Item_Thyroid,1.388889
+Dummy,TestDummy,111,Tongue,Item_Tongue,2.083333
+Emperor Spider,ShavwaEmperorSpider,94,Bladder,Item_Bladder,0.925926
+Emperor Spider,ShavwaEmperorSpider,94,Bone,Item_Bone,12.713305
+Emperor Spider,ShavwaEmperorSpider,94,Brain,Item_Brain,2.083333
+Emperor Spider,ShavwaEmperorSpider,94,Goblin eye,Item_GoblinEye,15.972222
+Emperor Spider,ShavwaEmperorSpider,94,Goblin flesh,Item_GoblinFlesh,14.531778
+Emperor Spider,ShavwaEmperorSpider,94,Goblin skin,Item_GoblinSkin,14.531778
+Emperor Spider,ShavwaEmperorSpider,94,Heart,Item_Heart,1.388889
+Emperor Spider,ShavwaEmperorSpider,94,Intestines,Item_Intestines,0.925926
+Emperor Spider,ShavwaEmperorSpider,94,Kidney,Item_Kidney,0.925926
+Emperor Spider,ShavwaEmperorSpider,94,Liver,Item_Liver,0.925926
+Emperor Spider,ShavwaEmperorSpider,94,Lung,Item_Lung,1.388889
+Emperor Spider,ShavwaEmperorSpider,94,Pancreas,Item_Pancreas,0.925926
+Emperor Spider,ShavwaEmperorSpider,94,Spleen,Item_Spleen,0.925926
+Emperor Spider,ShavwaEmperorSpider,94,Thyroid,Item_Thyroid,1.388889
+Emperor Spider,ShavwaEmperorSpider,94,Tongue,Item_Tongue,2.083333
+Enforcer,HaradrianEnforcer,64,Robot brain,Item_RobotBrain,2.777778
+Enforcer,HaradrianEnforcer,64,Robot control unit,Item_RobotControlUnit,2.083333
+Enforcer,HaradrianEnforcer,64,Robot eye,Item_RobotEye,15.972222
+Enforcer,HaradrianEnforcer,64,Robot flesh,Item_RobotFlesh,14.922604
+Enforcer,HaradrianEnforcer,64,Robot heart,Item_RobotHeart,2.083333
+Enforcer,HaradrianEnforcer,64,Robot hydraul,Item_RobotHydraul,4.123264
+Enforcer,HaradrianEnforcer,64,Robot joint pneumatic,Item_RobotJoint,8.076515
+Enforcer,HaradrianEnforcer,64,Robot plate,Item_RobotPlate,14.922604
+Enforcer,HaradrianEnforcer,64,Robot septacoil,Item_RobotSeptacoil,4.123264
+Enforcer,HaradrianEnforcer,64,Robot soul capsule,Item_RobotSoulCapsule,2.777778
+Fex Shuen,FexShuen,44,Bladder,Item_Bladder,0.925926
+Fex Shuen,FexShuen,44,Bone,Item_Bone,12.713305
+Fex Shuen,FexShuen,44,Brain,Item_Brain,2.083333
+Fex Shuen,FexShuen,44,Goblin eye,Item_GoblinEye,15.972222
+Fex Shuen,FexShuen,44,Goblin flesh,Item_GoblinFlesh,14.531778
+Fex Shuen,FexShuen,44,Goblin skin,Item_GoblinSkin,14.531778
+Fex Shuen,FexShuen,44,Heart,Item_Heart,1.388889
+Fex Shuen,FexShuen,44,Intestines,Item_Intestines,0.925926
+Fex Shuen,FexShuen,44,Kidney,Item_Kidney,0.925926
+Fex Shuen,FexShuen,44,Liver,Item_Liver,0.925926
+Fex Shuen,FexShuen,44,Lung,Item_Lung,1.388889
+Fex Shuen,FexShuen,44,Pancreas,Item_Pancreas,0.925926
+Fex Shuen,FexShuen,44,Spleen,Item_Spleen,0.925926
+Fex Shuen,FexShuen,44,Thyroid,Item_Thyroid,1.388889
+Fex Shuen,FexShuen,44,Tongue,Item_Tongue,2.083333
+Grave Digger,GraveDigger,61,Bladder,Item_Bladder,0.925926
+Grave Digger,GraveDigger,61,Bone,Item_Bone,12.713305
+Grave Digger,GraveDigger,61,Brain,Item_Brain,2.083333
+Grave Digger,GraveDigger,61,Goblin eye,Item_GoblinEye,15.972222
+Grave Digger,GraveDigger,61,Goblin flesh,Item_GoblinFlesh,14.531778
+Grave Digger,GraveDigger,61,Goblin skin,Item_GoblinSkin,14.531778
+Grave Digger,GraveDigger,61,Heart,Item_Heart,1.388889
+Grave Digger,GraveDigger,61,Intestines,Item_Intestines,0.925926
+Grave Digger,GraveDigger,61,Kidney,Item_Kidney,0.925926
+Grave Digger,GraveDigger,61,Liver,Item_Liver,0.925926
+Grave Digger,GraveDigger,61,Lung,Item_Lung,1.388889
+Grave Digger,GraveDigger,61,Pancreas,Item_Pancreas,0.925926
+Grave Digger,GraveDigger,61,Spleen,Item_Spleen,0.925926
+Grave Digger,GraveDigger,61,Thyroid,Item_Thyroid,1.388889
+Grave Digger,GraveDigger,61,Tongue,Item_Tongue,2.083333
+Grenadier,ShavwaGrenadier,97,Bone,Item_Bone,12.713305
+Grenadier,ShavwaGrenadier,97,Brain,Item_Brain,2.083333
+Grenadier,ShavwaGrenadier,97,Heart,Item_Heart,1.388889
+Grenadier,ShavwaGrenadier,97,Intestines,Item_Intestines,0.925926
+Grenadier,ShavwaGrenadier,97,Kidney,Item_Kidney,0.925926
+Grenadier,ShavwaGrenadier,97,Liver,Item_Liver,0.925926
+Grenadier,ShavwaGrenadier,97,Lung,Item_Lung,1.388889
+Grenadier,ShavwaGrenadier,97,Pancreas,Item_Pancreas,0.925926
+Grenadier,ShavwaGrenadier,97,Shav'Wa bladder,Item_LizardBladder,0.925926
+Grenadier,ShavwaGrenadier,97,Shav'Wa eye,Item_LizardEye,15.972222
+Grenadier,ShavwaGrenadier,97,Shav'Wa flesh,Item_LizardFlesh,14.531778
+Grenadier,ShavwaGrenadier,97,Shav'Wa skin,Item_LizardSkin,14.531778
+Grenadier,ShavwaGrenadier,97,Spleen,Item_Spleen,0.925926
+Grenadier,ShavwaGrenadier,97,Thyroid,Item_Thyroid,1.388889
+Grenadier,ShavwaGrenadier,97,Tongue,Item_Tongue,2.083333
+Grossberg,Grocer,62,Bone,Item_Bone,11.897542
+Grossberg,Grocer,62,Goblin eye,Item_GoblinEye,15.972222
+Grossberg,Grocer,62,Goblin flesh,Item_GoblinFlesh,11.897542
+Grossberg,Grocer,62,Goblin skin,Item_GoblinSkin,11.897542
+Grossberg,Grocer,62,Heart,Item_Heart,1.388889
+Grossberg,Grocer,62,Lung,Item_Lung,1.388889
+Grossberg,Grocer,62,Thyroid,Item_Thyroid,1.388889
+Haukland Salesman,HauklandSalesman,65,Bladder,Item_Bladder,0.925926
+Haukland Salesman,HauklandSalesman,65,Bone,Item_Bone,12.713305
+Haukland Salesman,HauklandSalesman,65,Brain,Item_Brain,2.083333
+Haukland Salesman,HauklandSalesman,65,Goblin eye,Item_GoblinEye,15.972222
+Haukland Salesman,HauklandSalesman,65,Goblin flesh,Item_GoblinFlesh,14.531778
+Haukland Salesman,HauklandSalesman,65,Goblin skin,Item_GoblinSkin,14.531778
+Haukland Salesman,HauklandSalesman,65,Heart,Item_Heart,1.388889
+Haukland Salesman,HauklandSalesman,65,Intestines,Item_Intestines,0.925926
+Haukland Salesman,HauklandSalesman,65,Kidney,Item_Kidney,0.925926
+Haukland Salesman,HauklandSalesman,65,Liver,Item_Liver,0.925926
+Haukland Salesman,HauklandSalesman,65,Lung,Item_Lung,1.388889
+Haukland Salesman,HauklandSalesman,65,Pancreas,Item_Pancreas,0.925926
+Haukland Salesman,HauklandSalesman,65,Spleen,Item_Spleen,0.925926
+Haukland Salesman,HauklandSalesman,65,Thyroid,Item_Thyroid,1.388889
+Haukland Salesman,HauklandSalesman,65,Tongue,Item_Tongue,2.083333
+Jaques De Fector,PrepperDefector,84,Bone,Item_Bone,11.897542
+Jaques De Fector,PrepperDefector,84,Goblin eye,Item_GoblinEye,15.972222
+Jaques De Fector,PrepperDefector,84,Goblin flesh,Item_GoblinFlesh,11.897542
+Jaques De Fector,PrepperDefector,84,Goblin skin,Item_GoblinSkin,11.897542
+Jaques De Fector,PrepperDefector,84,Heart,Item_Heart,1.388889
+Jaques De Fector,PrepperDefector,84,Lung,Item_Lung,1.388889
+Jaques De Fector,PrepperDefector,84,Thyroid,Item_Thyroid,1.388889
+Kid,ShantyCivilianKid,90,Bladder,Item_Bladder,0.925926
+Kid,ShantyCivilianKid,90,Bone,Item_Bone,12.713305
+Kid,ShantyCivilianKid,90,Brain,Item_Brain,2.083333
+Kid,ShantyCivilianKid,90,Heart,Item_Heart,1.388889
+Kid,ShantyCivilianKid,90,Human eye,Item_HumanEye,15.972222
+Kid,ShantyCivilianKid,90,Human flesh,Item_HumanFlesh,14.531778
+Kid,ShantyCivilianKid,90,Human skin,Item_HumanSkin,14.531778
+Kid,ShantyCivilianKid,90,Intestines,Item_Intestines,0.925926
+Kid,ShantyCivilianKid,90,Kidney,Item_Kidney,0.925926
+Kid,ShantyCivilianKid,90,Liver,Item_Liver,0.925926
+Kid,ShantyCivilianKid,90,Lung,Item_Lung,1.388889
+Kid,ShantyCivilianKid,90,Pancreas,Item_Pancreas,0.925926
+Kid,ShantyCivilianKid,90,Spleen,Item_Spleen,0.925926
+Kid,ShantyCivilianKid,90,Thyroid,Item_Thyroid,1.388889
+Kid,ShantyCivilianKid,90,Tongue,Item_Tongue,2.083333
+Lurk,ShavwaLurk,98,Bone,Item_Bone,12.713305
+Lurk,ShavwaLurk,98,Brain,Item_Brain,2.083333
+Lurk,ShavwaLurk,98,Heart,Item_Heart,1.388889
+Lurk,ShavwaLurk,98,Intestines,Item_Intestines,0.925926
+Lurk,ShavwaLurk,98,Kidney,Item_Kidney,0.925926
+Lurk,ShavwaLurk,98,Liver,Item_Liver,0.925926
+Lurk,ShavwaLurk,98,Lung,Item_Lung,1.388889
+Lurk,ShavwaLurk,98,Pancreas,Item_Pancreas,0.925926
+Lurk,ShavwaLurk,98,Shav'Wa bladder,Item_LizardBladder,0.925926
+Lurk,ShavwaLurk,98,Shav'Wa eye,Item_LizardEye,15.972222
+Lurk,ShavwaLurk,98,Shav'Wa flesh,Item_LizardFlesh,14.531778
+Lurk,ShavwaLurk,98,Shav'Wa skin,Item_LizardSkin,14.531778
+Lurk,ShavwaLurk,98,Spleen,Item_Spleen,0.925926
+Lurk,ShavwaLurk,98,Thyroid,Item_Thyroid,1.388889
+Lurk,ShavwaLurk,98,Tongue,Item_Tongue,2.083333
+Man,ShantyCivilianMan,91,Bladder,Item_Bladder,0.925926
+Man,ShantyCivilianMan,91,Bone,Item_Bone,12.713305
+Man,ShantyCivilianMan,91,Brain,Item_Brain,2.083333
+Man,ShantyCivilianMan,91,Heart,Item_Heart,1.388889
+Man,ShantyCivilianMan,91,Human eye,Item_HumanEye,15.972222
+Man,ShantyCivilianMan,91,Human flesh,Item_HumanFlesh,14.531778
+Man,ShantyCivilianMan,91,Human skin,Item_HumanSkin,14.531778
+Man,ShantyCivilianMan,91,Intestines,Item_Intestines,0.925926
+Man,ShantyCivilianMan,91,Kidney,Item_Kidney,0.925926
+Man,ShantyCivilianMan,91,Liver,Item_Liver,0.925926
+Man,ShantyCivilianMan,91,Lung,Item_Lung,1.388889
+Man,ShantyCivilianMan,91,Pancreas,Item_Pancreas,0.925926
+Man,ShantyCivilianMan,91,Spleen,Item_Spleen,0.925926
+Man,ShantyCivilianMan,91,Thyroid,Item_Thyroid,1.388889
+Man,ShantyCivilianMan,91,Tongue,Item_Tongue,2.083333
+Qiosk,Qiosk,87,Bone,Item_Bone,11.897542
+Qiosk,Qiosk,87,Goblin eye,Item_GoblinEye,15.972222
+Qiosk,Qiosk,87,Goblin flesh,Item_GoblinFlesh,11.897542
+Qiosk,Qiosk,87,Goblin skin,Item_GoblinSkin,11.897542
+Qiosk,Qiosk,87,Heart,Item_Heart,1.388889
+Qiosk,Qiosk,87,Lung,Item_Lung,1.388889
+Qiosk,Qiosk,87,Thyroid,Item_Thyroid,1.388889
+Ralphie,CongregationRepairman,24,Bone,Item_Bone,11.897542
+Ralphie,CongregationRepairman,24,Goblin eye,Item_GoblinEye,15.972222
+Ralphie,CongregationRepairman,24,Goblin flesh,Item_GoblinFlesh,11.897542
+Ralphie,CongregationRepairman,24,Goblin skin,Item_GoblinSkin,11.897542
+Ralphie,CongregationRepairman,24,Heart,Item_Heart,1.388889
+Ralphie,CongregationRepairman,24,Lung,Item_Lung,1.388889
+Ralphie,CongregationRepairman,24,Thyroid,Item_Thyroid,1.388889
+Ranged Corrupted Guildsman,CorruptedGuildsmanRanged,30,Bladder,Item_Bladder,0.925926
+Ranged Corrupted Guildsman,CorruptedGuildsmanRanged,30,Bone,Item_Bone,12.713305
+Ranged Corrupted Guildsman,CorruptedGuildsmanRanged,30,Cultist heart,Item_CultistHeart,1.388889
+Ranged Corrupted Guildsman,CorruptedGuildsmanRanged,30,Human flesh,Item_HumanFlesh,12.713305
+Ranged Corrupted Guildsman,CorruptedGuildsmanRanged,30,Human skin,Item_HumanSkin,12.713305
+Ranged Corrupted Guildsman,CorruptedGuildsmanRanged,30,Intestines,Item_Intestines,0.925926
+Ranged Corrupted Guildsman,CorruptedGuildsmanRanged,30,Kidney,Item_Kidney,0.925926
+Ranged Corrupted Guildsman,CorruptedGuildsmanRanged,30,Liver,Item_Liver,0.925926
+Ranged Corrupted Guildsman,CorruptedGuildsmanRanged,30,Lung,Item_Lung,1.388889
+Ranged Corrupted Guildsman,CorruptedGuildsmanRanged,30,Pancreas,Item_Pancreas,0.925926
+Ranged Corrupted Guildsman,CorruptedGuildsmanRanged,30,Spleen,Item_Spleen,0.925926
+Ranged Corrupted Guildsman,CorruptedGuildsmanRanged,30,Thyroid,Item_Thyroid,1.388889
+Rat Queen,RatQueen,88,Bone,Item_Bone,11.897542
+Rat Queen,RatQueen,88,Goblin eye,Item_GoblinEye,15.972222
+Rat Queen,RatQueen,88,Goblin flesh,Item_GoblinFlesh,11.897542
+Rat Queen,RatQueen,88,Goblin skin,Item_GoblinSkin,11.897542
+Rat Queen,RatQueen,88,Heart,Item_Heart,1.388889
+Rat Queen,RatQueen,88,Lung,Item_Lung,1.388889
+Rat Queen,RatQueen,88,Thyroid,Item_Thyroid,1.388889
+Rifleman,BlackGuildRifleman,14,Bladder,Item_Bladder,0.925926
+Rifleman,HaradrianRifleman_Test,156,Bladder,Item_Bladder,0.925926
+Rifleman,BlackGuildRifleman,14,Bone,Item_Bone,12.713305
+Rifleman,HaradrianRifleman_Test,156,Bone,Item_Bone,12.713305
+Rifleman,BlackGuildRifleman,14,Brain,Item_Brain,2.083333
+Rifleman,HaradrianRifleman_Test,156,Brain,Item_Brain,2.083333
+Rifleman,BlackGuildRifleman,14,Cultist heart,Item_CultistHeart,1.388889
+Rifleman,HaradrianRifleman_Test,156,Cultist heart,Item_CultistHeart,1.388889
+Rifleman,BlackGuildRifleman,14,Human eye,Item_HumanEye,15.972222
+Rifleman,HaradrianRifleman_Test,156,Human eye,Item_HumanEye,15.972222
+Rifleman,BlackGuildRifleman,14,Human flesh,Item_HumanFlesh,14.531778
+Rifleman,HaradrianRifleman_Test,156,Human flesh,Item_HumanFlesh,14.531778
+Rifleman,BlackGuildRifleman,14,Human skin,Item_HumanSkin,14.531778
+Rifleman,HaradrianRifleman_Test,156,Human skin,Item_HumanSkin,14.531778
+Rifleman,BlackGuildRifleman,14,Intestines,Item_Intestines,0.925926
+Rifleman,HaradrianRifleman_Test,156,Intestines,Item_Intestines,0.925926
+Rifleman,BlackGuildRifleman,14,Kidney,Item_Kidney,0.925926
+Rifleman,HaradrianRifleman_Test,156,Kidney,Item_Kidney,0.925926
+Rifleman,BlackGuildRifleman,14,Liver,Item_Liver,0.925926
+Rifleman,HaradrianRifleman_Test,156,Liver,Item_Liver,0.925926
+Rifleman,BlackGuildRifleman,14,Lung,Item_Lung,1.388889
+Rifleman,HaradrianRifleman_Test,156,Lung,Item_Lung,1.388889
+Rifleman,BlackGuildRifleman,14,Pancreas,Item_Pancreas,0.925926
+Rifleman,HaradrianRifleman_Test,156,Pancreas,Item_Pancreas,0.925926
+Rifleman,BlackGuildRifleman,14,Spleen,Item_Spleen,0.925926
+Rifleman,HaradrianRifleman_Test,156,Spleen,Item_Spleen,0.925926
+Rifleman,BlackGuildRifleman,14,Thyroid,Item_Thyroid,1.388889
+Rifleman,HaradrianRifleman_Test,156,Thyroid,Item_Thyroid,1.388889
+Rifleman,BlackGuildRifleman,14,Tongue,Item_Tongue,2.083333
+Rifleman,HaradrianRifleman_Test,156,Tongue,Item_Tongue,2.083333
+Samurai,ShavwaSamurai,99,Bone,Item_Bone,12.713305
+Samurai,ShavwaSamurai,99,Brain,Item_Brain,2.083333
+Samurai,ShavwaSamurai,99,Heart,Item_Heart,1.388889
+Samurai,ShavwaSamurai,99,Intestines,Item_Intestines,0.925926
+Samurai,ShavwaSamurai,99,Kidney,Item_Kidney,0.925926
+Samurai,ShavwaSamurai,99,Liver,Item_Liver,0.925926
+Samurai,ShavwaSamurai,99,Lung,Item_Lung,1.388889
+Samurai,ShavwaSamurai,99,Pancreas,Item_Pancreas,0.925926
+Samurai,ShavwaSamurai,99,Shav'Wa bladder,Item_LizardBladder,0.925926
+Samurai,ShavwaSamurai,99,Shav'Wa eye,Item_LizardEye,15.972222
+Samurai,ShavwaSamurai,99,Shav'Wa flesh,Item_LizardFlesh,14.531778
+Samurai,ShavwaSamurai,99,Shav'Wa skin,Item_LizardSkin,14.531778
+Samurai,ShavwaSamurai,99,Spleen,Item_Spleen,0.925926
+Samurai,ShavwaSamurai,99,Thyroid,Item_Thyroid,1.388889
+Samurai,ShavwaSamurai,99,Tongue,Item_Tongue,2.083333
+Sankta Lucia,BlackGuildLucia,9,Bladder,Item_Bladder,0.925926
+Sankta Lucia,BlackGuildLucia,9,Bone,Item_Bone,12.713305
+Sankta Lucia,BlackGuildLucia,9,Brain,Item_Brain,2.083333
+Sankta Lucia,BlackGuildLucia,9,Cultist heart,Item_CultistHeart,1.388889
+Sankta Lucia,BlackGuildLucia,9,Human eye,Item_HumanEye,15.972222
+Sankta Lucia,BlackGuildLucia,9,Human flesh,Item_HumanFlesh,14.531778
+Sankta Lucia,BlackGuildLucia,9,Human skin,Item_HumanSkin,14.531778
+Sankta Lucia,BlackGuildLucia,9,Intestines,Item_Intestines,0.925926
+Sankta Lucia,BlackGuildLucia,9,Kidney,Item_Kidney,0.925926
+Sankta Lucia,BlackGuildLucia,9,Liver,Item_Liver,0.925926
+Sankta Lucia,BlackGuildLucia,9,Lung,Item_Lung,1.388889
+Sankta Lucia,BlackGuildLucia,9,Pancreas,Item_Pancreas,0.925926
+Sankta Lucia,BlackGuildLucia,9,Spleen,Item_Spleen,0.925926
+Sankta Lucia,BlackGuildLucia,9,Thyroid,Item_Thyroid,1.388889
+Sankta Lucia,BlackGuildLucia,9,Tongue,Item_Tongue,2.083333
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Bladder,Item_Bladder,0.925926
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Bone,Item_Bone,12.713305
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Brain,Item_Brain,2.083333
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Cultist heart,Item_CultistHeart,1.388889
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Human eye,Item_HumanEye,15.972222
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Human flesh,Item_HumanFlesh,14.531778
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Human skin,Item_HumanSkin,14.531778
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Intestines,Item_Intestines,0.925926
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Kidney,Item_Kidney,0.925926
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Liver,Item_Liver,0.925926
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Lung,Item_Lung,1.388889
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Pancreas,Item_Pancreas,0.925926
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Spleen,Item_Spleen,0.925926
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Thyroid,Item_Thyroid,1.388889
+Sankta Lucia (Endless),BlackGuildLuciaEndless,134,Tongue,Item_Tongue,2.083333
+Sapper,BlackGuildSapper,15,Bone,Item_Bone,1.388889
+Sapper,BlackGuildSapper,15,Brain,Item_Brain,2.083333
+Sapper,BlackGuildSapper,15,Cultist heart,Item_CultistHeart,1.388889
+Sapper,BlackGuildSapper,15,Human eye,Item_HumanEye,15.972222
+Sapper,BlackGuildSapper,15,Human flesh,Item_HumanFlesh,3.443287
+Sapper,BlackGuildSapper,15,Human skin,Item_HumanSkin,3.443287
+Sapper,BlackGuildSapper,15,Lung,Item_Lung,1.388889
+Sapper,BlackGuildSapper,15,Robot control unit,Item_RobotControlUnit,2.083333
+Sapper,BlackGuildSapper,15,Robot flesh,Item_RobotFlesh,2.083333
+Sapper,BlackGuildSapper,15,Robot hydraul,Item_RobotHydraul,8.159722
+Sapper,BlackGuildSapper,15,Robot joint pneumatic,Item_RobotJoint,2.083333
+Sapper,BlackGuildSapper,15,Robot plate,Item_RobotPlate,10.073061
+Sapper,BlackGuildSapper,15,Thyroid,Item_Thyroid,1.388889
+Sapper,BlackGuildSapper,15,Tongue,Item_Tongue,2.083333
+Scholar,CongregationScholar,26,Bone,Item_Bone,11.897542
+Scholar,CongregationScholar,26,Goblin eye,Item_GoblinEye,15.972222
+Scholar,CongregationScholar,26,Goblin flesh,Item_GoblinFlesh,11.897542
+Scholar,CongregationScholar,26,Goblin skin,Item_GoblinSkin,11.897542
+Scholar,CongregationScholar,26,Heart,Item_Heart,1.388889
+Scholar,CongregationScholar,26,Lung,Item_Lung,1.388889
+Scholar,CongregationScholar,26,Thyroid,Item_Thyroid,1.388889
+Sentinel,CrawSentinel,35,Bladder,Item_Bladder,0.925926
+Sentinel,CrawSentinel,35,Bone,Item_Bone,12.713305
+Sentinel,CrawSentinel,35,Brain,Item_Brain,2.083333
+Sentinel,CrawSentinel,35,Craw eye,Item_CrawEye,15.972222
+Sentinel,CrawSentinel,35,Craw flesh,Item_CrawFlesh,14.531778
+Sentinel,CrawSentinel,35,Craw skin,Item_CrawSkin,14.531778
+Sentinel,CrawSentinel,35,Heart,Item_Heart,1.388889
+Sentinel,CrawSentinel,35,Intestines,Item_Intestines,0.925926
+Sentinel,CrawSentinel,35,Kidney,Item_Kidney,0.925926
+Sentinel,CrawSentinel,35,Liver,Item_Liver,0.925926
+Sentinel,CrawSentinel,35,Lung,Item_Lung,1.388889
+Sentinel,CrawSentinel,35,Pancreas,Item_Pancreas,0.925926
+Sentinel,CrawSentinel,35,Spleen,Item_Spleen,0.925926
+Sentinel,CrawSentinel,35,Thyroid,Item_Thyroid,1.388889
+Sentinel,CrawSentinel,35,Tongue,Item_Tongue,2.083333
+Shoota,HellshrewShoota,72,Bladder,Item_Bladder,0.925926
+Shoota,HellshrewShoota,72,Bone,Item_Bone,12.713305
+Shoota,HellshrewShoota,72,Brain,Item_Brain,2.083333
+Shoota,HellshrewShoota,72,Heart,Item_Heart,1.388889
+Shoota,HellshrewShoota,72,Hellshrew eye,Item_ShrewEye,15.972222
+Shoota,HellshrewShoota,72,Hellshrew flesh,Item_ShrewFlesh,14.531778
+Shoota,HellshrewShoota,72,Hellshrew skin,Item_ShrewSkin,14.531778
+Shoota,HellshrewShoota,72,Intestines,Item_Intestines,0.925926
+Shoota,HellshrewShoota,72,Kidney,Item_Kidney,0.925926
+Shoota,HellshrewShoota,72,Liver,Item_Liver,0.925926
+Shoota,HellshrewShoota,72,Lung,Item_Lung,1.388889
+Shoota,HellshrewShoota,72,Pancreas,Item_Pancreas,0.925926
+Shoota,HellshrewShoota,72,Spleen,Item_Spleen,0.925926
+Shoota,HellshrewShoota,72,Thyroid,Item_Thyroid,1.388889
+Shoota,HellshrewShoota,72,Tongue,Item_Tongue,2.083333
+Skrip,Skrip,102,Bladder,Item_Bladder,0.925926
+Skrip,Skrip,102,Bone,Item_Bone,12.713305
+Skrip,Skrip,102,Brain,Item_Brain,2.083333
+Skrip,Skrip,102,Goblin eye,Item_GoblinEye,15.972222
+Skrip,Skrip,102,Goblin flesh,Item_GoblinFlesh,14.531778
+Skrip,Skrip,102,Goblin skin,Item_GoblinSkin,14.531778
+Skrip,Skrip,102,Heart,Item_Heart,1.388889
+Skrip,Skrip,102,Intestines,Item_Intestines,0.925926
+Skrip,Skrip,102,Kidney,Item_Kidney,0.925926
+Skrip,Skrip,102,Liver,Item_Liver,0.925926
+Skrip,Skrip,102,Lung,Item_Lung,1.388889
+Skrip,Skrip,102,Pancreas,Item_Pancreas,0.925926
+Skrip,Skrip,102,Spleen,Item_Spleen,0.925926
+Skrip,Skrip,102,Thyroid,Item_Thyroid,1.388889
+Skrip,Skrip,102,Tongue,Item_Tongue,2.083333
+Snipa,HellshrewSnipa,73,Bladder,Item_Bladder,0.925926
+Snipa,HellshrewSnipa,73,Bone,Item_Bone,12.713305
+Snipa,HellshrewSnipa,73,Brain,Item_Brain,2.083333
+Snipa,HellshrewSnipa,73,Heart,Item_Heart,1.388889
+Snipa,HellshrewSnipa,73,Hellshrew eye,Item_ShrewEye,15.972222
+Snipa,HellshrewSnipa,73,Hellshrew flesh,Item_ShrewFlesh,14.531778
+Snipa,HellshrewSnipa,73,Hellshrew skin,Item_ShrewSkin,14.531778
+Snipa,HellshrewSnipa,73,Intestines,Item_Intestines,0.925926
+Snipa,HellshrewSnipa,73,Kidney,Item_Kidney,0.925926
+Snipa,HellshrewSnipa,73,Liver,Item_Liver,0.925926
+Snipa,HellshrewSnipa,73,Lung,Item_Lung,1.388889
+Snipa,HellshrewSnipa,73,Pancreas,Item_Pancreas,0.925926
+Snipa,HellshrewSnipa,73,Spleen,Item_Spleen,0.925926
+Snipa,HellshrewSnipa,73,Thyroid,Item_Thyroid,1.388889
+Snipa,HellshrewSnipa,73,Tongue,Item_Tongue,2.083333
+Spearman,GoblinSpearman,55,Bladder,Item_Bladder,0.925926
+Spearman,GoblinSpearman,55,Bone,Item_Bone,12.713305
+Spearman,GoblinSpearman,55,Brain,Item_Brain,2.083333
+Spearman,GoblinSpearman,55,Goblin eye,Item_GoblinEye,15.972222
+Spearman,GoblinSpearman,55,Goblin flesh,Item_GoblinFlesh,14.531778
+Spearman,GoblinSpearman,55,Goblin skin,Item_GoblinSkin,14.531778
+Spearman,GoblinSpearman,55,Heart,Item_Heart,1.388889
+Spearman,GoblinSpearman,55,Intestines,Item_Intestines,0.925926
+Spearman,GoblinSpearman,55,Kidney,Item_Kidney,0.925926
+Spearman,GoblinSpearman,55,Liver,Item_Liver,0.925926
+Spearman,GoblinSpearman,55,Lung,Item_Lung,1.388889
+Spearman,GoblinSpearman,55,Pancreas,Item_Pancreas,0.925926
+Spearman,GoblinSpearman,55,Spleen,Item_Spleen,0.925926
+Spearman,GoblinSpearman,55,Thyroid,Item_Thyroid,1.388889
+Spearman,GoblinSpearman,55,Tongue,Item_Tongue,2.083333
+Sticka,HellshrewSticka,75,Bladder,Item_Bladder,0.925926
+Sticka,HellshrewSticka,75,Bone,Item_Bone,12.713305
+Sticka,HellshrewSticka,75,Brain,Item_Brain,2.083333
+Sticka,HellshrewSticka,75,Heart,Item_Heart,1.388889
+Sticka,HellshrewSticka,75,Hellshrew eye,Item_ShrewEye,15.972222
+Sticka,HellshrewSticka,75,Hellshrew flesh,Item_ShrewFlesh,14.531778
+Sticka,HellshrewSticka,75,Hellshrew skin,Item_ShrewSkin,14.531778
+Sticka,HellshrewSticka,75,Intestines,Item_Intestines,0.925926
+Sticka,HellshrewSticka,75,Kidney,Item_Kidney,0.925926
+Sticka,HellshrewSticka,75,Liver,Item_Liver,0.925926
+Sticka,HellshrewSticka,75,Lung,Item_Lung,1.388889
+Sticka,HellshrewSticka,75,Pancreas,Item_Pancreas,0.925926
+Sticka,HellshrewSticka,75,Spleen,Item_Spleen,0.925926
+Sticka,HellshrewSticka,75,Thyroid,Item_Thyroid,1.388889
+Sticka,HellshrewSticka,75,Tongue,Item_Tongue,2.083333
+Stiff Leg,CongregationScavenger,25,Bladder,Item_Bladder,0.925926
+Stiff Leg,CongregationScavenger,25,Bone,Item_Bone,12.713305
+Stiff Leg,CongregationScavenger,25,Brain,Item_Brain,2.083333
+Stiff Leg,CongregationScavenger,25,Goblin eye,Item_GoblinEye,15.972222
+Stiff Leg,CongregationScavenger,25,Goblin flesh,Item_GoblinFlesh,14.531778
+Stiff Leg,CongregationScavenger,25,Goblin skin,Item_GoblinSkin,14.531778
+Stiff Leg,CongregationScavenger,25,Heart,Item_Heart,1.388889
+Stiff Leg,CongregationScavenger,25,Intestines,Item_Intestines,0.925926
+Stiff Leg,CongregationScavenger,25,Kidney,Item_Kidney,0.925926
+Stiff Leg,CongregationScavenger,25,Liver,Item_Liver,0.925926
+Stiff Leg,CongregationScavenger,25,Lung,Item_Lung,1.388889
+Stiff Leg,CongregationScavenger,25,Pancreas,Item_Pancreas,0.925926
+Stiff Leg,CongregationScavenger,25,Spleen,Item_Spleen,0.925926
+Stiff Leg,CongregationScavenger,25,Thyroid,Item_Thyroid,1.388889
+Stiff Leg,CongregationScavenger,25,Tongue,Item_Tongue,2.083333
+Telia,CongregationTelia,146,Bone,Item_Bone,11.897542
+Telia,CongregationTelia,146,Goblin eye,Item_GoblinEye,15.972222
+Telia,CongregationTelia,146,Goblin flesh,Item_GoblinFlesh,11.897542
+Telia,CongregationTelia,146,Goblin skin,Item_GoblinSkin,11.897542
+Telia,CongregationTelia,146,Heart,Item_Heart,1.388889
+Telia,CongregationTelia,146,Lung,Item_Lung,1.388889
+Telia,CongregationTelia,146,Thyroid,Item_Thyroid,1.388889
+Tentacle,CrawTentacle,36,Bladder,Item_Bladder,0.925926
+Tentacle,CrawTentacle,36,Bone,Item_Bone,12.713305
+Tentacle,CrawTentacle,36,Brain,Item_Brain,2.083333
+Tentacle,CrawTentacle,36,Goblin eye,Item_GoblinEye,15.972222
+Tentacle,CrawTentacle,36,Goblin flesh,Item_GoblinFlesh,14.531778
+Tentacle,CrawTentacle,36,Goblin skin,Item_GoblinSkin,14.531778
+Tentacle,CrawTentacle,36,Heart,Item_Heart,1.388889
+Tentacle,CrawTentacle,36,Intestines,Item_Intestines,0.925926
+Tentacle,CrawTentacle,36,Kidney,Item_Kidney,0.925926
+Tentacle,CrawTentacle,36,Liver,Item_Liver,0.925926
+Tentacle,CrawTentacle,36,Lung,Item_Lung,1.388889
+Tentacle,CrawTentacle,36,Pancreas,Item_Pancreas,0.925926
+Tentacle,CrawTentacle,36,Spleen,Item_Spleen,0.925926
+Tentacle,CrawTentacle,36,Thyroid,Item_Thyroid,1.388889
+Tentacle,CrawTentacle,36,Tongue,Item_Tongue,2.083333
+Teslacold,Teslacold,153,Bladder,Item_Bladder,0.925926
+Teslacold,Teslacold,153,Bone,Item_Bone,12.713305
+Teslacold,Teslacold,153,Brain,Item_Brain,2.083333
+Teslacold,Teslacold,153,Goblin eye,Item_GoblinEye,15.972222
+Teslacold,Teslacold,153,Goblin flesh,Item_GoblinFlesh,14.531778
+Teslacold,Teslacold,153,Goblin skin,Item_GoblinSkin,14.531778
+Teslacold,Teslacold,153,Heart,Item_Heart,1.388889
+Teslacold,Teslacold,153,Intestines,Item_Intestines,0.925926
+Teslacold,Teslacold,153,Kidney,Item_Kidney,0.925926
+Teslacold,Teslacold,153,Liver,Item_Liver,0.925926
+Teslacold,Teslacold,153,Lung,Item_Lung,1.388889
+Teslacold,Teslacold,153,Pancreas,Item_Pancreas,0.925926
+Teslacold,Teslacold,153,Spleen,Item_Spleen,0.925926
+Teslacold,Teslacold,153,Thyroid,Item_Thyroid,1.388889
+Teslacold,Teslacold,153,Tongue,Item_Tongue,2.083333
+The Emperor,ShavwaEmperorWormHead,95,Bladder,Item_Bladder,0.925926
+The Emperor,ShavwaEmperorWormHead,95,Bone,Item_Bone,12.713305
+The Emperor,ShavwaEmperorWormHead,95,Brain,Item_Brain,2.083333
+The Emperor,ShavwaEmperorWormHead,95,Goblin eye,Item_GoblinEye,15.972222
+The Emperor,ShavwaEmperorWormHead,95,Goblin flesh,Item_GoblinFlesh,14.531778
+The Emperor,ShavwaEmperorWormHead,95,Goblin skin,Item_GoblinSkin,14.531778
+The Emperor,ShavwaEmperorWormHead,95,Heart,Item_Heart,1.388889
+The Emperor,ShavwaEmperorWormHead,95,Intestines,Item_Intestines,0.925926
+The Emperor,ShavwaEmperorWormHead,95,Kidney,Item_Kidney,0.925926
+The Emperor,ShavwaEmperorWormHead,95,Liver,Item_Liver,0.925926
+The Emperor,ShavwaEmperorWormHead,95,Lung,Item_Lung,1.388889
+The Emperor,ShavwaEmperorWormHead,95,Pancreas,Item_Pancreas,0.925926
+The Emperor,ShavwaEmperorWormHead,95,Spleen,Item_Spleen,0.925926
+The Emperor,ShavwaEmperorWormHead,95,Thyroid,Item_Thyroid,1.388889
+The Emperor,ShavwaEmperorWormHead,95,Tongue,Item_Tongue,2.083333
+Tracker,BlackGuildTracker,18,Bladder,Item_Bladder,0.925926
+Tracker,HaradrianTracker_Test,157,Bladder,Item_Bladder,0.925926
+Tracker,BlackGuildTracker,18,Bone,Item_Bone,12.713305
+Tracker,HaradrianTracker_Test,157,Bone,Item_Bone,12.713305
+Tracker,BlackGuildTracker,18,Brain,Item_Brain,2.083333
+Tracker,HaradrianTracker_Test,157,Brain,Item_Brain,2.083333
+Tracker,BlackGuildTracker,18,Cultist heart,Item_CultistHeart,1.388889
+Tracker,HaradrianTracker_Test,157,Cultist heart,Item_CultistHeart,1.388889
+Tracker,BlackGuildTracker,18,Human eye,Item_HumanEye,15.972222
+Tracker,HaradrianTracker_Test,157,Human eye,Item_HumanEye,15.972222
+Tracker,BlackGuildTracker,18,Human flesh,Item_HumanFlesh,14.531778
+Tracker,HaradrianTracker_Test,157,Human flesh,Item_HumanFlesh,14.531778
+Tracker,BlackGuildTracker,18,Human skin,Item_HumanSkin,14.531778
+Tracker,HaradrianTracker_Test,157,Human skin,Item_HumanSkin,14.531778
+Tracker,BlackGuildTracker,18,Intestines,Item_Intestines,0.925926
+Tracker,HaradrianTracker_Test,157,Intestines,Item_Intestines,0.925926
+Tracker,BlackGuildTracker,18,Kidney,Item_Kidney,0.925926
+Tracker,HaradrianTracker_Test,157,Kidney,Item_Kidney,0.925926
+Tracker,BlackGuildTracker,18,Liver,Item_Liver,0.925926
+Tracker,HaradrianTracker_Test,157,Liver,Item_Liver,0.925926
+Tracker,BlackGuildTracker,18,Lung,Item_Lung,1.388889
+Tracker,HaradrianTracker_Test,157,Lung,Item_Lung,1.388889
+Tracker,BlackGuildTracker,18,Pancreas,Item_Pancreas,0.925926
+Tracker,HaradrianTracker_Test,157,Pancreas,Item_Pancreas,0.925926
+Tracker,BlackGuildTracker,18,Spleen,Item_Spleen,0.925926
+Tracker,HaradrianTracker_Test,157,Spleen,Item_Spleen,0.925926
+Tracker,BlackGuildTracker,18,Thyroid,Item_Thyroid,1.388889
+Tracker,HaradrianTracker_Test,157,Thyroid,Item_Thyroid,1.388889
+Tracker,BlackGuildTracker,18,Tongue,Item_Tongue,2.083333
+Tracker,HaradrianTracker_Test,157,Tongue,Item_Tongue,2.083333
+Twerker,ShavwaTwerker,100,Bone,Item_Bone,12.713305
+Twerker,ShavwaTwerker,100,Brain,Item_Brain,2.083333
+Twerker,ShavwaTwerker,100,Heart,Item_Heart,1.388889
+Twerker,ShavwaTwerker,100,Intestines,Item_Intestines,0.925926
+Twerker,ShavwaTwerker,100,Kidney,Item_Kidney,0.925926
+Twerker,ShavwaTwerker,100,Liver,Item_Liver,0.925926
+Twerker,ShavwaTwerker,100,Lung,Item_Lung,1.388889
+Twerker,ShavwaTwerker,100,Pancreas,Item_Pancreas,0.925926
+Twerker,ShavwaTwerker,100,Shav'Wa bladder,Item_LizardBladder,0.925926
+Twerker,ShavwaTwerker,100,Shav'Wa eye,Item_LizardEye,15.972222
+Twerker,ShavwaTwerker,100,Shav'Wa flesh,Item_LizardFlesh,14.531778
+Twerker,ShavwaTwerker,100,Shav'Wa skin,Item_LizardSkin,14.531778
+Twerker,ShavwaTwerker,100,Spleen,Item_Spleen,0.925926
+Twerker,ShavwaTwerker,100,Thyroid,Item_Thyroid,1.388889
+Twerker,ShavwaTwerker,100,Tongue,Item_Tongue,2.083333
+Warden,ShavwaWarden,101,Bone,Item_Bone,12.713305
+Warden,ShavwaWarden,101,Brain,Item_Brain,2.083333
+Warden,ShavwaWarden,101,Heart,Item_Heart,1.388889
+Warden,ShavwaWarden,101,Intestines,Item_Intestines,0.925926
+Warden,ShavwaWarden,101,Kidney,Item_Kidney,0.925926
+Warden,ShavwaWarden,101,Liver,Item_Liver,0.925926
+Warden,ShavwaWarden,101,Lung,Item_Lung,1.388889
+Warden,ShavwaWarden,101,Pancreas,Item_Pancreas,0.925926
+Warden,ShavwaWarden,101,Shav'Wa bladder,Item_LizardBladder,0.925926
+Warden,ShavwaWarden,101,Shav'Wa eye,Item_LizardEye,15.972222
+Warden,ShavwaWarden,101,Shav'Wa flesh,Item_LizardFlesh,14.531778
+Warden,ShavwaWarden,101,Shav'Wa skin,Item_LizardSkin,14.531778
+Warden,ShavwaWarden,101,Spleen,Item_Spleen,0.925926
+Warden,ShavwaWarden,101,Thyroid,Item_Thyroid,1.388889
+Warden,ShavwaWarden,101,Tongue,Item_Tongue,2.083333
+Watcher,CrawWatcher,37,Bone,Item_Bone,2.777778
+Watcher,CrawWatcher,37,Craw flesh,Item_CrawFlesh,8.159722
+Watcher,CrawWatcher,37,Craw skin,Item_CrawSkin,8.159722
+Watcher,CrawWatcher,37,Goblin flesh,Item_GoblinFlesh,2.777778
+Watcher,CrawWatcher,37,Goblin skin,Item_GoblinSkin,2.777778
+Wise Old Woman,WiseOldWomanFB1,118,Bone,Item_Bone,11.897542
+Wise Old Woman,WiseOldWomanFB3,120,Bone,Item_Bone,11.897542
+Wise Old Woman,CongregationWiseOldWomanFB4,131,Bone,Item_Bone,11.897542
+Wise Old Woman,WiseOldWoman,117,Bone,Item_Bone,11.897542
+Wise Old Woman,WiseOldWomanFB2,119,Bone,Item_Bone,11.897542
+Wise Old Woman,CongregationWiseOldWomanFB5,132,Bone,Item_Bone,11.897542
+Wise Old Woman,WiseOldWomanFB1,118,Goblin eye,Item_GoblinEye,15.972222
+Wise Old Woman,WiseOldWomanFB3,120,Goblin eye,Item_GoblinEye,15.972222
+Wise Old Woman,CongregationWiseOldWomanFB4,131,Goblin eye,Item_GoblinEye,15.972222
+Wise Old Woman,WiseOldWoman,117,Goblin eye,Item_GoblinEye,15.972222
+Wise Old Woman,WiseOldWomanFB2,119,Goblin eye,Item_GoblinEye,15.972222
+Wise Old Woman,CongregationWiseOldWomanFB5,132,Goblin eye,Item_GoblinEye,15.972222
+Wise Old Woman,WiseOldWomanFB1,118,Goblin flesh,Item_GoblinFlesh,11.897542
+Wise Old Woman,WiseOldWomanFB3,120,Goblin flesh,Item_GoblinFlesh,11.897542
+Wise Old Woman,CongregationWiseOldWomanFB4,131,Goblin flesh,Item_GoblinFlesh,11.897542
+Wise Old Woman,WiseOldWoman,117,Goblin flesh,Item_GoblinFlesh,11.897542
+Wise Old Woman,WiseOldWomanFB2,119,Goblin flesh,Item_GoblinFlesh,11.897542
+Wise Old Woman,CongregationWiseOldWomanFB5,132,Goblin flesh,Item_GoblinFlesh,11.897542
+Wise Old Woman,WiseOldWomanFB1,118,Goblin skin,Item_GoblinSkin,11.897542
+Wise Old Woman,WiseOldWomanFB3,120,Goblin skin,Item_GoblinSkin,11.897542
+Wise Old Woman,CongregationWiseOldWomanFB4,131,Goblin skin,Item_GoblinSkin,11.897542
+Wise Old Woman,WiseOldWoman,117,Goblin skin,Item_GoblinSkin,11.897542
+Wise Old Woman,WiseOldWomanFB2,119,Goblin skin,Item_GoblinSkin,11.897542
+Wise Old Woman,CongregationWiseOldWomanFB5,132,Goblin skin,Item_GoblinSkin,11.897542
+Wise Old Woman,WiseOldWomanFB1,118,Heart,Item_Heart,1.388889
+Wise Old Woman,WiseOldWomanFB3,120,Heart,Item_Heart,1.388889
+Wise Old Woman,CongregationWiseOldWomanFB4,131,Heart,Item_Heart,1.388889
+Wise Old Woman,WiseOldWoman,117,Heart,Item_Heart,1.388889
+Wise Old Woman,WiseOldWomanFB2,119,Heart,Item_Heart,1.388889
+Wise Old Woman,CongregationWiseOldWomanFB5,132,Heart,Item_Heart,1.388889
+Wise Old Woman,WiseOldWomanFB1,118,Lung,Item_Lung,1.388889
+Wise Old Woman,WiseOldWomanFB3,120,Lung,Item_Lung,1.388889
+Wise Old Woman,CongregationWiseOldWomanFB4,131,Lung,Item_Lung,1.388889
+Wise Old Woman,WiseOldWoman,117,Lung,Item_Lung,1.388889
+Wise Old Woman,WiseOldWomanFB2,119,Lung,Item_Lung,1.388889
+Wise Old Woman,CongregationWiseOldWomanFB5,132,Lung,Item_Lung,1.388889
+Wise Old Woman,WiseOldWomanFB1,118,Thyroid,Item_Thyroid,1.388889
+Wise Old Woman,WiseOldWomanFB3,120,Thyroid,Item_Thyroid,1.388889
+Wise Old Woman,CongregationWiseOldWomanFB4,131,Thyroid,Item_Thyroid,1.388889
+Wise Old Woman,WiseOldWoman,117,Thyroid,Item_Thyroid,1.388889
+Wise Old Woman,WiseOldWomanFB2,119,Thyroid,Item_Thyroid,1.388889
+Wise Old Woman,CongregationWiseOldWomanFB5,132,Thyroid,Item_Thyroid,1.388889
+Wizard (Electricity),GoblinWizardElectricity,56,Bladder,Item_Bladder,0.925926
+Wizard (Electricity),GoblinWizardElectricity,56,Bone,Item_Bone,12.713305
+Wizard (Electricity),GoblinWizardElectricity,56,Brain,Item_Brain,2.083333
+Wizard (Electricity),GoblinWizardElectricity,56,Goblin eye,Item_GoblinEye,15.972222
+Wizard (Electricity),GoblinWizardElectricity,56,Goblin flesh,Item_GoblinFlesh,14.531778
+Wizard (Electricity),GoblinWizardElectricity,56,Goblin skin,Item_GoblinSkin,14.531778
+Wizard (Electricity),GoblinWizardElectricity,56,Heart,Item_Heart,1.388889
+Wizard (Electricity),GoblinWizardElectricity,56,Intestines,Item_Intestines,0.925926
+Wizard (Electricity),GoblinWizardElectricity,56,Kidney,Item_Kidney,0.925926
+Wizard (Electricity),GoblinWizardElectricity,56,Liver,Item_Liver,0.925926
+Wizard (Electricity),GoblinWizardElectricity,56,Lung,Item_Lung,1.388889
+Wizard (Electricity),GoblinWizardElectricity,56,Pancreas,Item_Pancreas,0.925926
+Wizard (Electricity),GoblinWizardElectricity,56,Spleen,Item_Spleen,0.925926
+Wizard (Electricity),GoblinWizardElectricity,56,Thyroid,Item_Thyroid,1.388889
+Wizard (Electricity),GoblinWizardElectricity,56,Tongue,Item_Tongue,2.083333
+Wizard (Fire),GoblinWizardFire,57,Bladder,Item_Bladder,0.925926
+Wizard (Fire),GoblinWizardFire,57,Bone,Item_Bone,12.713305
+Wizard (Fire),GoblinWizardFire,57,Brain,Item_Brain,2.083333
+Wizard (Fire),GoblinWizardFire,57,Goblin eye,Item_GoblinEye,15.972222
+Wizard (Fire),GoblinWizardFire,57,Goblin flesh,Item_GoblinFlesh,14.531778
+Wizard (Fire),GoblinWizardFire,57,Goblin skin,Item_GoblinSkin,14.531778
+Wizard (Fire),GoblinWizardFire,57,Heart,Item_Heart,1.388889
+Wizard (Fire),GoblinWizardFire,57,Intestines,Item_Intestines,0.925926
+Wizard (Fire),GoblinWizardFire,57,Kidney,Item_Kidney,0.925926
+Wizard (Fire),GoblinWizardFire,57,Liver,Item_Liver,0.925926
+Wizard (Fire),GoblinWizardFire,57,Lung,Item_Lung,1.388889
+Wizard (Fire),GoblinWizardFire,57,Pancreas,Item_Pancreas,0.925926
+Wizard (Fire),GoblinWizardFire,57,Spleen,Item_Spleen,0.925926
+Wizard (Fire),GoblinWizardFire,57,Thyroid,Item_Thyroid,1.388889
+Wizard (Fire),GoblinWizardFire,57,Tongue,Item_Tongue,2.083333
+Wizard (Frost),GoblinWizardFrost,58,Bladder,Item_Bladder,0.925926
+Wizard (Frost),GoblinWizardFrost,58,Bone,Item_Bone,12.713305
+Wizard (Frost),GoblinWizardFrost,58,Brain,Item_Brain,2.083333
+Wizard (Frost),GoblinWizardFrost,58,Goblin eye,Item_GoblinEye,15.972222
+Wizard (Frost),GoblinWizardFrost,58,Goblin flesh,Item_GoblinFlesh,14.531778
+Wizard (Frost),GoblinWizardFrost,58,Goblin skin,Item_GoblinSkin,14.531778
+Wizard (Frost),GoblinWizardFrost,58,Heart,Item_Heart,1.388889
+Wizard (Frost),GoblinWizardFrost,58,Intestines,Item_Intestines,0.925926
+Wizard (Frost),GoblinWizardFrost,58,Kidney,Item_Kidney,0.925926
+Wizard (Frost),GoblinWizardFrost,58,Liver,Item_Liver,0.925926
+Wizard (Frost),GoblinWizardFrost,58,Lung,Item_Lung,1.388889
+Wizard (Frost),GoblinWizardFrost,58,Pancreas,Item_Pancreas,0.925926
+Wizard (Frost),GoblinWizardFrost,58,Spleen,Item_Spleen,0.925926
+Wizard (Frost),GoblinWizardFrost,58,Thyroid,Item_Thyroid,1.388889
+Wizard (Frost),GoblinWizardFrost,58,Tongue,Item_Tongue,2.083333
+Wizard (Poison),GoblinWizardPoison,59,Bladder,Item_Bladder,0.925926
+Wizard (Poison),GoblinWizardPoison,59,Bone,Item_Bone,12.713305
+Wizard (Poison),GoblinWizardPoison,59,Brain,Item_Brain,2.083333
+Wizard (Poison),GoblinWizardPoison,59,Goblin eye,Item_GoblinEye,15.972222
+Wizard (Poison),GoblinWizardPoison,59,Goblin flesh,Item_GoblinFlesh,14.531778
+Wizard (Poison),GoblinWizardPoison,59,Goblin skin,Item_GoblinSkin,14.531778
+Wizard (Poison),GoblinWizardPoison,59,Heart,Item_Heart,1.388889
+Wizard (Poison),GoblinWizardPoison,59,Intestines,Item_Intestines,0.925926
+Wizard (Poison),GoblinWizardPoison,59,Kidney,Item_Kidney,0.925926
+Wizard (Poison),GoblinWizardPoison,59,Liver,Item_Liver,0.925926
+Wizard (Poison),GoblinWizardPoison,59,Lung,Item_Lung,1.388889
+Wizard (Poison),GoblinWizardPoison,59,Pancreas,Item_Pancreas,0.925926
+Wizard (Poison),GoblinWizardPoison,59,Spleen,Item_Spleen,0.925926
+Wizard (Poison),GoblinWizardPoison,59,Thyroid,Item_Thyroid,1.388889
+Wizard (Poison),GoblinWizardPoison,59,Tongue,Item_Tongue,2.083333
+Woman,ShantyCivilianWoman,92,Bladder,Item_Bladder,0.925926
+Woman,ShantyCivilianWoman,92,Bone,Item_Bone,12.713305
+Woman,ShantyCivilianWoman,92,Brain,Item_Brain,2.083333
+Woman,ShantyCivilianWoman,92,Heart,Item_Heart,1.388889
+Woman,ShantyCivilianWoman,92,Human eye,Item_HumanEye,15.972222
+Woman,ShantyCivilianWoman,92,Human flesh,Item_HumanFlesh,14.531778
+Woman,ShantyCivilianWoman,92,Human skin,Item_HumanSkin,14.531778
+Woman,ShantyCivilianWoman,92,Intestines,Item_Intestines,0.925926
+Woman,ShantyCivilianWoman,92,Kidney,Item_Kidney,0.925926
+Woman,ShantyCivilianWoman,92,Liver,Item_Liver,0.925926
+Woman,ShantyCivilianWoman,92,Lung,Item_Lung,1.388889
+Woman,ShantyCivilianWoman,92,Pancreas,Item_Pancreas,0.925926
+Woman,ShantyCivilianWoman,92,Spleen,Item_Spleen,0.925926
+Woman,ShantyCivilianWoman,92,Thyroid,Item_Thyroid,1.388889
+Woman,ShantyCivilianWoman,92,Tongue,Item_Tongue,2.083333
+Young,GoblinYoung,60,Bladder,Item_Bladder,0.925926
+Young,GoblinYoung,60,Bone,Item_Bone,12.713305
+Young,GoblinYoung,60,Brain,Item_Brain,2.083333
+Young,GoblinYoung,60,Goblin eye,Item_GoblinEye,15.972222
+Young,GoblinYoung,60,Goblin flesh,Item_GoblinFlesh,14.531778
+Young,GoblinYoung,60,Goblin skin,Item_GoblinSkin,14.531778
+Young,GoblinYoung,60,Heart,Item_Heart,1.388889
+Young,GoblinYoung,60,Intestines,Item_Intestines,0.925926
+Young,GoblinYoung,60,Kidney,Item_Kidney,0.925926
+Young,GoblinYoung,60,Liver,Item_Liver,0.925926
+Young,GoblinYoung,60,Lung,Item_Lung,1.388889
+Young,GoblinYoung,60,Pancreas,Item_Pancreas,0.925926
+Young,GoblinYoung,60,Spleen,Item_Spleen,0.925926
+Young,GoblinYoung,60,Thyroid,Item_Thyroid,1.388889
+Young,GoblinYoung,60,Tongue,Item_Tongue,2.083333

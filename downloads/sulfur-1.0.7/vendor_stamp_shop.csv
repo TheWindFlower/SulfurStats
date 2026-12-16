@@ -1,0 +1,26 @@
+itemKey,itemName,stampPrice,repeatable,requiresMainStory,conditions
+Item_AddBanish,Additional Banish for Endless,2,True,True,Requires HasCompletedMainStory checkpoint | Repeatable endless upgrade; price scales with upgrade count
+Item_AddChoiceDraw,Additional Choice Draw for Endless,20,True,True,Requires HasCompletedMainStory checkpoint | Repeatable endless upgrade; price scales with upgrade count
+Item_AddReroll,Additional Re-roll for Endless,5,True,True,Requires HasCompletedMainStory checkpoint | Repeatable endless upgrade; price scales with upgrade count
+Item_BaptismalFont,Baptismal Font,10,False,False,One-time church unlock
+Item_BulkAmmoBox,Bulk Ammo Box,10,False,False,One-time church unlock
+Item_Painting3,Cherry Wood Wall Frame,5,False,False,One-time church unlock
+Item_Chrismatory,Chrismatory,30,False,False,One-time church unlock
+Item_Coffin,Coffin,20,False,False,One-time church unlock
+Item_DeliveryDemon,Delivery Demon,35,False,False,One-time church unlock
+Item_GunCabinet,Gun Cabinet,25,False,False,One-time church unlock
+Item_HolorealityProjector,Holoreality Projector,50,False,False,One-time church unlock
+Item_WallMount0,Left Wall Mount,10,False,False,One-time church unlock
+Item_Painting4,Luxurious Wall Frame,5,False,False,One-time church unlock
+Item_WallMount1,Middle Wall Mount,10,False,False,One-time church unlock
+Item_WallMount2,Right Wall Mount,10,False,False,One-time church unlock
+Item_Safe,Safe,10,False,False,One-time church unlock
+Item_Painting1,Small Golden Wall Frame,5,False,False,One-time church unlock
+Item_SnakeBasket,Snake Basket,10,False,False,One-time church unlock
+Item_TargetDummy,Target Dummy,30,False,False,One-time church unlock
+Item_Toilet,Toilet,18,False,False,One-time church unlock
+Item_Wardrobe,Wardrobe,20,False,False,One-time church unlock
+Item_WeaponRack0,Weapon Rack,30,False,False,One-time church unlock
+Item_WeaponRack1,Weapon Rack,30,False,False,One-time church unlock
+Item_WeaponRack2,Weapon Rack,30,False,False,One-time church unlock
+Item_Painting2,Withered Wood Wall Frame,5,False,False,One-time church unlock

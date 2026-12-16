@@ -1,0 +1,50 @@
+﻿item,value,source
+Build,1.0.7,BuildOption.actualVersion
+Build version selected,Full (selectedVersion=1),BuildOption.selectedVersion
+LootSettings asset,LootSettings_EarlyAccess,game_full_assets_all.bundle
+Normal kill loot roll chance,35.00%,LootSettings.chanceForLoot
+Endless kill loot roll chance,35.00%,LootSettings.chanceForLootEndless
+Breakable loot roll chance,50.00%,LootSettings.chanceForLootBreakables
+Bonus-loot check,1d20 (1-20) + diceRollBonus + floor(luck*0.5) >= 21,LootManager.ShouldDropBonusLoot
+Bonus-loot chance with B bonus points,"B*5% (0% at B=0, 100% at B>=20)",derived from 1d20 formula
+"Non-bonus, non-melee kill","25% scavenge table, 75% coin/helper ammo",LootManager.SpawnLootFromKillOrDestroy
+"Non-bonus, melee kill","95% rubber-band ammo, else coin/ammo",LootManager.SpawnLootFromKillOrDestroy
+"Non-bonus, breakable","50% coin/ammo, 50% ammo/scavenge type table",LootManager.SpawnLootFromKillOrDestroy
+Global scavenge table chance,"Roll 0-99; roll <= 5 uses global table (6%), otherwise environment table",LootManager.GenerateScavengeTable
+Global scavenge table,Loot_Full_Global_Scavenge,LootSettings.scavengeGlobalLootTable
+Global enchantment table,Loot_Full_Global_Enchantments_Basic,LootSettings.enchantmentLootTable
+Global oil table,Loot_Full_Global_Oils,LootSettings.enchantmentOilLootTable
+Global gadget table,Loot_Full_Global_Throwables_RepairKit_ChamberChisel,LootSettings.gadgetLootTable
+Global attachment table,Loot_Full_Global_Attachments,LootSettings.attachmentLootTable
+Global valuables table,Loot_Full_Global_Valuables,LootSettings.valuablesLootTable
+Rubber-band ammo kick-in amount,5,LootSettings.rubberbandingKickInAmount
+Bonus-loot type weights,"Armor 40, Weapon 20, Gadget 20, Attachment 15, Enchantment 5, Oil 10, Valuable 10",LootSettings weights
+Non-bonus type weights,"Ammo 500, Scavenge 1200",LootSettings weights
+Unused stored weight,weightQuestItems=10 (not used by GetLootTypeDecision in this build),LootSettings.weightQuestItems
+Drop cooldowns (seconds),Armor=180.0; Weapon=360.0; Gadget=60.0; Attachment=360.0; Enchantment=360.0; Valuable=360.0; Quest=3600.0,LootSettings.dropCooldowns
+Endless XP base,50,EndlessModeManager.baseXP
+Endless XP steepness,1.0105,EndlessModeManager.xpSteepness
+Endless first card XP threshold,50,50 * 1.0105^(1-1)
+Endless next threshold after level L,50 * 1.0105^L,CalculateXPThreshold(L+1)
+Endless random choices per draft,"2 base; + upgrades, clamped to 4 (upgrade max 2)",EndlessModeManager.ChoiceDrawAmount
+Always-present extra cards,Skip and Reroll,FloatingCardManager.SetupCards
+Banish start count,1 + Item_AddBanish upgrades,EndlessModeManager.BanishStartAmount
+Reroll start count,1 + Item_AddReroll upgrades,EndlessModeManager.RerollStartAmount
+Card weights,30 implemented cards at 100; Indestructible and Infinite Ammo at 50; total 3100,CardRewardDatabase allCards
+Card draw rule,"Weighted draw without replacement, unique within a draft; selected one-time cards removed for the run; banished cards removed",FloatingCardManager.SetupCards / CardRewardDatabase
+Organ drop rule,"On a hit to a dead enemy hitbox (non-melee, not already organ-spawned): 1/12 per hitbox for a whole organ, uniform among that hitbox organItems; melee cannot; alwaysSpawnOrgans guarantees",Npc.OnDamageReceived / Hitmesh
+Organ hitmesh disable rule,On disabling hitmesh hit: 1/12 when organItemsOnDisable is non-empty,Hitmesh.HandleDisableOnHit
+Organ gore (non-item),"1/3 chance for broken-mesh gore, 1-3 gibs; not an item pickup",Npc.OnDamageReceived
+Ammo boxes,"Dynamic ammo drop table contains 6 ammo boxes (9mm, 12ga, 5.56, 7.62, .50 BMG, Energy) each weight 1",LootManager.GenerateAmmoTable
+Boss-fight bonus roll,"If bossFightLoot is active and bonus loot triggers: 1/3 ammo table, 2/3 scavenge table",LootManager.GetCombinedTable
+Faction unit loot tables,"Faction.lootTableUnits / lootTableScavenge exist, but LootManager.GetUnitLoot has no call sites in this build",Static analysis of decompiled code
+Card XP excess,Excess XP is discarded when a card is awarded (currentXP is reset to 0),EndlessModeManager.CheckXPThreshold
+Card preselection,preselectionChance only controls whether a concrete item is shown before selection; it does not change the card offer rate,FloatingCardManager.SetupCards
+Card pool shrink,Selected one-time-use cards and banished cards are removed from the run pool; banishing a preselected item removes that item from other cards,FloatingCardManager
+"Shops, crafting, quests",Not included in these drop tables; those are separate non-random reward systems,Scope note
+Infinite Ammo / Indestructible duration,"3 waves (infiniteDurabilityWaveDuration=3); their stored card descriptions say ""duration of the level"", which is stale",EndlessModeManager
+Non-bonus non-melee kill: per-item multiplier,0.35 * 0.25 = 8.75% of the environment scavenge table conditional chance (bonus loot not triggered),derived
+Breakable: per-item multiplier,Scavenge 0.5*0.5*(1200/1700)=17.6471% of table chance; each specific ammo box 0.5*0.5*(500/1700)/6=1.2255% (bonus loot not triggered),derived
+Bonus-loot kill multiplier,"0.35 * min(B,20)/20 * type-table share * table conditional chance, where B=diceRollBonus+floor(luck*0.5)",derived
+Container specificTable,All 892 serialized Container.specificTable component references point to Loot_Global_Everything; other containers receive a room table at runtime via OnTriggerSpawnChest (weapons/scavenge/armor depending on its RoomLootTable setting),Container.cs / OnTriggerSpawnChest.cs / extracted data
+Legacy chest tables,Old per-chest tables such as Chest_Equipment1Caves_NEW from 0.14.9 are not present in this 1.0.7 build,asset scan

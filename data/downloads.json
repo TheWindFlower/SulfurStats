@@ -1,0 +1,137 @@
+{
+  "downloads": [
+    {
+      "href": "downloads/sulfur-1.1.1-data.zip",
+      "label": "All 1.1.1 data (ZIP)",
+      "description": "Original report, workbook, CSVs, JSON, organ data and the new index exports.",
+      "size": "1.66 MB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/SULFUR_1.1.1_Drop_Stats.xlsx",
+      "label": "SULFUR 1.1.1 Drop Stats (XLSX)",
+      "description": "Workbook with loot tables, Endless cards, organ drops, environments and audit sheets.",
+      "size": "667.1 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/SULFUR_1.1.1_Drop_Report.md",
+      "label": "SULFUR 1.1.1 Drop Report (Markdown)",
+      "description": "Full written analysis, methodology, corrections and quirks.",
+      "size": "46.0 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/json/sulfur_drop_data.json",
+      "label": "Raw drop data (JSON)",
+      "description": "Items, 208 loot tables, 43 card database entries, card payouts, environments, mechanics, organ summary.",
+      "size": "4.98 MB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/json/sulfur_organ_data.json",
+      "label": "Organ data (JSON)",
+      "description": "Units, hitboxes, unit-items, disable drops.",
+      "size": "872.2 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/csv/loot_table_entries.csv",
+      "label": "Loot table entries (CSV)",
+      "description": "5,165 serialized entries with weights, allowed flags and null markers.",
+      "size": "645.7 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/csv/loot_table_summary.csv",
+      "label": "Loot table summary (CSV)",
+      "description": "208 tables with entry counts, totals, no-drop chances and usage.",
+      "size": "23.8 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/csv/endless_cards.csv",
+      "label": "Endless cards (CSV)",
+      "description": "43 database cards with weights and offer probabilities.",
+      "size": "7.9 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/csv/card_pools.csv",
+      "label": "Card pools (CSV)",
+      "description": "Item, unit and resource payouts for each card.",
+      "size": "268.7 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/csv/item_drop_index.csv",
+      "label": "Item drop index (CSV)",
+      "description": "Item-to-source index from the original analysis.",
+      "size": "203.3 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/csv/environments.csv",
+      "label": "Environments (CSV)",
+      "description": "Full WorldEnvironment table mapping.",
+      "size": "2.4 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/csv/global_mechanics.csv",
+      "label": "Global mechanics (CSV)",
+      "description": "Extracted settings and code formulas.",
+      "size": "5.9 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/csv/endless_xp_thresholds.csv",
+      "label": "Endless XP thresholds (CSV)",
+      "description": "XP needed per draft and cumulative.",
+      "size": "1.1 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/csv/organ_drops_by_unit.csv",
+      "label": "Organ drops by unit (CSV)",
+      "description": "Per-unit hitbox counts and organ chance.",
+      "size": "14.9 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/csv/organ_drops_by_hitbox.csv",
+      "label": "Organ drops by hitbox (CSV)",
+      "description": "Every organ-bearing hitbox and its item list.",
+      "size": "173.7 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/csv/organ_drops_by_unit_item.csv",
+      "label": "Organ drops by unit/item (CSV)",
+      "description": "Per-unit item probabilities.",
+      "size": "56.8 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/csv/organ_drops_on_disable.csv",
+      "label": "Organ drops on disable (CSV)",
+      "description": "Disable-on-hit organ drops.",
+      "size": "218 B"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/item_list.csv",
+      "label": "Item list + counts (CSV)",
+      "description": "1,092 items with metadata, source counts and best per-event source.",
+      "size": "214.4 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/item_channels.csv",
+      "label": "Item channels (CSV)",
+      "description": "Every derived acquisition channel, including card resource payouts, with formulas, conditions and sources.",
+      "size": "10.89 MB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/vendor_stock.csv",
+      "label": "Vendor stock (CSV)",
+      "description": "Base, all-expansion and secret stock rows with per-restock chances.",
+      "size": "110.8 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/vendor_stamp_shop.csv",
+      "label": "Stamp shop (CSV)",
+      "description": "25 stamp-shop items with prices and conditions.",
+      "size": "2.0 KB"
+    },
+    {
+      "href": "downloads/sulfur-1.1.1/card_payouts.csv",
+      "label": "Card payouts (CSV)",
+      "description": "1,930 card payout options with conditional chances and pool tables.",
+      "size": "268.7 KB"
+    }
+  ],
+  "generatedAt": "2026-12-16"
+}
