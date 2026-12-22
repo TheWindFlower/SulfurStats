@@ -10,10 +10,10 @@ Everything is plain HTML/CSS/JavaScript plus JSON files and downloadable data.
 ## What is included
 
 - **Global item autocomplete** over all 1,092 item definitions.
-- **Gun Builder** for the 62 live guns: attachments by slot, chamber chisels,
-  rank-gated oils and scrolls, calculated ItemStats, and oils grouped by the game's
-  own oil-trait `ItemTag` categories (Damage flat, Damage %, RPM, Spread, Recoil,
-  Reload speed, Bullet speed, and the rest).
+- **Gun Builder** for the 62 live guns: a searchable weapon picker, attachments by
+  slot, chamber chisels, rank-gated oils and scrolls, calculated ItemStats, and oils
+  grouped by the game's own oil-trait `ItemTag` categories (Damage flat, Damage %,
+  RPM, Spread, Recoil, Reload speed, Bullet speed, and the rest).
 - **Saved Builds** page: save Gun Builder loadouts to browser `localStorage` and
   track collected items with a per-build checklist for the gun, caliber chisel,
   attachments, scroll and oils. No database or account is involved.

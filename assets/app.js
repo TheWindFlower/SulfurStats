@@ -910,6 +910,17 @@ function getBuilderLookups(data) {
     return [oil.enchantmentId, text];
   }));
   const chiselTargetIds = new Set(data.chisels.map((chisel) => chisel.targetCaliberId));
+  const weaponSearchText = new Map(liveWeapons.map((weapon) => {
+    const caliber = calibers.get(weapon.caliberId);
+    const text = normalizeSearch([
+      weapon.name,
+      weapon.key,
+      builderWeaponTypeLabel(weapon.weaponType),
+      caliber ? caliber.label : '',
+      weapon.itemQuality || '',
+    ].join(' '));
+    return [weapon.key, text];
+  }));
   const lookups = {
     data,
     weapons,
@@ -922,6 +933,7 @@ function getBuilderLookups(data) {
     liveScrolls,
     oilGroups,
     oilSearchText,
+    weaponSearchText,
   };
   state.builderLookups = lookups;
   return lookups;
@@ -1158,20 +1170,43 @@ function builderFilteredOilGroups(lookups, build) {
     })
     .filter((group) => group.matched);
 }
-function builderWeaponOptionsHtml(lookups, build) {
-  let html = '';
-  let currentType = null;
+function builderWeaponFilterGroups(lookups, query) {
+  const terms = normalizeSearch(query || '').trim().split(/\s+/).filter(Boolean);
+  const groups = [];
   for (const weapon of lookups.liveWeapons) {
-    const type = builderWeaponTypeLabel(weapon.weaponType);
-    if (type !== currentType) {
-      if (currentType !== null) html += '</optgroup>';
-      html += `<optgroup label="${attr(type)}">`;
-      currentType = type;
+    if (terms.length) {
+      const text = lookups.weaponSearchText.get(weapon.key) || '';
+      if (!terms.every((term) => text.includes(term))) continue;
     }
-    html += `<option value="${attr(weapon.key)}" ${weapon.key === build.weaponKey ? 'selected' : ''}>${esc(weapon.name)}</option>`;
+    const type = builderWeaponTypeLabel(weapon.weaponType);
+    let group = groups[groups.length - 1];
+    if (!group || group.type !== type) {
+      group = { type, weapons: [] };
+      groups.push(group);
+    }
+    group.weapons.push(weapon);
   }
-  if (currentType !== null) html += '</optgroup>';
-  return html;
+  return groups;
+}
+function closeBuilderWeaponPicker(wrapper, returnFocus = false) {
+  if (!wrapper) return;
+  wrapper.classList.remove('is-open');
+  const trigger = wrapper.querySelector('.builder-weapon-trigger');
+  const panel = wrapper.querySelector('.builder-weapon-panel');
+  if (trigger) trigger.setAttribute('aria-expanded', 'false');
+  if (panel) panel.hidden = true;
+  if (returnFocus && trigger) trigger.focus({ preventScroll: true });
+}
+function setupBuilderWeaponGlobalEvents() {
+  document.addEventListener('click', (event) => {
+    const picker = document.querySelector('.builder-weapon-picker.is-open');
+    if (picker && !picker.contains(event.target)) closeBuilderWeaponPicker(picker);
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    const picker = document.querySelector('.builder-weapon-picker.is-open');
+    if (picker) closeBuilderWeaponPicker(picker, true);
+  });
 }
 function builderWeaponPanelHtml(lookups, build, computed) {
   const weapon = computed.weapon;
@@ -1182,9 +1217,26 @@ function builderWeaponPanelHtml(lookups, build, computed) {
       <h2 class="panel-title">Weapon</h2>
       <span class="builder-panel-note">${fmtInt(lookups.liveWeapons.length)} live guns</span>
     </div>
-    <div class="control">
-      <label for="builder-weapon">Weapon</label>
-      <select id="builder-weapon">${builderWeaponOptionsHtml(lookups, build)}</select>
+    <div class="control builder-weapon-control">
+      <label for="builder-weapon-trigger" id="builder-weapon-label">Weapon</label>
+      <div class="builder-weapon-picker" data-builder-weapon-picker data-current-key="${attr(weapon.key)}">
+        <button type="button" id="builder-weapon-trigger" class="builder-weapon-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="builder-weapon-results" aria-labelledby="builder-weapon-label builder-weapon-value">
+          <span id="builder-weapon-value" class="builder-weapon-value">${esc(weapon.name)}</span>
+          <span class="builder-weapon-caret" aria-hidden="true">▾</span>
+        </button>
+        <div id="builder-weapon-panel" class="builder-weapon-panel" hidden>
+          <div class="search-box builder-weapon-search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m15.7 15.7 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <label class="sr-only" for="builder-weapon-search">Search weapons</label>
+            <input id="builder-weapon-search" type="search" placeholder="Search guns by name, type, or caliber…" autocomplete="off" spellcheck="false" aria-controls="builder-weapon-results">
+          </div>
+          <div id="builder-weapon-results" class="builder-weapon-results" role="listbox" aria-label="Weapons" tabindex="-1"></div>
+          <div class="builder-weapon-panel-footer">
+            <span id="builder-weapon-count"></span>
+            <span>↑↓ navigate · Enter select · Esc close</span>
+          </div>
+        </div>
+      </div>
     </div>
     <div class="builder-badge-row">
       ${badge(builderWeaponTypeLabel(weapon.weaponType), 'purple')}
@@ -1555,6 +1607,121 @@ function builderRefresh(options = {}) {
     }
   }
 }
+function bindBuilderWeaponPicker(lookups, build, afterChange) {
+  const picker = document.querySelector('[data-builder-weapon-picker]');
+  if (!picker) return;
+  const trigger = picker.querySelector('.builder-weapon-trigger');
+  const panel = picker.querySelector('.builder-weapon-panel');
+  const search = picker.querySelector('#builder-weapon-search');
+  const results = picker.querySelector('#builder-weapon-results');
+  const count = picker.querySelector('#builder-weapon-count');
+  if (!trigger || !panel || !search || !results) return;
+  const currentKey = build.weaponKey;
+  let flatWeapons = [];
+  let activeIndex = -1;
+
+  function selectWeapon(key) {
+    const weapon = lookups.weapons.get(key);
+    if (!weapon) return;
+    build.weaponKey = weapon.key;
+    build.caliberId = weapon.caliberId;
+    build.attachments = {};
+    build.insurance = false;
+    afterChange({ focusId: 'builder-weapon-trigger' });
+  }
+  function updateActive() {
+    const buttons = [...results.querySelectorAll('[data-builder-weapon-index]')];
+    buttons.forEach((button, index) => {
+      const active = index === activeIndex;
+      button.classList.toggle('is-active', active);
+      button.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
+    if (activeIndex >= 0 && buttons[activeIndex]) {
+      search.setAttribute('aria-activedescendant', buttons[activeIndex].id);
+      buttons[activeIndex].scrollIntoView({ block: 'nearest' });
+    } else {
+      search.removeAttribute('aria-activedescendant');
+    }
+  }
+  function renderResults(query) {
+    const groups = builderWeaponFilterGroups(lookups, query);
+    flatWeapons = groups.flatMap((group) => group.weapons);
+    let index = 0;
+    const html = groups.map((group) => {
+      const groupHtml = group.weapons.map((weapon) => {
+        const optionIndex = index++;
+        const caliber = lookups.calibers.get(weapon.caliberId);
+        const meta = [caliber ? caliber.label : '', weapon.itemQuality || ''].filter(Boolean).join(' · ');
+        const current = weapon.key === currentKey;
+        return `<button type="button" class="builder-weapon-result" role="option" tabindex="-1" id="builder-weapon-option-${optionIndex}" data-builder-weapon-key="${attr(weapon.key)}" data-builder-weapon-index="${optionIndex}" aria-selected="false">
+          <span class="builder-weapon-result-main">
+            <span class="builder-weapon-result-name">${esc(weapon.name)}</span>
+            <span class="builder-weapon-result-meta">${esc(meta)}</span>
+          </span>
+          ${current ? '<span class="builder-weapon-result-current" aria-hidden="true">✓</span><span class="sr-only"> currently selected</span>' : ''}
+        </button>`;
+      }).join('');
+      return `<div class="builder-weapon-result-group" role="group" aria-label="${attr(group.type)}">
+        <div class="builder-weapon-result-group-head">${esc(group.type)}</div>
+        ${groupHtml}
+      </div>`;
+    }).join('');
+    results.innerHTML = html || `<p class="builder-weapon-empty">No guns match “${esc(String(query || '').trim())}”.</p>`;
+    if (count) count.textContent = `${flatWeapons.length} of ${lookups.liveWeapons.length} guns`;
+    activeIndex = String(query || '').trim() && flatWeapons.length ? 0 : -1;
+    updateActive();
+  }
+  function openPicker() {
+    if (picker.classList.contains('is-open')) return;
+    picker.classList.add('is-open');
+    trigger.setAttribute('aria-expanded', 'true');
+    panel.hidden = false;
+    search.value = '';
+    renderResults('');
+    search.focus({ preventScroll: true });
+  }
+  function closePicker(returnFocus = false) {
+    closeBuilderWeaponPicker(picker, returnFocus);
+  }
+  trigger.addEventListener('click', () => {
+    if (picker.classList.contains('is-open')) closePicker(true);
+    else openPicker();
+  });
+  search.addEventListener('input', () => {
+    if (!picker.classList.contains('is-open')) openPicker();
+    renderResults(search.value);
+  });
+  search.addEventListener('keydown', (event) => {
+    if (!picker.classList.contains('is-open')) return;
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      if (!flatWeapons.length) return;
+      event.preventDefault();
+      activeIndex = event.key === 'ArrowDown'
+        ? (activeIndex < 0 ? 0 : Math.min(flatWeapons.length - 1, activeIndex + 1))
+        : (activeIndex < 0 ? flatWeapons.length - 1 : Math.max(0, activeIndex - 1));
+      updateActive();
+      return;
+    }
+    if (event.key === 'Enter') {
+      event.preventDefault();
+      if (activeIndex >= 0 && flatWeapons[activeIndex]) selectWeapon(flatWeapons[activeIndex].key);
+      else if (flatWeapons.length === 1 && search.value.trim()) selectWeapon(flatWeapons[0].key);
+      return;
+    }
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      closePicker(true);
+    }
+  });
+  results.addEventListener('click', (event) => {
+    const button = event.target.closest('[data-builder-weapon-key]');
+    if (!button) return;
+    selectWeapon(button.getAttribute('data-builder-weapon-key'));
+  });
+  picker.addEventListener('focusout', (event) => {
+    if (event.relatedTarget && !picker.contains(event.relatedTarget)) closePicker(false);
+  });
+}
 function bindBuilderEvents(data, lookups) {
   const root = document.querySelector('.builder-page');
   if (!root) return;
@@ -1563,18 +1730,7 @@ function bindBuilderEvents(data, lookups) {
     builderEnsureState(data);
     builderRefresh(options);
   };
-  const weaponSelect = document.getElementById('builder-weapon');
-  if (weaponSelect) {
-    weaponSelect.addEventListener('change', () => {
-      const weapon = lookups.weapons.get(weaponSelect.value);
-      if (!weapon) return;
-      build.weaponKey = weapon.key;
-      build.caliberId = weapon.caliberId;
-      build.attachments = {};
-      build.insurance = false;
-      afterChange({ focusId: 'builder-weapon' });
-    });
-  }
+  bindBuilderWeaponPicker(lookups, build, afterChange);
   const caliberSelect = document.getElementById('builder-caliber');
   if (caliberSelect) {
     caliberSelect.addEventListener('change', () => {
@@ -1671,7 +1827,7 @@ function bindBuilderEvents(data, lookups) {
       build.insurance = false;
       build.oils = [];
       build.scrollId = null;
-      afterChange({ focusId: 'builder-weapon' });
+      afterChange({ focusId: 'builder-weapon-trigger' });
     }
   });
 }
@@ -3159,6 +3315,7 @@ async function boot() {
     return;
   }
   setupSearch();
+  setupBuilderWeaponGlobalEvents();
   if (!location.hash) history.replaceState(null, '', '#/');
   window.addEventListener('hashchange', renderRoute);
   renderRoute();

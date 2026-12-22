@@ -757,3 +757,36 @@ code { background: var(--cream-2); padding: 0 4px; border-radius: 2px; font-size
 @media (min-width: 901px) and (max-width: 1024px) {
   .main-nav { gap: 14px; }
 }
+
+/* Searchable weapon picker */
+.builder-weapon-control { min-width: 0; }
+.builder-weapon-picker { position: relative; min-width: 0; }
+.builder-weapon-trigger { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 40px; padding: 0 12px; background: var(--cream); color: var(--ink); border: 2.5px solid var(--ink); border-radius: 2px; font: inherit; font-size: 0.86rem; font-weight: 500; text-align: left; cursor: pointer; }
+.builder-weapon-trigger:hover { background: var(--cream-2); }
+.builder-weapon-trigger:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.builder-weapon-picker.is-open .builder-weapon-trigger { background: var(--yellow); }
+.builder-weapon-value { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.builder-weapon-caret { flex: 0 0 auto; color: var(--muted); font-size: 0.7rem; transition: transform 150ms; }
+.builder-weapon-picker.is-open .builder-weapon-caret { transform: rotate(180deg); }
+.builder-weapon-panel { position: absolute; top: calc(100% + 6px); left: 0; right: 0; z-index: 150; padding: 10px; background: var(--cream); border: 1px solid var(--line); border-radius: 2px; box-shadow: 0 8px 24px rgb(0 0 0 / 0.08); }
+.builder-weapon-panel[hidden] { display: none; }
+.builder-weapon-search-box { position: relative; }
+.builder-weapon-search-box .search-icon { left: 11px; width: 16px; height: 16px; }
+.builder-weapon-search-box input { width: 100%; height: 38px; padding: 0 30px 0 34px; background: var(--cream-2); color: var(--ink); border: 1px solid var(--line); border-radius: 2px; box-shadow: none; font-size: 0.82rem; font-weight: 500; }
+.builder-weapon-search-box input:focus { background: var(--yellow); border-color: var(--ink); }
+.builder-weapon-search-box input::placeholder { color: var(--faint); font-weight: 400; }
+.builder-weapon-search-box input::-webkit-search-cancel-button { display: none; }
+.builder-weapon-results { max-height: 320px; margin-top: 8px; overflow-y: auto; border-top: 1px solid var(--line); }
+.builder-weapon-result-group + .builder-weapon-result-group { border-top: 1px solid var(--line); }
+.builder-weapon-result-group-head { padding: 7px 6px 4px; color: var(--muted); font-family: var(--mono); font-size: 0.62rem; line-height: 1.2; }
+.builder-weapon-result { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; padding: 7px 8px; border: 0; border-radius: 2px; background: transparent; color: var(--ink); text-align: left; cursor: pointer; }
+.builder-weapon-result:hover, .builder-weapon-result.is-active { background: var(--cream-2); }
+.builder-weapon-result-main { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.builder-weapon-result-name { font-size: 0.8rem; font-weight: 500; line-height: 1.25; overflow-wrap: anywhere; }
+.builder-weapon-result-meta { color: var(--muted); font-size: 0.66rem; line-height: 1.25; }
+.builder-weapon-result-current { flex: 0 0 auto; color: var(--success); font-size: 0.8rem; font-weight: 600; }
+.builder-weapon-empty { margin: 0; padding: 16px 8px; color: var(--muted); font-size: 0.78rem; text-align: center; }
+.builder-weapon-panel-footer { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.64rem; line-height: 1.3; }
+@media (max-width: 620px) {
+  .builder-weapon-results { max-height: 260px; }
+}
