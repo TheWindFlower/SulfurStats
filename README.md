@@ -14,6 +14,9 @@ Everything is plain HTML/CSS/JavaScript plus JSON files and downloadable data.
   rank-gated oils and scrolls, calculated ItemStats, and oils grouped by the game's
   own oil-trait `ItemTag` categories (Damage flat, Damage %, RPM, Spread, Recoil,
   Reload speed, Bullet speed, and the rest).
+- **Saved Builds** page: save Gun Builder loadouts to browser `localStorage` and
+  track collected items with a per-build checklist for the gun, caliber chisel,
+  attachments, scroll and oils. No database or account is involved.
 - **Item pages** with every traced acquisition channel, separated into:
   - NPC vendors (base, expansion, secret stock; stamp shop purchases);
   - Endless cards (card offer chance, conditional payout chance, combined per-draft
@@ -84,6 +87,7 @@ Hash routes:
 #/items              item index
 #/item/<slug>        item detail
 #/builder            gun builder
+#/builds             saved builds and item checklists
 #/cards              Endless cards
 #/tables             raw loot-table index
 #/table/<name>       one loot table

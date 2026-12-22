@@ -487,6 +487,7 @@ async function renderRoute() {
     if (route === 'items') { await renderItems(token); return; }
     if (route === 'item') { await renderItem(parts[1], token); return; }
     if (route === 'builder') { await renderBuilder(token); return; }
+    if (route === 'builds') { await renderSavedBuilds(token); return; }
     if (route === 'cards') { await renderCards(token); return; }
     if (route === 'tables') { await renderTables(token); return; }
     if (route === 'table') { await renderTable(parts[1], token); return; }
@@ -1439,7 +1440,10 @@ function builderStatsHtml(computed, build) {
       <div class="builder-stats-kicker">Current build</div>
       <h2>${esc(weapon.name)}</h2>
     </div>
-    <span class="badge">${selectedCount} / ${build.rank} slots</span>
+    <div class="builder-stats-head-side">
+      <span class="badge">${selectedCount} / ${build.rank} slots</span>
+      <button type="button" class="btn btn-sm btn-primary" data-builder-action="save">Save build</button>
+    </div>
   </div>
   <div class="builder-badge-row">
     ${badge(builderWeaponTypeLabel(weapon.weaponType), 'purple')}
@@ -1509,7 +1513,10 @@ function renderBuilderPage() {
         <h1 class="page-title">Gun Builder</h1>
         <p class="builder-intro muted">Assemble a SULFUR 1.1.1 gun from its attachments, chamber chisel, oils and scrolls. Stats use the game's ItemStats rules; player-level bonuses are not included.</p>
       </div>
-      <button type="button" class="btn btn-sm" data-builder-action="reset">Reset mods</button>
+      <div class="builder-header-actions">
+        <button type="button" class="btn btn-sm btn-primary" data-builder-action="save">Save build</button>
+        <button type="button" class="btn btn-sm" data-builder-action="reset">Reset mods</button>
+      </div>
     </div>
     <div class="builder-layout">
       <div class="builder-controls">
@@ -1651,6 +1658,11 @@ function bindBuilderEvents(data, lookups) {
       afterChange({ focusId: `builder-oil-${id}` });
       return;
     }
+    const saveAction = event.target.closest('[data-builder-action="save"]');
+    if (saveAction) {
+      openSaveBuildModal();
+      return;
+    }
     const action = event.target.closest('[data-builder-action="reset"]');
     if (action) {
       const weapon = lookups.weapons.get(build.weaponKey);
@@ -1671,10 +1683,464 @@ async function renderBuilder(token) {
   renderBuilderPage();
 }
 
+/* ---------- saved builds ---------- */
+const SAVED_BUILDS_KEY = 'sulfur-drop-builds-v1';
+
+function showToast(message) {
+  const toast = document.getElementById('toast');
+  if (!toast) return;
+  toast.textContent = String(message || '');
+  toast.hidden = false;
+  clearTimeout(showToast._timer);
+  showToast._timer = setTimeout(() => { toast.hidden = true; }, 2600);
+}
+function savedBuildsAvailable() {
+  try {
+    const probe = '__sulfur_builds_probe__';
+    localStorage.setItem(probe, '1');
+    localStorage.removeItem(probe);
+    return true;
+  } catch {
+    return false;
+  }
+}
+function savedBuildId() {
+  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') return crypto.randomUUID();
+  return `build-${Date.now()}-${Math.random().toString(36).slice(2, 9)}`;
+}
+function savedBuildFallbackId(raw) {
+  const seed = `${raw.createdAt || ''}|${raw.weaponKey || ''}|${raw.name || ''}`;
+  let hash = 0;
+  for (let i = 0; i < seed.length; i++) hash = ((hash << 5) - hash + seed.charCodeAt(i)) | 0;
+  return `build-fallback-${Math.abs(hash)}`;
+}
+function normalizeSavedBuild(raw) {
+  if (!raw || typeof raw !== 'object') return null;
+  const attachments = {};
+  if (raw.attachments && typeof raw.attachments === 'object') {
+    for (const slot of BUILDER_SLOT_ORDER) {
+      const id = Number(raw.attachments[slot]);
+      if (Number.isFinite(id) && id) attachments[slot] = id;
+    }
+  }
+  const oils = Array.isArray(raw.oils)
+    ? [...new Set(raw.oils.map(Number).filter((id) => Number.isFinite(id) && id))]
+    : [];
+  const checked = {};
+  if (raw.checked && typeof raw.checked === 'object' && !Array.isArray(raw.checked)) {
+    for (const [key, value] of Object.entries(raw.checked)) {
+      if (value === true) checked[String(key)] = true;
+    }
+  }
+  const createdAt = Number.isFinite(Number(raw.createdAt)) && Number(raw.createdAt) > 0 ? Number(raw.createdAt) : Date.now();
+  const validId = typeof raw.id === 'string' && /^[A-Za-z0-9._-]+$/.test(raw.id);
+  return {
+    id: validId ? raw.id : savedBuildFallbackId(raw),
+    name: String(raw.name || 'Unnamed build').trim().slice(0, 80) || 'Unnamed build',
+    weaponKey: typeof raw.weaponKey === 'string' ? raw.weaponKey : '',
+    caliberId: Number.isFinite(Number(raw.caliberId)) ? Number(raw.caliberId) : 0,
+    attachments,
+    insurance: !!raw.insurance,
+    rank: Number.isFinite(Number(raw.rank)) ? Math.max(0, Math.min(5, Math.trunc(Number(raw.rank)))) : 5,
+    oils,
+    scrollId: raw.scrollId != null && Number.isFinite(Number(raw.scrollId)) ? Number(raw.scrollId) : null,
+    checked,
+    createdAt,
+    updatedAt: Number.isFinite(Number(raw.updatedAt)) && Number(raw.updatedAt) > 0 ? Number(raw.updatedAt) : createdAt,
+  };
+}
+function loadSavedBuilds() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(SAVED_BUILDS_KEY) || '[]');
+    if (!Array.isArray(raw)) return [];
+    return raw
+      .map(normalizeSavedBuild)
+      .filter(Boolean)
+      .sort((a, b) => b.createdAt - a.createdAt);
+  } catch {
+    return [];
+  }
+}
+function persistSavedBuilds(builds) {
+  try {
+    localStorage.setItem(SAVED_BUILDS_KEY, JSON.stringify(builds));
+    return true;
+  } catch {
+    return false;
+  }
+}
+function builderUniqueBuildName(base, builds) {
+  const cleanBase = String(base || 'Build').trim() || 'Build';
+  const names = new Set((builds || []).map((build) => String(build.name || '').trim().toLowerCase()));
+  if (!names.has(cleanBase.toLowerCase())) return cleanBase;
+  for (let i = 2; i < 1000; i++) {
+    const candidate = `${cleanBase} ${i}`;
+    if (!names.has(candidate.toLowerCase())) return candidate;
+  }
+  return `${cleanBase} ${Date.now()}`;
+}
+function openBuildNameModal({ title, description = '', initialName = '', submitLabel = 'Save', summaryHtml = '', onSave }) {
+  openModal(`<form id="build-name-form" class="builder-save-form">
+    <h2 class="modal-title">${esc(title)}</h2>
+    ${description ? `<p class="modal-sub">${esc(description)}</p>` : ''}
+    ${summaryHtml || ''}
+    <div class="control">
+      <label for="build-name-input">Build name</label>
+      <input id="build-name-input" type="text" maxlength="80" value="${attr(initialName)}" autocomplete="off" required>
+    </div>
+    <p class="builder-form-error" id="build-name-error" role="alert" hidden></p>
+    <div class="builder-save-actions">
+      <button type="submit" class="btn btn-primary">${esc(submitLabel)}</button>
+      <button type="button" class="btn" id="build-name-cancel">Cancel</button>
+    </div>
+  </form>`, title);
+  const form = document.getElementById('build-name-form');
+  const input = document.getElementById('build-name-input');
+  const error = document.getElementById('build-name-error');
+  const cancel = document.getElementById('build-name-cancel');
+  if (cancel) cancel.addEventListener('click', () => { if (modal.open) modal.close(); });
+  if (form) {
+    let submitting = false;
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (submitting) return;
+      const name = String(input ? input.value : '').trim().slice(0, 80);
+      if (!name) {
+        if (error) { error.hidden = false; error.textContent = 'Enter a build name.'; }
+        if (input) input.focus();
+        return;
+      }
+      if (error) { error.hidden = true; error.textContent = ''; }
+      submitting = true;
+      const ok = onSave(name);
+      if (ok === false) {
+        submitting = false;
+        if (error) { error.hidden = false; error.textContent = 'Could not save — browser storage is unavailable or full.'; }
+        return;
+      }
+      if (modal.open) modal.close();
+    });
+  }
+  if (input) {
+    input.focus();
+    input.select();
+  }
+}
+function openSaveBuildModal() {
+  if (!savedBuildsAvailable()) {
+    showToast('Local storage is unavailable in this browser.');
+    return;
+  }
+  const data = state.builderData;
+  if (!data) return;
+  const lookups = getBuilderLookups(data);
+  const build = builderEnsureState(data);
+  const computed = builderCompute(build, lookups);
+  const scroll = build.scrollId != null ? lookups.enchantments.get(build.scrollId) : null;
+  const summary = [
+    computed.weapon.name,
+    computed.caliber.label,
+    `rank ${build.rank}`,
+    `${computed.attachments.length} attachment${computed.attachments.length === 1 ? '' : 's'}`,
+    `${build.oils.length} oil${build.oils.length === 1 ? '' : 's'}`,
+    scroll ? scroll.name : 'no scroll',
+  ];
+  if (build.insurance) summary.push('insurance');
+  const defaultName = builderUniqueBuildName(`${computed.weapon.name} build`, loadSavedBuilds());
+  openBuildNameModal({
+    title: 'Save build',
+    description: 'Save this Gun Builder loadout in this browser. It will appear on the Saved Builds page with a checklist of every required item.',
+    initialName: defaultName,
+    submitLabel: 'Save build',
+    summaryHtml: `<p class="builder-save-summary">${esc(summary.join(' · '))}</p>`,
+    onSave: (name) => {
+      const builds = loadSavedBuilds();
+      const record = {
+        id: savedBuildId(),
+        name,
+        weaponKey: build.weaponKey,
+        caliberId: build.caliberId,
+        attachments: { ...build.attachments },
+        insurance: !!build.insurance,
+        rank: build.rank,
+        oils: [...build.oils],
+        scrollId: build.scrollId ?? null,
+        checked: {},
+        createdAt: Date.now(),
+        updatedAt: Date.now(),
+      };
+      if (!persistSavedBuilds([record, ...builds])) return false;
+      showToast('Build saved');
+      return true;
+    },
+  });
+}
+function savedBuildChecklist(build, lookups) {
+  const weapon = lookups.weapons.get(build.weaponKey);
+  const gunItems = weapon
+    ? [{ key: `gun:${weapon.key}`, label: weapon.name, sub: builderWeaponTypeLabel(weapon.weaponType) }]
+    : [{ key: `gun:${build.weaponKey || 'unknown'}`, label: 'Unknown weapon', sub: 'not in current game data' }];
+  const groups = [{ key: 'gun', label: 'Gun', items: gunItems }];
+  if (weapon && build.caliberId !== weapon.caliberId) {
+    const chisel = (lookups.data.chisels || []).find((item) => item.targetCaliberId === build.caliberId);
+    const caliber = lookups.calibers.get(build.caliberId);
+    groups.push({
+      key: 'chisel',
+      label: 'Chamber chisel',
+      items: [{
+        key: `chisel:${build.caliberId}`,
+        label: chisel ? chisel.name : `Chamber Chisel (${caliber ? caliber.label : build.caliberId})`,
+        sub: caliber ? `Converts to ${caliber.label}` : 'needed for the caliber conversion',
+      }],
+    });
+  }
+  const attachments = [];
+  const attachmentMap = build.attachments || {};
+  for (const slot of BUILDER_SLOT_ORDER) {
+    const id = attachmentMap[slot];
+    if (!id) continue;
+    const attachment = lookups.attachments.get(id);
+    attachments.push({
+      key: `attachment:${slot}:${id}`,
+      label: attachment ? builderAttachmentLabel(attachment) : `Unknown attachment ${id}`,
+      sub: builderSlotLabel(slot),
+    });
+  }
+  if (build.insurance) attachments.push({ key: 'insurance', label: 'Insurance', sub: 'one-use item' });
+  groups.push({ key: 'attachments', label: 'Attachments', items: attachments });
+  const scrollItems = [];
+  if (build.scrollId != null) {
+    const scroll = lookups.enchantments.get(build.scrollId);
+    scrollItems.push({
+      key: `scroll:${build.scrollId}`,
+      label: scroll ? scroll.name : `Unknown scroll ${build.scrollId}`,
+      sub: scroll ? '' : 'not in current game data',
+    });
+  }
+  groups.push({ key: 'scroll', label: 'Scroll', items: scrollItems });
+  const oilIds = Array.isArray(build.oils) ? build.oils : [];
+  const oilItems = oilIds.map((id) => {
+    const oil = lookups.enchantments.get(id);
+    return {
+      key: `oil:${id}`,
+      label: oil ? oil.name : `Unknown oil ${id}`,
+      sub: oil ? (oil.oilGroupLabel || 'oil') : 'not in current game data',
+    };
+  });
+  groups.push({ key: 'oils', label: 'Oils', items: oilItems });
+  return groups;
+}
+function savedChecklistHtml(build, lookups) {
+  return savedBuildChecklist(build, lookups).map((group) => {
+    const rows = group.items.length
+      ? group.items.map((item) => {
+        const checked = !!(build.checked && build.checked[item.key]);
+        return `<label class="saved-check">
+          <input type="checkbox" data-saved-check data-build-id="${attr(build.id)}" data-check-key="${attr(item.key)}" ${checked ? 'checked' : ''}>
+          <span class="saved-check-copy">
+            <span class="saved-check-name">${esc(item.label)}</span>
+            ${item.sub ? `<span class="saved-check-sub">${esc(item.sub)}</span>` : ''}
+          </span>
+        </label>`;
+      }).join('')
+      : '<p class="saved-check-empty">None</p>';
+    return `<section class="saved-check-group">
+      <h3>${esc(group.label)}</h3>
+      ${rows}
+    </section>`;
+  }).join('');
+}
+function savedBuildStatsHtml(build, lookups) {
+  if (!lookups.weapons.has(build.weaponKey)) return '';
+  const computed = builderCompute({
+    weaponKey: build.weaponKey,
+    caliberId: build.caliberId,
+    attachments: build.attachments || {},
+    insurance: !!build.insurance,
+    rank: build.rank,
+    oils: build.oils || [],
+    scrollId: build.scrollId ?? null,
+  }, lookups);
+  const damage = computed.damage.finalProjectiles > 1
+    ? `${fmtNum(computed.damage.perPellet, 2)} × ${fmtInt(computed.damage.finalProjectiles)}`
+    : fmtNum(computed.damage.perPellet, 2);
+  return `<div class="saved-build-stats">
+    <span><strong>${esc(damage)}</strong><small>damage</small></span>
+    <span><strong>${esc(fmtNum(computed.rpm.final, 0))}</strong><small>RPM</small></span>
+    <span><strong>${esc(fmtNum(computed.recoil.final, 2))}</strong><small>recoil</small></span>
+    <span><strong>${esc(fmtNum(computed.durability.effectiveShots, 0))}</strong><small>effective shots</small></span>
+  </div>`;
+}
+function updateSavedBuildProgress(build, lookups) {
+  const items = savedBuildChecklist(build, lookups).flatMap((group) => group.items);
+  const total = items.length;
+  const checked = items.filter((item) => build.checked && build.checked[item.key] === true).length;
+  const percent = total ? (checked / total) * 100 : 0;
+  const completed = total > 0 && checked === total;
+  const label = document.querySelector(`[data-build-progress="${build.id}"]`);
+  if (label) label.textContent = `${checked} / ${total} collected${completed ? ' · complete' : ''}`;
+  const fill = document.querySelector(`[data-build-progress-fill="${build.id}"]`);
+  if (fill) fill.style.setProperty('--v', String(percent));
+  const card = document.querySelector(`[data-saved-build="${build.id}"]`);
+  if (card) card.classList.toggle('is-complete', completed);
+}
+function renderSavedBuildsPage() {
+  const data = state.builderData;
+  const lookups = getBuilderLookups(data);
+  const builds = loadSavedBuilds();
+  const storageOk = savedBuildsAvailable();
+  document.title = 'Saved Builds · SULFUR Drop Lab';
+  const intro = `${fmtInt(builds.length)} saved build${builds.length === 1 ? '' : 's'} in this browser. Builds are stored in this browser's localStorage, and each checklist is saved separately per build.`;
+  const cards = builds.map((build) => {
+    const weapon = lookups.weapons.get(build.weaponKey);
+    const caliber = lookups.calibers.get(build.caliberId) || (weapon ? lookups.calibers.get(weapon.caliberId) : null);
+    const metaParts = [];
+    metaParts.push(weapon ? weapon.name : 'Unknown weapon');
+    if (weapon) metaParts.push(builderWeaponTypeLabel(weapon.weaponType));
+    if (caliber) metaParts.push(caliber.label);
+    metaParts.push(`Rank ${build.rank}`);
+    const groups = savedBuildChecklist(build, lookups);
+    const items = groups.flatMap((group) => group.items);
+    const total = items.length;
+    const checked = items.filter((item) => build.checked && build.checked[item.key] === true).length;
+    const percent = total ? (checked / total) * 100 : 0;
+    const completed = total > 0 && checked === total;
+    const savedDate = new Date(build.createdAt).toLocaleDateString(undefined, { year: 'numeric', month: 'short', day: 'numeric' });
+    return `<article class="card pad saved-build-card${completed ? ' is-complete' : ''}" data-saved-build="${attr(build.id)}">
+      <div class="saved-build-head">
+        <div>
+          <div class="saved-build-kicker">Saved ${esc(savedDate)}</div>
+          <h2>${esc(build.name)}</h2>
+          <div class="saved-build-meta">${esc(metaParts.join(' · '))}</div>
+        </div>
+        <div class="saved-build-actions">
+          <button type="button" class="btn btn-sm btn-primary" data-saved-action="load" data-build-id="${attr(build.id)}">Load</button>
+          <button type="button" class="btn btn-sm" data-saved-action="rename" data-build-id="${attr(build.id)}">Rename</button>
+          <button type="button" class="btn btn-sm" data-saved-action="delete" data-build-id="${attr(build.id)}">Delete</button>
+        </div>
+      </div>
+      ${savedBuildStatsHtml(build, lookups)}
+      <div class="saved-build-progress">
+        <span class="saved-build-progress-label" data-build-progress="${attr(build.id)}">${checked} / ${total} collected${completed ? ' · complete' : ''}</span>
+        <span class="saved-build-progress-track"><span class="saved-build-progress-fill" data-build-progress-fill="${attr(build.id)}" style="--v:${percent}"></span></span>
+      </div>
+      <div class="saved-build-checklist">${savedChecklistHtml(build, lookups)}</div>
+    </article>`;
+  }).join('');
+  app.innerHTML = `<div class="page saved-builds-page">
+    <div class="page-header saved-builds-header">
+      <div>
+        <h1 class="page-title">Saved Builds</h1>
+        <p class="builder-intro muted">${esc(intro)}</p>
+      </div>
+      <div class="saved-builds-header-actions">
+        <a class="btn btn-primary" href="#/builder">Open Gun Builder</a>
+      </div>
+    </div>
+    ${storageOk ? '' : '<p class="builder-inline-note">Browser storage is unavailable, so saved builds and checklist changes cannot be persisted in this browser.</p>'}
+    ${builds.length ? `<div class="saved-builds-list">${cards}</div>` : `<div class="card pad saved-builds-empty">
+      <h2>No saved builds yet</h2>
+      <p class="muted">Build a gun in the Gun Builder and use Save build to keep it here. Each saved build gets a checklist for the gun, attachments, scroll, oils and caliber chisel (if used).</p>
+      <a class="btn btn-primary" href="#/builder">Open Gun Builder</a>
+    </div>`}
+  </div>`;
+  bindSavedBuildsEvents(data, lookups);
+}
+function savedBuildsRefresh() {
+  const pageScroll = window.scrollY;
+  renderSavedBuildsPage();
+  window.scrollTo(0, pageScroll);
+}
+function bindSavedBuildsEvents(data, lookups) {
+  const root = document.querySelector('.saved-builds-page');
+  if (!root) return;
+  root.addEventListener('change', (event) => {
+    const checkbox = event.target.closest('input[data-saved-check]');
+    if (!checkbox) return;
+    const buildId = checkbox.getAttribute('data-build-id');
+    const key = checkbox.getAttribute('data-check-key');
+    const builds = loadSavedBuilds();
+    const build = builds.find((item) => item.id === buildId);
+    if (!build) return;
+    if (!build.checked || typeof build.checked !== 'object') build.checked = {};
+    if (checkbox.checked) build.checked[key] = true;
+    else delete build.checked[key];
+    build.updatedAt = Date.now();
+    if (!persistSavedBuilds(builds)) {
+      checkbox.checked = !checkbox.checked;
+      showToast('Could not save checklist');
+      return;
+    }
+    updateSavedBuildProgress(build, lookups);
+  });
+  root.addEventListener('click', (event) => {
+    const button = event.target.closest('button[data-saved-action]');
+    if (!button) return;
+    const buildId = button.getAttribute('data-build-id');
+    const action = button.getAttribute('data-saved-action');
+    const builds = loadSavedBuilds();
+    const build = builds.find((item) => item.id === buildId);
+    if (!build) return;
+    if (action === 'load') {
+      state.builder = {
+        weaponKey: build.weaponKey,
+        caliberId: build.caliberId,
+        attachments: { ...build.attachments },
+        insurance: !!build.insurance,
+        rank: build.rank,
+        oils: [...build.oils],
+        scrollId: build.scrollId ?? null,
+        oilSearch: '',
+        oilGroup: 'all',
+      };
+      showToast('Loaded into Gun Builder');
+      location.hash = '#/builder';
+      return;
+    }
+    if (action === 'rename') {
+      openBuildNameModal({
+        title: 'Rename build',
+        description: 'Change the display name for this saved build.',
+        initialName: build.name,
+        submitLabel: 'Rename',
+        onSave: (name) => {
+          const latest = loadSavedBuilds();
+          const target = latest.find((item) => item.id === buildId);
+          if (!target) return false;
+          target.name = name;
+          target.updatedAt = Date.now();
+          if (!persistSavedBuilds(latest)) return false;
+          showToast('Build renamed');
+          setTimeout(() => savedBuildsRefresh(), 0);
+          return true;
+        },
+      });
+      return;
+    }
+    if (action === 'delete') {
+      if (!window.confirm(`Delete “${build.name}”?`)) return;
+      const remaining = loadSavedBuilds().filter((item) => item.id !== buildId);
+      if (!persistSavedBuilds(remaining)) {
+        showToast('Could not delete build');
+        return;
+      }
+      showToast('Build deleted');
+      savedBuildsRefresh();
+    }
+  });
+}
+async function renderSavedBuilds(token) {
+  const data = await loadGunBuilderData();
+  if (stale(token)) return;
+  state.builderData = data;
+  renderSavedBuildsPage();
+}
+
 /* ---------- home ---------- */
 function renderHome() {
   document.title = 'SULFUR Drop Lab';
   const c = state.meta.counts;
+  const savedBuildsCount = loadSavedBuilds().length;
   const card = (href, title, text, n) => `<a class="home-card" href="${href}"><strong>${title}</strong><span>${text}</span><small>${n}</small></a>`;
   const recent = recentItems();
   app.innerHTML = `<div class="page home-page">
@@ -1687,6 +2153,7 @@ function renderHome() {
     <section class="home-grid">
       ${card('#/items', 'All items', 'Filter by quality, type or source', `${fmtInt(c.items)} items`)}
       ${card('#/builder', 'Gun Builder', 'Assemble attachments, oils and scrolls', `${fmtInt(c.gunBuilderWeapons)} guns`)}
+      ${card('#/builds', 'Saved builds', 'Saved loadouts and inventory checklists', `${fmtInt(savedBuildsCount)} saved`)}
       ${card('#/vendors', 'Vendors', 'See what each shop can stock', `${fmtInt(c.regularVendors)} vendors`)}
       ${card('#/cards', 'Endless cards', 'Offer rates and payouts', `${fmtInt(c.drawableCards)} cards`)}
       ${card('#/organs', 'Organ drops', 'Which enemies drop which organs', `${fmtInt(c.organUnits)} units`)}
