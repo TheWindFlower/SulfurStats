@@ -10,6 +10,10 @@ Everything is plain HTML/CSS/JavaScript plus JSON files and downloadable data.
 ## What is included
 
 - **Global item autocomplete** over all 1,092 item definitions.
+- **Gun Builder** for the 62 live guns: attachments by slot, chamber chisels,
+  rank-gated oils and scrolls, calculated ItemStats, and oils grouped by the game's
+  own oil-trait `ItemTag` categories (Damage flat, Damage %, RPM, Spread, Recoil,
+  Reload speed, Bullet speed, and the rest).
 - **Item pages** with every traced acquisition channel, separated into:
   - NPC vendors (base, expansion, secret stock; stamp shop purchases);
   - Endless cards (card offer chance, conditional payout chance, combined per-draft
@@ -79,6 +83,7 @@ Hash routes:
 #/                   overview
 #/items              item index
 #/item/<slug>        item detail
+#/builder            gun builder
 #/cards              Endless cards
 #/tables             raw loot-table index
 #/table/<name>       one loot table
@@ -118,6 +123,7 @@ data/
   vendors.json              12 regular vendors + stamp shop data
   organs.json               72 units, hitboxes and disable drop
   mechanics.json            formulas, weights, environments, audit, quirks
+  gunbuilder.json           weapons, attachments, calibers, oils, scrolls and effects
   downloads.json            download manifest
 downloads/
   sulfur-1.1.1/            original report/workbook/CSVs/JSON plus new CSVs
@@ -139,6 +145,8 @@ to run or deploy the static site.
 - Key counts: **1,092** item definitions, **208** loot tables, **5,165** weighted
   entries, **32** drawable Endless cards, **12** regular vendors plus Arthur's stamp shop,
   **72** organ units, **601** organ hitboxes, **42** organ items.
+- Gun Builder data: **62** live guns with attachment slots, **39** attachments,
+  **258** live oils in **18** trait groups, and **53** scrolls.
 - The **Data & Sources** page lists every bundle/DLL and short path, and every
   stat on the site carries source chips. Hover or tap a chip for the exact
   asset/class detail.

@@ -23,6 +23,9 @@ const state = {
   cardsFilters: { query: '', showUnavailable: true, sort: 'available' },
   vendorsFilter: '',
   organsFilter: '',
+  builderData: null,
+  builderLookups: null,
+  builder: null,
   routeToken: 0,
 };
 
@@ -108,6 +111,12 @@ async function loadItems() {
   state.items = items;
   state.itemBySlug = new Map(items.map((i) => [i.slug, i]));
   return items;
+}
+async function loadGunBuilderData() {
+  if (state.builderData) return state.builderData;
+  const data = await loadJSON('gunbuilder.json');
+  state.builderData = data;
+  return data;
 }
 
 /* ---------- source chips ---------- */
@@ -477,6 +486,7 @@ async function renderRoute() {
     if (route === 'home') { renderHome(); return; }
     if (route === 'items') { await renderItems(token); return; }
     if (route === 'item') { await renderItem(parts[1], token); return; }
+    if (route === 'builder') { await renderBuilder(token); return; }
     if (route === 'cards') { await renderCards(token); return; }
     if (route === 'tables') { await renderTables(token); return; }
     if (route === 'table') { await renderTable(parts[1], token); return; }
@@ -648,6 +658,1019 @@ function topSourcesHtml(channels) {
   }).join('');
 }
 
+/* ---------- gun builder ---------- */
+const BUILDER_SLOT_ORDER = ['Laser', 'Sight', 'Muzzle', 'ChamberModule'];
+const BUILDER_SLOT_LABELS = {
+  Laser: 'Laser sight',
+  Sight: 'Sight',
+  Muzzle: 'Muzzle',
+  ChamberModule: 'Chamber module',
+};
+const BUILDER_WEAPON_TYPE_ORDER = ['Pistol', 'Revolver', 'SMG', 'AssaultRifle', 'Rifle', 'Shotgun', 'Sniper', 'LMG'];
+const BUILDER_WEAPON_TYPE_LABELS = { AssaultRifle: 'Assault Rifle' };
+const BUILDER_ATTR_LABELS = {
+  Damage: 'Damage',
+  Spread: 'Spread',
+  KickMultiplier: 'Recoil',
+  RPM: 'RPM',
+  ReloadSpeed: 'Reload speed',
+  MaxDurability: 'Max durability',
+  ProjectileAmount: 'Projectiles',
+  ProjectileTimeScale: 'Bullet speed',
+  ProjectileScale: 'Bullet size',
+  ProjectileMass: 'Bullet weight',
+  ProjectileBounciness: 'Bounciness',
+  ProjectilePenetration: 'Penetration',
+  KnockbackPower: 'Knockback',
+  ProjectileForce: 'Projectile force',
+  ProjectileBounce: 'Bounce',
+  ProjectileDrag: 'Drag',
+  ProjectileGravityFactor: 'Gravity',
+  ProjectileLifeTime: 'Projectile life',
+  ProjectileTrailLength: 'Trail length',
+  ProjectileBehaviourTimeout: 'Projectile timeout',
+  CritChance: 'Crit chance',
+  CritChanceADS: 'Crit chance (ADS)',
+  ConsumeAmmoChance: 'Ammo consume chance',
+  ConsumeExtraAmmoChance: 'Extra ammo consume chance',
+  ItemStat_LootChanceMultiplier: 'Loot chance',
+  ItemStat_MoveSpeed: 'Move speed',
+  ItemStat_JumpPower: 'Jump power',
+  AimMovingBonus: 'Moving spread bonus',
+  FullAuto: 'Full auto',
+  Silenced: 'Silenced',
+  DisableADS: 'Disable ADS',
+  DisableLootMoney: 'No money drops',
+  DisableLootOrgans: 'No organ drops',
+  DisableMuzzleFlash: 'No muzzle flash',
+  DurabilityLoss: 'Durability loss',
+  DurabilityPerShot: 'Durability / shot',
+  EnchantmentDurabilityCost: 'Enchantment durability cost',
+  EnchantmentAddRandomOilAttributes: 'Random oil attributes',
+};
+const BUILDER_PERCENT_STAT_ATTRS = new Set([
+  'CritChance', 'CritChanceADS', 'ConsumeAmmoChance', 'ConsumeExtraAmmoChance',
+  'ReloadSpeed', 'ProjectileTimeScale', 'ProjectileScale', 'AimMovingBonus',
+  'ItemStat_MoveSpeed', 'ItemStat_JumpPower', 'ItemStat_LootChanceMultiplier',
+  'ProjectileBounciness', 'ProjectileGravityFactor', 'ProjectileTrailLength',
+]);
+const BUILDER_FRACTIONAL_FLAT_ATTRS = new Set([
+  'CritChance', 'CritChanceADS', 'ConsumeAmmoChance', 'ConsumeExtraAmmoChance',
+]);
+const BUILDER_BINARY_FLAGS = {
+  FullAuto: { on: 'Full auto', off: 'Semi-auto' },
+  Silenced: { on: 'Silenced' },
+  DisableADS: { on: 'Disable ADS' },
+  DisableLootMoney: { on: 'No money drops' },
+  DisableLootOrgans: { on: 'No organ drops' },
+  DisableMuzzleFlash: { on: 'No muzzle flash' },
+};
+const BUILDER_DETAIL_ATTRS = [
+  { key: 'ProjectileAmount', label: 'Projectiles' },
+  { key: 'ReloadSpeed', label: 'Reload speed' },
+  { key: 'CritChance', label: 'Crit chance' },
+  { key: 'CritChanceADS', label: 'Crit chance (ADS)' },
+  { key: 'ConsumeAmmoChance', label: 'Ammo consume chance' },
+  { key: 'ConsumeExtraAmmoChance', label: 'Extra ammo consume chance' },
+  { key: 'ItemStat_MoveSpeed', label: 'Move speed' },
+  { key: 'ItemStat_JumpPower', label: 'Jump power' },
+  { key: 'ItemStat_LootChanceMultiplier', label: 'Loot chance' },
+  { key: 'ProjectileTimeScale', label: 'Bullet speed' },
+  { key: 'ProjectileScale', label: 'Bullet size' },
+  { key: 'AimMovingBonus', label: 'Moving spread bonus' },
+  { key: 'ProjectilePenetration', label: 'Penetration' },
+  { key: 'KnockbackPower', label: 'Knockback' },
+  { key: 'ProjectileBounce', label: 'Bounce' },
+  { key: 'ProjectileBounciness', label: 'Bounciness' },
+  { key: 'ProjectileMass', label: 'Bullet weight' },
+  { key: 'ProjectileForce', label: 'Projectile force' },
+  { key: 'ProjectileDrag', label: 'Drag' },
+  { key: 'ProjectileGravityFactor', label: 'Gravity' },
+  { key: 'ProjectileLifeTime', label: 'Projectile life' },
+  { key: 'ProjectileTrailLength', label: 'Trail length' },
+  { key: 'ProjectileBehaviourTimeout', label: 'Projectile timeout' },
+];
+const BUILDER_EFFECT_ATTRS = new Set([
+  'Damage', 'Spread', 'KickMultiplier', 'RPM', 'ReloadSpeed', 'MaxDurability',
+  'ProjectileAmount', 'ProjectileTimeScale', 'ProjectileScale', 'ProjectileMass',
+  'ProjectileBounciness', 'ProjectilePenetration', 'KnockbackPower', 'ProjectileForce',
+  'ProjectileBounce', 'ProjectileDrag', 'ProjectileGravityFactor', 'ProjectileLifeTime',
+  'ProjectileTrailLength', 'ProjectileBehaviourTimeout', 'CritChance', 'CritChanceADS',
+  'ConsumeAmmoChance', 'ConsumeExtraAmmoChance', 'ItemStat_LootChanceMultiplier',
+  'ItemStat_MoveSpeed', 'ItemStat_JumpPower', 'AimMovingBonus', 'DurabilityLoss',
+  ...Object.keys(BUILDER_BINARY_FLAGS),
+]);
+
+function builderRound(value, digits = 4) {
+  if (!Number.isFinite(Number(value))) return value;
+  const factor = 10 ** digits;
+  return Math.round((Number(value) + Number.EPSILON) * factor) / factor;
+}
+function builderClamp(value, min, max) {
+  return Math.min(max, Math.max(min, value));
+}
+function builderSignedNum(value, digits = 2) {
+  const v = builderRound(Number(value), digits);
+  if (!Number.isFinite(v)) return '—';
+  if (v === 0) return '0';
+  return `${v < 0 ? '-' : '+'}${fmtNum(Math.abs(v), digits)}`;
+}
+function builderSignedPct(fraction, digits = 2) {
+  const v = builderRound(Number(fraction) * 100, digits);
+  if (!Number.isFinite(v)) return '—';
+  if (v === 0) return '0%';
+  return `${v < 0 ? '-' : '+'}${fmtNum(Math.abs(v), digits)}%`;
+}
+function builderCmpName(a, b) {
+  return sortName(a.name).localeCompare(sortName(b.name)) || String(a.name).localeCompare(String(b.name));
+}
+function builderWeaponTypeLabel(type) {
+  return BUILDER_WEAPON_TYPE_LABELS[type] || type || 'Weapon';
+}
+function builderWeaponTypeIndex(type) {
+  const index = BUILDER_WEAPON_TYPE_ORDER.indexOf(type);
+  return index === -1 ? 999 : index;
+}
+function builderAttrLabel(attr) {
+  return BUILDER_ATTR_LABELS[attr] || String(attr || '').replace(/_/g, ' ').replace(/([a-z])([A-Z])/g, '$1 $2');
+}
+function builderSlotLabel(slot) {
+  return BUILDER_SLOT_LABELS[slot] || slot;
+}
+function builderAttachmentLabel(attachment) {
+  if (attachment.name === 'Laser Sight') {
+    if (attachment.key === 'Attachment_LaserSightGold') return 'Gold Laser Sight';
+    const color = String(attachment.key || '').replace(/^Attachment_LaserSight/, '');
+    if (color) return `Laser Sight (${color.replace(/([a-z])([A-Z])/g, '$1 $2')})`;
+  }
+  return attachment.name;
+}
+function builderEffectText(effect) {
+  const label = builderAttrLabel(effect.attribute);
+  const value = Number(effect.value) || 0;
+  const flag = BUILDER_BINARY_FLAGS[effect.attribute];
+  if (flag) {
+    if (value > 0) return flag.on;
+    if (value < 0) return flag.off || `${label} ${builderSignedNum(value)}`;
+    return `${label} 0`;
+  }
+  if (effect.attribute === 'EnchantmentAddRandomOilAttributes') return 'Adds a random oil effect';
+  if (effect.modType === 'Flat') {
+    if (BUILDER_FRACTIONAL_FLAT_ATTRS.has(effect.attribute)) return `${label} ${builderSignedPct(value)}`;
+    return `${label} ${builderSignedNum(value)}`;
+  }
+  if (effect.modType === 'PercentAdd') return `${label} ${builderSignedPct(value)}`;
+  if (effect.modType === 'PercentMult') return `${label} ×${fmtNum(1 + value, 2)}`;
+  return `${label} ${effect.modType || ''} ${fmtNum(value, 2)}`.trim();
+}
+function builderEffectListHtml(effects, emptyText = 'No stat effect') {
+  const list = Array.isArray(effects) ? effects.filter(Boolean) : [];
+  if (!list.length) return `<span class="builder-effect builder-effect-empty">${esc(emptyText)}</span>`;
+  return list.map((effect) => `<span class="builder-effect">${esc(builderEffectText(effect))}</span>`).join('');
+}
+function builderScrollStatEffects(scroll) {
+  return (scroll.effects || []).filter((effect) => BUILDER_EFFECT_ATTRS.has(effect.attribute));
+}
+function builderScrollEffectHtml(scroll) {
+  const effects = builderScrollStatEffects(scroll);
+  return effects.length ? `<div class="builder-effect-list">${builderEffectListHtml(effects)}</div>` : '';
+}
+function builderFormatStatValue(attr, value) {
+  if (value === null || value === undefined || Number.isNaN(Number(value))) return '—';
+  if (attr === 'ProjectileAmount') return fmtInt(Math.trunc(Number(value)));
+  if (BUILDER_PERCENT_STAT_ATTRS.has(attr)) return fmtPct(Number(value) * 100);
+  if (attr === 'DurabilityLoss') return `×${fmtNum(Number(value), 2)}`;
+  if (attr === 'MaxDurability' || attr === 'RPM' || attr === 'DurabilityPerShot') return fmtNum(Number(value), 2);
+  return fmtNum(Number(value), 2);
+}
+function builderModifierParts(mods) {
+  let flat = 0;
+  let add = 0;
+  let mult = 1;
+  for (const mod of mods || []) {
+    const value = Number(mod.value) || 0;
+    if (mod.modType === 'Flat') flat += value;
+    else if (mod.modType === 'PercentAdd') add += value;
+    else if (mod.modType === 'PercentMult') mult *= (1 + value);
+  }
+  return { flat, add, mult };
+}
+function builderApplyStat(base, mods) {
+  const parts = builderModifierParts(mods);
+  const baseValue = Number.isFinite(Number(base)) ? Number(base) : 0;
+  return builderRound((baseValue + parts.flat) * builderClamp(1 + parts.add, 0.01, 10) * parts.mult, 4);
+}
+function builderModsByAttr(mods) {
+  const grouped = new Map();
+  for (const mod of mods) {
+    if (!grouped.has(mod.attribute)) grouped.set(mod.attribute, []);
+    grouped.get(mod.attribute).push(mod);
+  }
+  return grouped;
+}
+function getBuilderLookups(data) {
+  if (state.builderLookups && state.builderLookups.data === data) return state.builderLookups;
+  const weapons = new Map(data.weapons.map((weapon) => [weapon.key, weapon]));
+  const attachments = new Map(data.attachments.map((attachment) => [attachment.id, attachment]));
+  const enchantments = new Map(data.enchantments.map((enchantment) => [enchantment.enchantmentId, enchantment]));
+  const calibers = new Map(data.calibers.map((caliber) => [caliber.id, caliber]));
+  const liveWeapons = data.weapons
+    .filter((weapon) => weapon.isGun && weapon.flags.allowed && !weapon.flags.hiddenFromDatabase)
+    .sort((a, b) => builderWeaponTypeIndex(a.weaponType) - builderWeaponTypeIndex(b.weaponType) || builderCmpName(a, b));
+  const liveOils = data.enchantments
+    .filter((enchantment) => enchantment.kind === 'oil' && enchantment.flags.allowed && !enchantment.flags.hiddenFromDatabase)
+    .sort(builderCmpName);
+  const liveScrolls = data.enchantments
+    .filter((enchantment) => enchantment.kind === 'scroll' && enchantment.flags.allowed && !enchantment.flags.hiddenFromDatabase)
+    .sort(builderCmpName);
+  const groups = data.oilTagGroups.map((group) => ({ ...group, oils: [] }));
+  const groupsByKey = new Map(groups.map((group) => [group.key, group]));
+  for (const oil of liveOils) {
+    let group = groupsByKey.get(oil.oilGroup);
+    if (!group) {
+      const key = oil.oilGroup || 'OilOther';
+      group = { key, label: oil.oilGroupLabel || 'Other', bit: 0, order: 999, oils: [] };
+      groupsByKey.set(key, group);
+      groups.push(group);
+    }
+    group.oils.push(oil);
+  }
+  const oilGroups = groups
+    .map((group) => ({ ...group, count: group.oils.length, oils: group.oils.sort(builderCmpName) }))
+    .filter((group) => group.count)
+    .sort((a, b) => a.order - b.order);
+  const oilSearchText = new Map(liveOils.map((oil) => {
+    const text = normalizeSearch([
+      oil.name,
+      oil.internalName,
+      oil.oilGroupLabel || '',
+      ...oil.effects.map(builderEffectText),
+    ].join(' '));
+    return [oil.enchantmentId, text];
+  }));
+  const chiselTargetIds = new Set(data.chisels.map((chisel) => chisel.targetCaliberId));
+  const lookups = {
+    data,
+    weapons,
+    attachments,
+    enchantments,
+    calibers,
+    chiselTargetIds,
+    liveWeapons,
+    liveOils,
+    liveScrolls,
+    oilGroups,
+    oilSearchText,
+  };
+  state.builderLookups = lookups;
+  return lookups;
+}
+function builderNewState(lookups) {
+  const weapon = lookups.liveWeapons.find((item) => item.key === 'Weapon_Mossman') || lookups.liveWeapons[0];
+  return {
+    weaponKey: weapon ? weapon.key : '',
+    caliberId: weapon ? weapon.caliberId : 0,
+    attachments: {},
+    insurance: false,
+    rank: 5,
+    oils: [],
+    scrollId: null,
+    oilSearch: '',
+    oilGroup: 'all',
+  };
+}
+function builderCaliberOptions(data, weapon) {
+  const current = data.calibers.find((caliber) => caliber.id === weapon.caliberId);
+  if (!current) return [];
+  const targetIds = new Set(data.chisels.map((chisel) => chisel.targetCaliberId));
+  if (current.canBeCaliberModded) {
+    const options = data.calibers.filter((caliber) => targetIds.has(caliber.id));
+    if (!options.some((caliber) => caliber.id === current.id)) options.unshift(current);
+    return options.sort((a, b) => a.id - b.id);
+  }
+  return [current];
+}
+function builderTrimEnchantments(build) {
+  while (build.oils.length + (build.scrollId ? 1 : 0) > build.rank) {
+    if (build.oils.length) build.oils.pop();
+    else if (build.scrollId) build.scrollId = null;
+    else break;
+  }
+}
+function builderEnsureState(data) {
+  const lookups = getBuilderLookups(data);
+  if (!state.builder) state.builder = builderNewState(lookups);
+  const build = state.builder;
+  let weapon = lookups.weapons.get(build.weaponKey);
+  if (!weapon || !lookups.liveWeapons.includes(weapon)) {
+    Object.assign(build, builderNewState(lookups));
+    weapon = lookups.weapons.get(build.weaponKey);
+  }
+  if (!weapon) return build;
+  const caliberOptions = builderCaliberOptions(data, weapon);
+  if (!caliberOptions.some((caliber) => caliber.id === build.caliberId)) build.caliberId = weapon.caliberId;
+  const validAttachments = {};
+  for (const slot of BUILDER_SLOT_ORDER) {
+    const attachmentId = build.attachments && build.attachments[slot];
+    if (!attachmentId) continue;
+    const attachment = lookups.attachments.get(attachmentId);
+    const allowed = weapon.attachmentSlots[slot] || [];
+    if (attachment && attachment.slot === slot && allowed.includes(attachmentId)) validAttachments[slot] = attachmentId;
+  }
+  build.attachments = validAttachments;
+  const rank = Number(build.rank);
+  build.rank = Number.isFinite(rank) ? Math.max(0, Math.min(5, Math.trunc(rank))) : 5;
+  if (!Array.isArray(build.oils)) build.oils = [];
+  const seenOils = new Set();
+  build.oils = build.oils.filter((enchantmentId) => {
+    if (seenOils.has(enchantmentId)) return false;
+    seenOils.add(enchantmentId);
+    const enchantment = lookups.enchantments.get(enchantmentId);
+    return enchantment && enchantment.kind === 'oil' && enchantment.flags.allowed && !enchantment.flags.hiddenFromDatabase;
+  });
+  if (build.scrollId != null) {
+    const scroll = lookups.enchantments.get(build.scrollId);
+    if (!scroll || scroll.kind !== 'scroll' || !scroll.flags.allowed || scroll.flags.hiddenFromDatabase) build.scrollId = null;
+  }
+  builderTrimEnchantments(build);
+  build.insurance = !!build.insurance && !!weapon.insuranceAllowed;
+  build.oilGroup = typeof build.oilGroup === 'string' ? build.oilGroup : 'all';
+  if (build.oilGroup !== 'all' && !lookups.oilGroups.some((group) => group.key === build.oilGroup)) build.oilGroup = 'all';
+  build.oilSearch = String(build.oilSearch || '');
+  return build;
+}
+function builderBaseStats(weapon, caliber) {
+  const damagePellets = Math.max(1, Number(caliber.projectiles) || 1);
+  const baseProjectileAmount = weapon.key === 'Weapon_Augusta' ? 3 : damagePellets;
+  const baseDamage = weapon.overrideDamage
+    ? Number(weapon.overrideDamage)
+    : Number(caliber.baseDamage) * Number(weapon.classDamageMultiplier || 1) * Number(weapon.damageMultiplier || 1);
+  const spreadMap = weapon.spreadPerCaliber || {};
+  const spreadOverride = Number(spreadMap[String(caliber.id)]);
+  let baseSpread = Number.isFinite(spreadOverride) && spreadOverride !== 0 ? spreadOverride : 0;
+  if (!baseSpread) {
+    const attribute = (weapon.baseAttributes || []).find((item) => item.attribute === 'Spread');
+    baseSpread = attribute ? Number(attribute.value) : 0;
+  }
+  const kickMap = weapon.kickPowerPerCaliber || {};
+  const kickPower = Number(kickMap[String(caliber.id)] ?? 0);
+  const base = {
+    Damage: baseDamage,
+    ProjectileAmount: baseProjectileAmount,
+    Spread: baseSpread,
+    RPM: Number(weapon.rpm) || 0,
+    KickMultiplier: 1,
+    ProjectileScale: 1,
+    ReloadSpeed: 1,
+    ProjectileBounciness: 1,
+    ConsumeAmmoChance: 1,
+    ConsumeExtraAmmoChance: 0,
+    AimMovingBonus: 1,
+    ItemStat_JumpPower: 1,
+    ItemStat_MoveSpeed: 1,
+    ItemStat_LootChanceMultiplier: 1,
+    ProjectileTimeScale: 1,
+    ProjectileGravityFactor: 1,
+    ProjectileTrailLength: 1,
+    MaxDurability: Number(weapon.maxDurability) || 0,
+    DurabilityLoss: 1,
+  };
+  for (const attribute of weapon.baseAttributes || []) {
+    if (!(attribute.attribute in base)) base[attribute.attribute] = Number(attribute.value) || 0;
+  }
+  return {
+    base,
+    baseDamage,
+    baseProjectileAmount,
+    damagePellets,
+    baseSpread,
+    kickPower,
+    caliber,
+  };
+}
+function builderCompute(build, lookups) {
+  const weapon = lookups.weapons.get(build.weaponKey);
+  const caliber = lookups.calibers.get(build.caliberId) || lookups.calibers.get(weapon.caliberId);
+  const baseParts = builderBaseStats(weapon, caliber);
+  const attachments = [];
+  for (const slot of BUILDER_SLOT_ORDER) {
+    const attachmentId = build.attachments[slot];
+    if (!attachmentId) continue;
+    const attachment = lookups.attachments.get(attachmentId);
+    if (attachment) attachments.push(attachment);
+  }
+  const selectedOils = build.oils.map((id) => lookups.enchantments.get(id)).filter(Boolean);
+  const scroll = build.scrollId != null ? lookups.enchantments.get(build.scrollId) : null;
+  const enchantments = scroll ? [scroll, ...selectedOils] : [...selectedOils];
+  const mods = [];
+  for (const attachment of attachments) mods.push(...(attachment.effects || []));
+  for (const enchantment of enchantments) mods.push(...(enchantment.effects || []));
+  const modsByAttr = builderModsByAttr(mods);
+  const base = baseParts.base;
+  const final = {};
+  for (const attr of new Set([...Object.keys(base), ...modsByAttr.keys()])) {
+    final[attr] = builderApplyStat(base[attr] ?? 0, modsByAttr.get(attr) || []);
+  }
+  const damageMods = builderModifierParts(modsByAttr.get('Damage') || []);
+  const perPellet = builderRound(
+    (base.Damage + damageMods.flat / baseParts.damagePellets)
+      * builderClamp(1 + damageMods.add, 0.01, 10)
+      * damageMods.mult,
+    4,
+  );
+  const rawProjectileAmount = Number(final.ProjectileAmount ?? baseParts.baseProjectileAmount);
+  const finalProjectiles = Math.max(0, Math.trunc(Number.isFinite(rawProjectileAmount) ? rawProjectileAmount : baseParts.baseProjectileAmount));
+  const baseProjectiles = baseParts.baseProjectileAmount;
+  const totalDamage = builderRound(perPellet * finalProjectiles, 4);
+  const baseTotalDamage = builderRound(base.Damage * baseProjectiles, 4);
+  const recoilBase = baseParts.kickPower * (base.KickMultiplier ?? 1);
+  const recoilFinal = baseParts.kickPower * (final.KickMultiplier ?? 1);
+  const spreadRaw = final.Spread ?? base.Spread;
+  const maxDurabilityBase = base.MaxDurability ?? weapon.maxDurability;
+  const maxDurabilityFinal = final.MaxDurability ?? maxDurabilityBase;
+  let enchantmentCost = 0;
+  for (const enchantment of enchantments) {
+    if (!enchantment.costsDurability) continue;
+    const costMods = (enchantment.effects || []).filter((effect) => effect.attribute === 'EnchantmentDurabilityCost');
+    enchantmentCost += costMods.length ? costMods.reduce((sum, effect) => sum + (Number(effect.value) || 0), 0) : 1;
+  }
+  const baseDurabilityLoss = base.DurabilityLoss ?? 1;
+  const finalDurabilityLoss = final.DurabilityLoss ?? baseDurabilityLoss;
+  const baseDurabilityPerShot = baseDurabilityLoss;
+  const durabilityPerShot = (1 + enchantmentCost) * finalDurabilityLoss;
+  const effectiveShots = durabilityPerShot > 0 ? maxDurabilityFinal / durabilityPerShot : Infinity;
+  const baseEffectiveShots = baseDurabilityPerShot > 0 ? maxDurabilityBase / baseDurabilityPerShot : Infinity;
+  return {
+    weapon,
+    caliber,
+    baseParts,
+    base,
+    final,
+    attachments,
+    enchantments,
+    selectedOils,
+    scroll,
+    mods,
+    damage: {
+      perPellet,
+      basePerPellet: base.Damage,
+      finalProjectiles,
+      baseProjectiles,
+      damagePellets: baseParts.damagePellets,
+      total: totalDamage,
+      baseTotal: baseTotalDamage,
+    },
+    recoil: { base: recoilBase, final: recoilFinal },
+    spread: { base: base.Spread, final: builderClamp(spreadRaw, 0, 100), rawFinal: spreadRaw },
+    rpm: { base: base.RPM, final: final.RPM ?? base.RPM },
+    maxDurability: { base: maxDurabilityBase, final: maxDurabilityFinal },
+    durability: {
+      basePerShot: baseDurabilityPerShot,
+      perShot: durabilityPerShot,
+      enchantmentCost,
+      effectiveShots,
+      baseEffectiveShots,
+    },
+    flags: {
+      fullAuto: (final.FullAuto ?? 0) > 0,
+      silenced: (final.Silenced ?? 0) > 0,
+      disableADS: (final.DisableADS ?? 0) > 0,
+      disableLootMoney: (final.DisableLootMoney ?? 0) > 0,
+      disableLootOrgans: (final.DisableLootOrgans ?? 0) > 0,
+      disableMuzzleFlash: (final.DisableMuzzleFlash ?? 0) > 0,
+    },
+  };
+}
+
+function builderFilteredOilGroups(lookups, build) {
+  const terms = normalizeSearch(build.oilSearch || '').trim().split(/\s+/).filter(Boolean);
+  const groupKey = build.oilGroup || 'all';
+  return lookups.oilGroups
+    .filter((group) => groupKey === 'all' || group.key === groupKey)
+    .map((group) => {
+      const oils = group.oils.filter((oil) => {
+        if (!terms.length) return true;
+        const text = lookups.oilSearchText.get(oil.enchantmentId) || '';
+        return terms.every((term) => text.includes(term));
+      });
+      return { ...group, oils, total: group.count, matched: oils.length };
+    })
+    .filter((group) => group.matched);
+}
+function builderWeaponOptionsHtml(lookups, build) {
+  let html = '';
+  let currentType = null;
+  for (const weapon of lookups.liveWeapons) {
+    const type = builderWeaponTypeLabel(weapon.weaponType);
+    if (type !== currentType) {
+      if (currentType !== null) html += '</optgroup>';
+      html += `<optgroup label="${attr(type)}">`;
+      currentType = type;
+    }
+    html += `<option value="${attr(weapon.key)}" ${weapon.key === build.weaponKey ? 'selected' : ''}>${esc(weapon.name)}</option>`;
+  }
+  if (currentType !== null) html += '</optgroup>';
+  return html;
+}
+function builderWeaponPanelHtml(lookups, build, computed) {
+  const weapon = computed.weapon;
+  const caliber = computed.caliber;
+  const normalSlots = BUILDER_SLOT_ORDER.filter((slot) => (weapon.attachmentSlots[slot] || []).length);
+  return `<section class="card pad builder-panel">
+    <div class="builder-panel-head">
+      <h2 class="panel-title">Weapon</h2>
+      <span class="builder-panel-note">${fmtInt(lookups.liveWeapons.length)} live guns</span>
+    </div>
+    <div class="control">
+      <label for="builder-weapon">Weapon</label>
+      <select id="builder-weapon">${builderWeaponOptionsHtml(lookups, build)}</select>
+    </div>
+    <div class="builder-badge-row">
+      ${badge(builderWeaponTypeLabel(weapon.weaponType), 'purple')}
+      ${badge(caliber.label, 'blue')}
+      ${weapon.itemQuality ? `<span class="badge quality-badge ${qualityClass(weapon.itemQuality)}">${esc(weapon.itemQuality)}</span>` : ''}
+    </div>
+    <div class="builder-slot-line">
+      <span class="builder-slot-label">Slots</span>
+      ${normalSlots.map((slot) => `<span class="badge">${esc(builderSlotLabel(slot))}</span>`).join('')}
+      ${weapon.insuranceAllowed ? '<span class="badge">Insurance</span>' : ''}
+    </div>
+  </section>`;
+}
+function builderAttachmentPanelHtml(lookups, build, weapon) {
+  const normalSlots = BUILDER_SLOT_ORDER.filter((slot) => (weapon.attachmentSlots[slot] || []).length);
+  const slotHtml = normalSlots.map((slot) => {
+    const ids = [...new Set(weapon.attachmentSlots[slot] || [])];
+    const attachments = ids
+      .map((id) => lookups.attachments.get(id))
+      .filter((attachment) => attachment && attachment.slot === slot)
+      .sort((a, b) => builderAttachmentLabel(a).localeCompare(builderAttachmentLabel(b)));
+    const selectedId = build.attachments[slot];
+    const selected = selectedId ? lookups.attachments.get(selectedId) : null;
+    const options = [`<option value="">None</option>`]
+      .concat(attachments.map((attachment) => `<option value="${attachment.id}" ${selectedId === attachment.id ? 'selected' : ''}>${esc(builderAttachmentLabel(attachment))}</option>`))
+      .join('');
+    return `<div class="control">
+      <label for="builder-attachment-${attr(slot)}">${esc(builderSlotLabel(slot))}</label>
+      <select id="builder-attachment-${attr(slot)}" data-builder-attachment="${attr(slot)}">${options}</select>
+      ${selected ? `<div class="builder-attachment-effects"><div class="builder-effect-list">${builderEffectListHtml(selected.effects)}</div></div>` : ''}
+    </div>`;
+  }).join('');
+  return `<section class="card pad builder-panel">
+    <div class="builder-panel-head">
+      <h2 class="panel-title">Attachments</h2>
+      <span class="builder-panel-note">${normalSlots.length} normal slots · Insurance ${weapon.insuranceAllowed ? 'available' : 'unavailable'}</span>
+    </div>
+    <div class="builder-attachment-grid">${slotHtml}</div>
+    ${weapon.insuranceAllowed ? `<label class="check-label builder-checkbox" for="builder-insurance">
+      <input type="checkbox" id="builder-insurance" ${build.insurance ? 'checked' : ''}>
+      <span>Insurance</span>
+      <span class="builder-checkbox-note">One-use; no stat effect. Separate from the normal attachment slots.</span>
+    </label>` : ''}
+  </section>`;
+}
+function builderCaliberRankPanelHtml(data, lookups, build, weapon, computed) {
+  const caliberOptions = builderCaliberOptions(data, weapon);
+  const originalCaliber = lookups.calibers.get(weapon.caliberId);
+  const caliberSelectDisabled = caliberOptions.length <= 1;
+  const caliberHint = caliberSelectDisabled
+    ? `${originalCaliber ? originalCaliber.label : 'This caliber'} guns cannot be caliber-modified.`
+    : 'A caliber change uses a Chamber Chisel (consumed; not returned by the workbench).';
+  const caliberOptionsHtml = caliberOptions.map((caliber) => `<option value="${caliber.id}" ${caliber.id === build.caliberId ? 'selected' : ''}>${esc(caliber.label)}${caliber.id === weapon.caliberId ? ' (current)' : ''}</option>`).join('');
+  const rankOptionsHtml = Array.from({ length: 6 }, (_, rank) => `<option value="${rank}" ${rank === build.rank ? 'selected' : ''}>Rank ${rank} — ${rank} slot${rank === 1 ? '' : 's'}</option>`).join('');
+  return `<section class="card pad builder-panel">
+    <div class="builder-panel-head">
+      <h2 class="panel-title">Caliber &amp; rank</h2>
+    </div>
+    <div class="builder-field-grid">
+      <div class="control">
+        <label for="builder-caliber">Caliber</label>
+        <select id="builder-caliber" ${caliberSelectDisabled ? 'disabled' : ''}>${caliberOptionsHtml}</select>
+        <p class="builder-field-hint">${esc(caliberHint)}</p>
+      </div>
+      <div class="control">
+        <label for="builder-rank">Weapon rank</label>
+        <select id="builder-rank">${rankOptionsHtml}</select>
+        <p class="builder-field-hint">Each rank adds one enchantment slot (max 5). Slots unlock at 50 / 125 / 312.5 / 781.25 / 1,953.125 XP.</p>
+      </div>
+    </div>
+  </section>`;
+}
+function builderScrollSelectedHtml(scroll) {
+  if (!scroll) return '';
+  const description = scroll.description ? `<p class="builder-scroll-desc">${esc(scroll.description)}</p>` : '';
+  const effects = builderScrollEffectHtml(scroll);
+  return `<div class="builder-selected-item builder-selected-scroll">
+    <div class="builder-selected-head">
+      <span class="builder-selected-kind">Scroll</span>
+      <button type="button" class="builder-selected-remove" data-builder-remove-scroll aria-label="Remove ${attr(scroll.name)}">×</button>
+    </div>
+    <strong>${esc(scroll.name)}</strong>
+    ${description}
+    ${effects}
+  </div>`;
+}
+function builderSelectedOilsHtml(computed) {
+  if (!computed.selectedOils.length) return '';
+  const cards = computed.selectedOils.map((oil) => `<div class="builder-selected-item">
+    <div class="builder-selected-head">
+      <span class="builder-selected-kind">${esc(oil.oilGroupLabel || 'Oil')}${oil.costsDurability ? '' : ' · no durability cost'}</span>
+      <button type="button" class="builder-selected-remove" data-builder-remove-oil="${oil.enchantmentId}" aria-label="Remove ${attr(oil.name)}">×</button>
+    </div>
+    <strong>${esc(oil.name)}</strong>
+    <div class="builder-effect-list">${builderEffectListHtml(oil.effects)}</div>
+  </div>`).join('');
+  return `<section class="builder-selected-section">
+    <div class="builder-selected-heading">
+      <h3>Selected oils</h3>
+      <span class="builder-panel-note">${computed.selectedOils.length} selected</span>
+    </div>
+    <div class="builder-selected-grid">${cards}</div>
+  </section>`;
+}
+function builderOilsHtml(lookups, build, filteredGroups) {
+  const selectedSet = new Set(build.oils);
+  const used = build.oils.length + (build.scrollId ? 1 : 0);
+  const slotsFull = used >= build.rank;
+  if (!filteredGroups.length) return '<p class="builder-empty">No oils match those filters.</p>';
+  return filteredGroups.map((group) => {
+    const countText = group.matched < group.total ? `${group.matched} / ${group.total}` : `${group.total}`;
+    const cards = group.oils.map((oil) => {
+      const selected = selectedSet.has(oil.enchantmentId);
+      const disabled = !selected && slotsFull;
+      return `<button type="button" class="builder-oil${selected ? ' is-selected' : ''}" id="builder-oil-${oil.enchantmentId}" data-builder-oil="${oil.enchantmentId}" aria-pressed="${selected}" ${disabled ? 'disabled title="No free enchantment slots"' : ''}>
+        <span class="builder-oil-top">
+          <span class="builder-oil-name">${esc(oil.name)}</span>
+          <span class="builder-oil-meta">
+            ${selected ? '<span class="builder-oil-added" aria-hidden="true">✓</span>' : ''}
+            ${oil.costsDurability ? '' : '<span class="builder-oil-flag">no durability</span>'}
+          </span>
+        </span>
+        <span class="builder-effect-list">${builderEffectListHtml(oil.effects)}</span>
+      </button>`;
+    }).join('');
+    return `<section class="builder-oil-group">
+      <div class="builder-oil-group-head">
+        <h4>${esc(group.label)}</h4>
+        <span>${countText}</span>
+      </div>
+      <div class="builder-oil-grid">${cards}</div>
+    </section>`;
+  }).join('');
+}
+function builderEnchantPanelHtml(lookups, build, computed) {
+  const selectedCount = build.oils.length + (build.scrollId ? 1 : 0);
+  const scroll = computed.scroll;
+  const scrollDisabled = build.rank === 0 || (!build.scrollId && build.oils.length >= build.rank);
+  const scrollOptions = `<option value="">None</option>${lookups.liveScrolls.map((item) => `<option value="${item.enchantmentId}" ${build.scrollId === item.enchantmentId ? 'selected' : ''}>${esc(item.name)}</option>`).join('')}`;
+  const filteredGroups = builderFilteredOilGroups(lookups, build);
+  const visibleOils = filteredGroups.reduce((sum, group) => sum + group.matched, 0);
+  const filterActive = String(build.oilSearch || '').trim().length > 0 || build.oilGroup !== 'all';
+  const summaryText = filterActive
+    ? `Showing ${fmtInt(visibleOils)} of ${fmtInt(lookups.liveOils.length)} oils`
+    : `${fmtInt(lookups.liveOils.length)} oils in ${fmtInt(lookups.oilGroups.length)} trait groups`;
+  const groupOptions = [
+    `<option value="all" ${build.oilGroup === 'all' ? 'selected' : ''}>All oil types (${fmtInt(lookups.liveOils.length)})</option>`,
+    ...lookups.oilGroups.map((group) => `<option value="${attr(group.key)}" ${build.oilGroup === group.key ? 'selected' : ''}>${esc(group.label)} (${group.count})</option>`),
+  ].join('');
+  return `<section class="card pad builder-panel builder-enchant-panel">
+    <div class="builder-panel-head">
+      <h2 class="panel-title">Enchantments</h2>
+      <span class="badge">${selectedCount} / ${build.rank} slots</span>
+    </div>
+    <p class="builder-panel-note">Oils and scrolls share the weapon rank slots (max 5). At most one scroll; oils cannot be duplicated.</p>
+    ${build.rank === 0 ? '<p class="builder-inline-note">Rank this weapon to unlock enchantment slots. You can still browse oils below.</p>' : ''}
+    <div class="control builder-scroll-control">
+      <label for="builder-scroll">Scroll (one max)</label>
+      <select id="builder-scroll" ${scrollDisabled ? 'disabled' : ''}>${scrollOptions}</select>
+    </div>
+    ${builderScrollSelectedHtml(scroll)}
+    <div class="builder-oils-head">
+      <div>
+        <h3>Oils</h3>
+        <p class="builder-panel-note">Grouped by the game's own oil-trait tags. Each card lists all effects, including secondary ones.</p>
+      </div>
+    </div>
+    <div class="builder-oil-tools">
+      <div class="control grow">
+        <label for="builder-oil-search">Search oils</label>
+        <input id="builder-oil-search" type="search" value="${attr(build.oilSearch)}" placeholder="Name, trait, or effect…" autocomplete="off">
+      </div>
+      <div class="control">
+        <label for="builder-oil-group">Oil type</label>
+        <select id="builder-oil-group">${groupOptions}</select>
+      </div>
+    </div>
+    <div class="builder-oil-summary">
+      <span>${esc(summaryText)}</span>
+      <span class="builder-oil-legend">flat = raw · % = additive · × = multiplicative</span>
+    </div>
+    <div id="builder-oil-list" class="builder-oil-list">${builderOilsHtml(lookups, build, filteredGroups)}</div>
+    ${builderSelectedOilsHtml(computed)}
+  </section>`;
+}
+function builderDetailRows(computed) {
+  const rows = [];
+  for (const definition of BUILDER_DETAIL_ATTRS) {
+    let baseValue;
+    let finalValue;
+    if (definition.key === 'ProjectileAmount') {
+      baseValue = computed.baseParts.baseProjectileAmount;
+      finalValue = computed.damage.finalProjectiles;
+    } else {
+      baseValue = computed.base[definition.key] ?? 0;
+      finalValue = computed.final[definition.key] ?? baseValue;
+    }
+    const baseText = builderFormatStatValue(definition.key, baseValue);
+    const finalText = builderFormatStatValue(definition.key, finalValue);
+    if (baseText === finalText) continue;
+    rows.push({ label: definition.label, base: baseText, final: finalText });
+  }
+  const baseDurabilityText = fmtNum(computed.durability.basePerShot, 2);
+  const finalDurabilityText = fmtNum(computed.durability.perShot, 2);
+  if (baseDurabilityText !== finalDurabilityText) {
+    rows.push({ label: 'Durability / shot', base: baseDurabilityText, final: finalDurabilityText });
+  }
+  return rows;
+}
+function builderCompareLine(baseValue, finalValue, formatter) {
+  const baseText = formatter(baseValue);
+  const finalText = formatter(finalValue);
+  if (baseText === finalText) return '';
+  return `<span class="builder-stat-base">base ${esc(baseText)}</span>`;
+}
+function builderStatusHtml(computed) {
+  const flags = [];
+  flags.push(computed.flags.fullAuto ? badge('Full auto', 'good') : badge('Semi-auto'));
+  if (computed.flags.silenced) flags.push(badge('Silenced', 'purple'));
+  if (computed.flags.disableADS) flags.push(badge('Disable ADS', 'bad'));
+  if (computed.flags.disableLootMoney) flags.push(badge('No money drops', 'bad'));
+  if (computed.flags.disableLootOrgans) flags.push(badge('No organ drops', 'bad'));
+  if (computed.flags.disableMuzzleFlash) flags.push(badge('No muzzle flash'));
+  return `<div class="builder-flags"><span class="builder-flags-label">Status</span>${flags.join('')}</div>`;
+}
+function builderStatsHtml(computed, build) {
+  const weapon = computed.weapon;
+  const caliber = computed.caliber;
+  const selectedCount = build.oils.length + (build.scrollId ? 1 : 0);
+  const { damage, recoil, spread, rpm, maxDurability, durability } = computed;
+  const damageValue = damage.finalProjectiles > 1
+    ? `${fmtNum(damage.perPellet, 2)} × ${fmtInt(damage.finalProjectiles)}`
+    : fmtNum(damage.perPellet, 2);
+  const damageSub = damage.finalProjectiles > 1 ? `${fmtNum(damage.total, 2)} per shot` : 'per shot';
+  const damageBase = builderCompareLine(damage.baseTotal, damage.total, (value) => `${fmtNum(value, 2)} per shot`);
+  const rpmBase = builderCompareLine(rpm.base, rpm.final, (value) => fmtNum(value, 0));
+  const recoilBase = builderCompareLine(recoil.base, recoil.final, (value) => fmtNum(value, 2));
+  const spreadBase = builderCompareLine(spread.base, spread.final, (value) => fmtNum(value, 2));
+  const healthBase = builderCompareLine(maxDurability.base, maxDurability.final, (value) => fmtNum(value, 0));
+  const shotsBase = builderCompareLine(durability.baseEffectiveShots, durability.effectiveShots, (value) => fmtNum(value, 0));
+  const detailRows = builderDetailRows(computed);
+  const reloadLine = Number(weapon.reloadTime) > 0
+    ? `<span><strong>${fmtNum(weapon.reloadTime, 2)} s</strong> base reload</span>`
+    : '<span title="Some weapons serialize fReloadTime as 0; their reload is animation-driven."><strong>—</strong> base reload</span>';
+  const changeTable = detailRows.length
+    ? `<table class="builder-change-table">
+        <thead><tr><th>Other stat</th><th class="num">Base</th><th class="num">Build</th></tr></thead>
+        <tbody>${detailRows.map((row) => `<tr><td>${esc(row.label)}</td><td class="num">${esc(row.base)}</td><td class="num"><strong>${esc(row.final)}</strong></td></tr>`).join('')}</tbody>
+      </table>`
+    : '';
+  return `<div class="builder-stats-head">
+    <div>
+      <div class="builder-stats-kicker">Current build</div>
+      <h2>${esc(weapon.name)}</h2>
+    </div>
+    <span class="badge">${selectedCount} / ${build.rank} slots</span>
+  </div>
+  <div class="builder-badge-row">
+    ${badge(builderWeaponTypeLabel(weapon.weaponType), 'purple')}
+    ${badge(caliber.label, 'blue')}
+    ${build.caliberId !== weapon.caliberId ? badge('caliber modded', 'warn') : ''}
+    ${weapon.itemQuality ? `<span class="badge quality-badge ${qualityClass(weapon.itemQuality)}">${esc(weapon.itemQuality)}</span>` : ''}
+    ${build.insurance ? badge('insured') : ''}
+  </div>
+  <div class="builder-basic-line">
+    <span><strong>${fmtInt(weapon.magazineSize)}</strong> magazine</span>
+    ${reloadLine}
+  </div>
+  <div class="builder-stat-grid">
+    <div class="builder-stat">
+      <span class="builder-stat-label">Damage</span>
+      <strong class="builder-stat-value">${esc(damageValue)}</strong>
+      <span class="builder-stat-sub">${esc(damageSub)}</span>
+      ${damageBase}
+    </div>
+    <div class="builder-stat">
+      <span class="builder-stat-label">RPM</span>
+      <strong class="builder-stat-value">${esc(fmtNum(rpm.final, 0))}</strong>
+      <span class="builder-stat-sub">shots / minute</span>
+      ${rpmBase}
+    </div>
+    <div class="builder-stat">
+      <span class="builder-stat-label">Recoil</span>
+      <strong class="builder-stat-value">${esc(fmtNum(recoil.final, 2))}</strong>
+      <span class="builder-stat-sub">KickPower × KickMultiplier</span>
+      ${recoilBase}
+    </div>
+    <div class="builder-stat">
+      <span class="builder-stat-label">Spread</span>
+      <strong class="builder-stat-value">${esc(fmtNum(spread.final, 2))}</strong>
+      <span class="builder-stat-sub">runtime clamp 0–100</span>
+      ${spreadBase}
+    </div>
+    <div class="builder-stat">
+      <span class="builder-stat-label">Max durability</span>
+      <strong class="builder-stat-value">${esc(fmtNum(maxDurability.final, 0))}</strong>
+      <span class="builder-stat-sub">durability pool</span>
+      ${healthBase}
+    </div>
+    <div class="builder-stat">
+      <span class="builder-stat-label">Effective shots</span>
+      <strong class="builder-stat-value">${esc(fmtNum(durability.effectiveShots, 0))}</strong>
+      <span class="builder-stat-sub">${esc(fmtNum(durability.perShot, 2))} durability / shot</span>
+      ${shotsBase}
+    </div>
+  </div>
+  ${changeTable}
+  ${builderStatusHtml(computed)}
+  <p class="builder-note">Uses the 1.1.1 ItemStats order: flat → additive % → multiplicative %, with percent-add sums clamped to 1%–1000%.</p>
+  <p class="builder-note">Excludes player-level bonuses, Luck and weapon quality. Flat damage is split by the caliber's base projectile count; extra projectiles add full projectiles.</p>
+  <p class="builder-note">Scroll behavior beyond its numeric stat modifiers is not simulated in this table.</p>
+  `;
+}
+function renderBuilderPage() {
+  const data = state.builderData;
+  const lookups = getBuilderLookups(data);
+  const build = builderEnsureState(data);
+  const computed = builderCompute(build, lookups);
+  document.title = 'Gun Builder · SULFUR Drop Lab';
+  app.innerHTML = `<div class="page builder-page">
+    <div class="page-header builder-page-header">
+      <div>
+        <h1 class="page-title">Gun Builder</h1>
+        <p class="builder-intro muted">Assemble a SULFUR 1.1.1 gun from its attachments, chamber chisel, oils and scrolls. Stats use the game's ItemStats rules; player-level bonuses are not included.</p>
+      </div>
+      <button type="button" class="btn btn-sm" data-builder-action="reset">Reset mods</button>
+    </div>
+    <div class="builder-layout">
+      <div class="builder-controls">
+        ${builderWeaponPanelHtml(lookups, build, computed)}
+        ${builderAttachmentPanelHtml(lookups, build, computed.weapon)}
+        ${builderCaliberRankPanelHtml(data, lookups, build, computed.weapon, computed)}
+        ${builderEnchantPanelHtml(lookups, build, computed)}
+      </div>
+      <aside class="builder-stats" id="builder-stats">
+        ${builderStatsHtml(computed, build)}
+      </aside>
+    </div>
+  </div>`;
+  bindBuilderEvents(data, lookups);
+}
+function builderRefresh(options = {}) {
+  const previousOilList = document.getElementById('builder-oil-list');
+  const previousStats = document.getElementById('builder-stats');
+  const oilScrollTop = previousOilList && !options.resetOilScroll ? previousOilList.scrollTop : 0;
+  const statsScrollTop = previousStats ? previousStats.scrollTop : 0;
+  const pageScroll = window.scrollY;
+  renderBuilderPage();
+  window.scrollTo(0, pageScroll);
+  const oilList = document.getElementById('builder-oil-list');
+  if (oilList) oilList.scrollTop = oilScrollTop;
+  const stats = document.getElementById('builder-stats');
+  if (stats) stats.scrollTop = statsScrollTop;
+  if (options.focusId) {
+    const focusElement = document.getElementById(options.focusId);
+    if (focusElement) {
+      focusElement.focus({ preventScroll: true });
+      if (typeof options.selectionStart === 'number' && typeof focusElement.setSelectionRange === 'function') {
+        const end = typeof options.selectionEnd === 'number' ? options.selectionEnd : options.selectionStart;
+        focusElement.setSelectionRange(options.selectionStart, end);
+      }
+    }
+  }
+}
+function bindBuilderEvents(data, lookups) {
+  const root = document.querySelector('.builder-page');
+  if (!root) return;
+  const build = state.builder;
+  const afterChange = (options = {}) => {
+    builderEnsureState(data);
+    builderRefresh(options);
+  };
+  const weaponSelect = document.getElementById('builder-weapon');
+  if (weaponSelect) {
+    weaponSelect.addEventListener('change', () => {
+      const weapon = lookups.weapons.get(weaponSelect.value);
+      if (!weapon) return;
+      build.weaponKey = weapon.key;
+      build.caliberId = weapon.caliberId;
+      build.attachments = {};
+      build.insurance = false;
+      afterChange({ focusId: 'builder-weapon' });
+    });
+  }
+  const caliberSelect = document.getElementById('builder-caliber');
+  if (caliberSelect) {
+    caliberSelect.addEventListener('change', () => {
+      build.caliberId = Number(caliberSelect.value);
+      afterChange({ focusId: 'builder-caliber' });
+    });
+  }
+  const rankSelect = document.getElementById('builder-rank');
+  if (rankSelect) {
+    rankSelect.addEventListener('change', () => {
+      build.rank = Number(rankSelect.value);
+      afterChange({ focusId: 'builder-rank' });
+    });
+  }
+  for (const select of root.querySelectorAll('select[data-builder-attachment]')) {
+    select.addEventListener('change', () => {
+      const slot = select.getAttribute('data-builder-attachment');
+      if (select.value) build.attachments[slot] = Number(select.value);
+      else delete build.attachments[slot];
+      afterChange({ focusId: select.id });
+    });
+  }
+  const insurance = document.getElementById('builder-insurance');
+  if (insurance) {
+    insurance.addEventListener('change', () => {
+      build.insurance = insurance.checked;
+      afterChange({ focusId: 'builder-insurance' });
+    });
+  }
+  const scrollSelect = document.getElementById('builder-scroll');
+  if (scrollSelect) {
+    scrollSelect.addEventListener('change', () => {
+      if (!scrollSelect.value) {
+        build.scrollId = null;
+      } else {
+        const id = Number(scrollSelect.value);
+        if (build.oils.length + 1 <= build.rank) build.scrollId = id;
+      }
+      afterChange({ focusId: 'builder-scroll' });
+    });
+  }
+  const oilSearch = document.getElementById('builder-oil-search');
+  if (oilSearch) {
+    oilSearch.addEventListener('input', () => {
+      build.oilSearch = oilSearch.value;
+      afterChange({
+        focusId: 'builder-oil-search',
+        selectionStart: oilSearch.selectionStart,
+        selectionEnd: oilSearch.selectionEnd,
+        resetOilScroll: true,
+      });
+    });
+  }
+  const oilGroup = document.getElementById('builder-oil-group');
+  if (oilGroup) {
+    oilGroup.addEventListener('change', () => {
+      build.oilGroup = oilGroup.value;
+      afterChange({ focusId: 'builder-oil-group', resetOilScroll: true });
+    });
+  }
+  root.addEventListener('click', (event) => {
+    const removeOil = event.target.closest('[data-builder-remove-oil]');
+    if (removeOil) {
+      const id = Number(removeOil.getAttribute('data-builder-remove-oil'));
+      build.oils = build.oils.filter((oilId) => oilId !== id);
+      afterChange({ focusId: `builder-oil-${id}` });
+      return;
+    }
+    const removeScroll = event.target.closest('[data-builder-remove-scroll]');
+    if (removeScroll) {
+      build.scrollId = null;
+      afterChange({ focusId: 'builder-scroll' });
+      return;
+    }
+    const oilButton = event.target.closest('[data-builder-oil]');
+    if (oilButton) {
+      const id = Number(oilButton.getAttribute('data-builder-oil'));
+      const index = build.oils.indexOf(id);
+      if (index >= 0) build.oils.splice(index, 1);
+      else if (build.oils.length + (build.scrollId ? 1 : 0) < build.rank) build.oils.push(id);
+      afterChange({ focusId: `builder-oil-${id}` });
+      return;
+    }
+    const action = event.target.closest('[data-builder-action="reset"]');
+    if (action) {
+      const weapon = lookups.weapons.get(build.weaponKey);
+      build.caliberId = weapon ? weapon.caliberId : build.caliberId;
+      build.attachments = {};
+      build.insurance = false;
+      build.oils = [];
+      build.scrollId = null;
+      afterChange({ focusId: 'builder-weapon' });
+    }
+  });
+}
+async function renderBuilder(token) {
+  const data = await loadGunBuilderData();
+  if (stale(token)) return;
+  state.builderData = data;
+  builderEnsureState(data);
+  renderBuilderPage();
+}
+
 /* ---------- home ---------- */
 function renderHome() {
   document.title = 'SULFUR Drop Lab';
@@ -663,6 +1686,7 @@ function renderHome() {
     <h2 class="sr-only">Browse</h2>
     <section class="home-grid">
       ${card('#/items', 'All items', 'Filter by quality, type or source', `${fmtInt(c.items)} items`)}
+      ${card('#/builder', 'Gun Builder', 'Assemble attachments, oils and scrolls', `${fmtInt(c.gunBuilderWeapons)} guns`)}
       ${card('#/vendors', 'Vendors', 'See what each shop can stock', `${fmtInt(c.regularVendors)} vendors`)}
       ${card('#/cards', 'Endless cards', 'Offer rates and payouts', `${fmtInt(c.drawableCards)} cards`)}
       ${card('#/organs', 'Organ drops', 'Which enemies drop which organs', `${fmtInt(c.organUnits)} units`)}
@@ -1611,7 +2635,7 @@ async function renderData(token) {
   document.title = 'Data & sources · SULFUR Drop Lab';
   const fileRows = sources.files.map((f) => `<tr><td><code>${esc(f.name)}</code></td><td>${esc(f.kind)}</td><td class="source-file-path">${esc(f.path)}</td><td class="num">${fmtInt(f.references)}</td></tr>`).join('');
   const downloadsHtml = downloads.downloads.map((d) => `<a class="download-row" href="${attr(d.href)}" download><span><span class="download-name">${esc(d.label)}</span><span class="download-desc">${esc(d.description)}</span></span><span class="download-size">${esc(d.size || '')}</span></a>`).join('');
-  const rawLinks = ['items.json', 'tables.json', 'cards.json', 'vendors.json', 'organs.json', 'mechanics.json', 'sources.json', 'meta.json'].map((x) => `<a class="raw-link" href="./data/${x}">${x}</a>`).join('');
+  const rawLinks = ['items.json', 'tables.json', 'cards.json', 'vendors.json', 'organs.json', 'mechanics.json', 'gunbuilder.json', 'sources.json', 'meta.json'].map((x) => `<a class="raw-link" href="./data/${x}">${x}</a>`).join('');
   app.innerHTML = `<div class="page">
     ${srHeading('Data & sources')}
     <div class="stat-grid stat-grid-4">
