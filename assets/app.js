@@ -727,7 +727,7 @@ const BUILDER_BINARY_FLAGS = {
   DisableMuzzleFlash: { on: 'No muzzle flash' },
 };
 const BUILDER_DETAIL_ATTRS = [
-  { key: 'ProjectileAmount', label: 'Projectiles' },
+  { key: 'ProjectileAmount', label: 'Projectiles / round' },
   { key: 'ReloadSpeed', label: 'Reload speed' },
   { key: 'CritChance', label: 'Crit chance' },
   { key: 'CritChanceADS', label: 'Crit chance (ADS)' },
@@ -1015,6 +1015,7 @@ function builderEnsureState(data) {
 function builderBaseStats(weapon, caliber) {
   const damagePellets = Math.max(1, Number(caliber.projectiles) || 1);
   const baseProjectileAmount = weapon.key === 'Weapon_Augusta' ? 3 : damagePellets;
+  const roundsPerShot = Math.max(1, Math.trunc(Number(weapon.roundsPerShot) || 1));
   const baseDamage = weapon.overrideDamage
     ? Number(weapon.overrideDamage)
     : Number(caliber.baseDamage) * Number(weapon.classDamageMultiplier || 1) * Number(weapon.damageMultiplier || 1);
@@ -1056,6 +1057,7 @@ function builderBaseStats(weapon, caliber) {
     baseDamage,
     baseProjectileAmount,
     damagePellets,
+    roundsPerShot,
     baseSpread,
     kickPower,
     caliber,
@@ -1094,8 +1096,11 @@ function builderCompute(build, lookups) {
   const rawProjectileAmount = Number(final.ProjectileAmount ?? baseParts.baseProjectileAmount);
   const finalProjectiles = Math.max(0, Math.trunc(Number.isFinite(rawProjectileAmount) ? rawProjectileAmount : baseParts.baseProjectileAmount));
   const baseProjectiles = baseParts.baseProjectileAmount;
-  const totalDamage = builderRound(perPellet * finalProjectiles, 4);
-  const baseTotalDamage = builderRound(base.Damage * baseProjectiles, 4);
+  const roundsPerShot = baseParts.roundsPerShot;
+  const totalProjectiles = finalProjectiles * roundsPerShot;
+  const baseTotalProjectiles = baseProjectiles * roundsPerShot;
+  const totalDamage = builderRound(perPellet * finalProjectiles * roundsPerShot, 4);
+  const baseTotalDamage = builderRound(base.Damage * baseProjectiles * roundsPerShot, 4);
   const recoilBase = baseParts.kickPower * (base.KickMultiplier ?? 1);
   const recoilFinal = baseParts.kickPower * (final.KickMultiplier ?? 1);
   const spreadRaw = final.Spread ?? base.Spread;
@@ -1129,6 +1134,9 @@ function builderCompute(build, lookups) {
       basePerPellet: base.Damage,
       finalProjectiles,
       baseProjectiles,
+      roundsPerShot,
+      totalProjectiles,
+      baseTotalProjectiles,
       damagePellets: baseParts.damagePellets,
       total: totalDamage,
       baseTotal: baseTotalDamage,
@@ -1241,6 +1249,7 @@ function builderWeaponPanelHtml(lookups, build, computed) {
     <div class="builder-badge-row">
       ${badge(builderWeaponTypeLabel(weapon.weaponType), 'purple')}
       ${badge(caliber.label, 'blue')}
+      ${computed.damage.roundsPerShot > 1 ? badge(`${fmtInt(computed.damage.roundsPerShot)} rounds / shot`, 'warn') : ''}
       ${weapon.itemQuality ? `<span class="badge quality-badge ${qualityClass(weapon.itemQuality)}">${esc(weapon.itemQuality)}</span>` : ''}
     </div>
     <div class="builder-slot-line">
@@ -1452,6 +1461,14 @@ function builderCompareLine(baseValue, finalValue, formatter) {
   if (baseText === finalText) return '';
   return `<span class="builder-stat-base">base ${esc(baseText)}</span>`;
 }
+function builderDamageDisplay(computed) {
+  const { damage } = computed;
+  const factors = [fmtNum(damage.perPellet, 2)];
+  if (damage.finalProjectiles > 1) factors.push(fmtInt(damage.finalProjectiles));
+  if (damage.roundsPerShot > 1) factors.push(fmtInt(damage.roundsPerShot));
+  const sub = damage.totalProjectiles > 1 ? `${fmtNum(damage.total, 2)} per shot` : 'per shot';
+  return { value: factors.join(' × '), sub };
+}
 function builderStatusHtml(computed) {
   const flags = [];
   flags.push(computed.flags.fullAuto ? badge('Full auto', 'good') : badge('Semi-auto'));
@@ -1467,10 +1484,7 @@ function builderStatsHtml(computed, build) {
   const caliber = computed.caliber;
   const selectedCount = build.oils.length + (build.scrollId ? 1 : 0);
   const { damage, recoil, spread, rpm, maxDurability, durability } = computed;
-  const damageValue = damage.finalProjectiles > 1
-    ? `${fmtNum(damage.perPellet, 2)} × ${fmtInt(damage.finalProjectiles)}`
-    : fmtNum(damage.perPellet, 2);
-  const damageSub = damage.finalProjectiles > 1 ? `${fmtNum(damage.total, 2)} per shot` : 'per shot';
+  const damageDisplay = builderDamageDisplay(computed);
   const damageBase = builderCompareLine(damage.baseTotal, damage.total, (value) => `${fmtNum(value, 2)} per shot`);
   const rpmBase = builderCompareLine(rpm.base, rpm.final, (value) => fmtNum(value, 0));
   const recoilBase = builderCompareLine(recoil.base, recoil.final, (value) => fmtNum(value, 2));
@@ -1502,17 +1516,19 @@ function builderStatsHtml(computed, build) {
     ${badge(caliber.label, 'blue')}
     ${build.caliberId !== weapon.caliberId ? badge('caliber modded', 'warn') : ''}
     ${weapon.itemQuality ? `<span class="badge quality-badge ${qualityClass(weapon.itemQuality)}">${esc(weapon.itemQuality)}</span>` : ''}
+    ${damage.roundsPerShot > 1 ? badge(`${fmtInt(damage.roundsPerShot)} rounds / shot`, 'warn') : ''}
     ${build.insurance ? badge('insured') : ''}
   </div>
   <div class="builder-basic-line">
     <span><strong>${fmtInt(weapon.magazineSize)}</strong> magazine</span>
+    ${damage.roundsPerShot > 1 ? `<span><strong>${fmtInt(damage.roundsPerShot)}</strong> rounds / shot</span>` : ''}
     ${reloadLine}
   </div>
   <div class="builder-stat-grid">
     <div class="builder-stat">
-      <span class="builder-stat-label">Damage</span>
-      <strong class="builder-stat-value">${esc(damageValue)}</strong>
-      <span class="builder-stat-sub">${esc(damageSub)}</span>
+      <span class="builder-stat-label" title="Per-projectile damage × projectiles per round × rounds per shot">Damage</span>
+      <strong class="builder-stat-value">${esc(damageDisplay.value)}</strong>
+      <span class="builder-stat-sub">${esc(damageDisplay.sub)}</span>
       ${damageBase}
     </div>
     <div class="builder-stat">
@@ -2117,9 +2133,7 @@ function savedBuildStatsHtml(build, lookups) {
     oils: build.oils || [],
     scrollId: build.scrollId ?? null,
   }, lookups);
-  const damage = computed.damage.finalProjectiles > 1
-    ? `${fmtNum(computed.damage.perPellet, 2)} × ${fmtInt(computed.damage.finalProjectiles)}`
-    : fmtNum(computed.damage.perPellet, 2);
+  const damage = builderDamageDisplay(computed).value;
   return `<div class="saved-build-stats">
     <span><strong>${esc(damage)}</strong><small>damage</small></span>
     <span><strong>${esc(fmtNum(computed.rpm.final, 0))}</strong><small>RPM</small></span>

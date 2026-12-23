@@ -13,7 +13,9 @@ Everything is plain HTML/CSS/JavaScript plus JSON files and downloadable data.
 - **Gun Builder** for the 62 live guns: a searchable weapon picker, attachments by
   slot, chamber chisels, rank-gated oils and scrolls, calculated ItemStats, and oils
   grouped by the game's own oil-trait `ItemTag` categories (Damage flat, Damage %,
-  RPM, Spread, Recoil, Reload speed, Bullet speed, and the rest).
+  RPM, Spread, Recoil, Reload speed, Bullet speed, and the rest). Multi-round guns
+  such as Arbiter 2, Dakota, Augusta and Breacher 8 show damage as
+  `damage × projectiles × rounds`.
 - **Saved Builds** page: save Gun Builder loadouts to browser `localStorage` and
   track collected items with a per-build checklist for the gun, caliber chisel,
   attachments, scroll and oils. No database or account is involved.
